@@ -41,8 +41,7 @@
       ],
       "answerIndex": 0,
       "explanation": "<div class='explanation-step'>The total pages read is the 45 already read plus \\(p\\) pages per hour for up to 9 hours. This must be at least 180.</div><div class='explanation-math'>$$45 + 9p \\geq 180$$</div><div class='explanation-step'>Subtract 45 from both sides: \\(9p \\geq 135\\).</div>"
-    },
-    
+    },   
 {
   "id": "MathT2-2E-003",
   "type": "gridin",
@@ -85,7 +84,7 @@
     },
     {
       "id": "MathT2-2E-005",
-      "type": "mcq",
+      "type": "gridin",
       "level": 2,
       "skill": {
         "domain": "Algebra",
@@ -93,13 +92,15 @@
         "skill": "Solving Linear Systems"
       },
       "stem": "<div style='text-align:center;'>$$y = 2x + 1$$</div><div style='text-align:center;'>$$3x + y = 16$$</div><div class='stem-text'>The solution to the given system of equations is \\((x, y)\\). What is the value of \\(x + y\\)?</div>",
-      "choices": [
-        "\\(8\\)",
-        "\\(9\\)",
-        "\\(10\\)",
-        "\\(12\\)"
-      ],
-      "answerIndex": 2,
+      "answer": "10",
+      "answersAccepted": ["10"],
+      "validation": {
+        "format": "number",
+        "allowNegative": false,
+        "allowDecimal": false,
+        "allowFraction": false,
+        "maxChars": 5
+      },
       "explanation": "<div class='explanation-step'>Substitute \\(y = 2x + 1\\) into the second equation.</div><div class='explanation-math'>$$\\begin{aligned}3x + (2x + 1) &= 16 \\\\ 5x + 1 &= 16 \\\\ 5x &= 15 \\\\ x &= 3\\end{aligned}$$</div><div class='explanation-step'>Substitute \\(x = 3\\) back: \\(y = 2(3) + 1 = 7\\). Therefore \\(x + y = 3 + 7 = 10\\).</div>"
     },
     {
@@ -111,7 +112,7 @@
     "topic": "Triangles",
     "skill": "Similar Triangles"
   },
-  "stem": "<div class='stem-image'><img src='assets/MathT2-2E-020.png'></div><div class='stem-text'>Right triangles \\(ABC\\) and \\(DEF\\) are similar, where \\(A\\) corresponds to \\(D\\), \\(B\\) corresponds to \\(E\\), and \\(C\\) corresponds to \\(F\\). The lengths of \\(AB\\), \\(BC\\), \\(AC\\), and \\(DE\\) are \\(10\\), \\(15\\), \\(18\\), and \\(8\\), respectively. What is the length of \\(EF\\)?</div>",
+  "stem": "<div class='stem-image'><img src='assets/MathT2-2E-020.png'></div><div class='stem-text'>Right triangles \\(ABC\\) and \\(DEF\\) are similar, where \\(A\\) corresponds to \\(D\\), \\(B\\) corresponds to \\(E\\), and \\(C\\) corresponds to \\(F\\). The lengths of \\(AB\\), \\(BC\\), \\(AC\\), and \\(DE\\) are \\(6\\), \\(8\\), \\(10\\), and \\(9\\), respectively. What is the length of \\(EF\\)?</div>",
   "choices": [
     "\\(10\\)",
     "\\(12\\)",
@@ -119,9 +120,8 @@
     "\\(16\\)"
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'>Since \\(A\\) corresponds to \\(D\\) and \\(B\\) corresponds to \\(E\\), side \\(AB\\) corresponds to side \\(DE\\) and side \\(BC\\) corresponds to side \\(EF\\). Find the scale factor.</div><div class='explanation-math'>$$\\text{Scale factor} = \\frac{DE}{AB} = \\frac{8}{10} = \\frac{4}{5}$$</div><div class='explanation-step'>Apply the scale factor to find \\(EF\\).</div><div class='explanation-math'>$$EF = BC \\times \\frac{4}{5} = 15 \\times \\frac{4}{5} = 12$$</div>"
+  "explanation": "<div class='explanation-step'>Since \\(A\\) corresponds to \\(D\\) and \\(B\\) corresponds to \\(E\\), side \\(AB\\) corresponds to side \\(DE\\) and side \\(BC\\) corresponds to side \\(EF\\). Find the scale factor.</div><div class='explanation-math'>$$\\text{Scale factor} = \\frac{DE}{AB} = \\frac{9}{6} = \\frac{3}{2}$$</div><div class='explanation-step'>Apply the scale factor to find \\(EF\\).</div><div class='explanation-math'>$$EF = BC \\times \\frac{3}{2} = 8 \\times \\frac{3}{2} = 12$$</div>"
 },
-
         {
       "id": "MathT2-2E-007",
       "type": "mcq",
@@ -131,16 +131,16 @@
         "topic": "Graphs and Tables",
         "skill": "Interpreting Line of Best Fit"
       },
-      "stem": "<div class='stem-image'><img src='assets/MathT2-2E-017.png'></div><div class='stem-text'>The scatterplot shows the relationship between hours studied and test scores for a group of students, along with a line of best fit. Based on the line of best fit, what score would be predicted for a student who studied for 6 hours?</div>",
+      "stem": "<div class='stem-image'><img src='assets/MathT2-2E-017.png'></div><div class='stem-text'>The scatterplot shows the relationship between hours studied and test scores for a group of students, along with a line of best fit. Which of the following is closest to the test score predicted by the line of best fit for a student who studied for 6 hours?</div>",
       "choices": [
-        "\\(74\\)",
-        "\\(78\\)",
-        "\\(82\\)",
-        "\\(88\\)"
+        "\\(73\\)",
+        "\\(79\\)",
+        "\\(85\\)",
+        "\\(91\\)"
       ],
-      "answerIndex": 2,
-      "explanation": "<div class='explanation-step'>Locate \\(x = 6\\) on the horizontal axis, then read the corresponding \\(y\\)-value from the line of best fit. The line passes through approximately \\((6, 82)\\).</div>",
-      "imageNote": "Scatterplot with x-axis labeled 'Hours Studied' ranging from 0 to 10, y-axis labeled 'Test Score' ranging from 50 to 100. Approximately 10-12 data points scattered showing positive correlation. Line of best fit drawn through the data. Line passes through approximately (0, 52) and (10, 97), giving a value of approximately 82 at x = 6. Grid lines visible."
+      "answerIndex": 1,
+      "explanation": "<div class='explanation-step'>The question asks for the score <em>predicted by the line of best fit</em>, so use the line and not the individual data points. Locate \\(x = 6\\) on the horizontal axis, go up to the line, and read across to the \\(y\\)-axis. The line passes through approximately \\((6, 79)\\).</div><div class='explanation-step'>The data point at \\(x = 6\\) is at about 85, but that is the score a student actually earned, not the value predicted by the line.</div>",
+      "imageNote": "Scatterplot with x-axis labeled 'Hours Studied' ranging from 0 to 10, y-axis labeled 'Test Score' ranging from 50 to 100. Positive correlation. Line of best fit passes through approximately (0, 52) and (10, 97), giving a value of approximately 79 at x = 6. The data point at x = 6 is at 85. Grid lines every 10 points on the y-axis."
     },
 
     {
@@ -191,7 +191,7 @@
     "topic": "Statistics",
     "skill": "Combined Mean"
   },
-  "stem": "<div class='stem-text'>The table shows the number of customers and the mean purchase amount for two locations of the same store on a given day.</div><div class='stem-table-wrap'><table class='stem-table'><tr><th>Location</th><th>Number of customers</th><th>Mean purchase amount</th></tr><tr><td>Downtown</td><td>40</td><td>$28</td></tr><tr><td>Westside</td><td>60</td><td>$43</td></tr></table></div><div style='margin-top:12px;'>What was the mean purchase amount, in dollars, for all customers at both locations combined?</div>",
+  "stem": "<div class='stem-text'>The table shows the number of customers and the mean purchase amount for two locations of the same store on a given day.</div><div class='stem-table-wrap'><table class='stem-table'><tr><th>Location</th><th>Number of customers</th><th>Mean purchase amount</th></tr><tr><td>Downtown</td><td>40</td><td>$28</td></tr><tr><td>Westside</td><td>60</td><td>$43</td></tr></table></div><div style='margin-top:12px;'>What was the mean purchase amount, in dollars, for all customers at both locations?</div>",
   "choices": [
     "\\$31",
     "\\$34",
@@ -224,7 +224,7 @@
 {
   "id": "MathT2-2E-012",
   "type": "mcq",
-  "level": 2,
+  "level": 3,
   "skill": {
     "domain": "Algebra",
     "topic": "Linear Functions",
@@ -278,7 +278,7 @@
     "allowFraction": false,
     "maxChars": 6
   },
-  "explanation": "<div class='explanation-step'>Convert feet per second to miles per hour using dimensional analysis. Multiply by conversion factors so that unwanted units cancel.</div><div class='explanation-math'>$$44 \\frac{\\text{ft}}{\\text{sec}} \\times \\frac{3{,}600 \\text{ sec}}{1 \\text{ hr}} \\times \\frac{1 \\text{ mile}}{5{,}280 \\text{ ft}} = \\frac{44 \\times 3{,}600}{5{,}280} = \\frac{158{,}400}{5{,}280} = 30 \\frac{\\text{miles}}{\\text{hr}}$$</div>"
+  "explanation": "<div class='explanation-step'>Convert feet per second to miles per hour using dimensional analysis. Multiply by conversion factors so that the unwanted units cancel.</div><div class='explanation-math'>$$44 \\frac{\\cancel{\\text{ft}}}{\\cancel{\\text{sec}}} \\times \\frac{3{,}600 \\, \\cancel{\\text{sec}}}{1 \\, \\text{hr}} \\times \\frac{1 \\, \\text{mile}}{5{,}280 \\, \\cancel{\\text{ft}}}$$</div><div class='explanation-step'>The feet and the seconds cancel, leaving miles per hour. Now multiply the numbers.</div><div class='explanation-math'>$$\\frac{44 \\times 3{,}600}{5{,}280} = \\frac{158{,}400}{5{,}280} = 30 \\frac{\\text{miles}}{\\text{hr}}$$</div>"
 },
     {
       "id": "MathT2-2E-015",
@@ -358,7 +358,7 @@
     "\\(25\\)"
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>Notice that \\((x+9)\\) appears in both terms. Let \\(u = x + 9\\) and substitute.</div><div class='explanation-math'>$$\\frac{2}{3}u - \\frac{1}{6}u = 15$$</div><div class='explanation-step'>Combine the fractions on the left.</div><div class='explanation-math'>$$\\frac{4}{6}u - \\frac{1}{6}u = \\frac{3}{6}u = \\frac{1}{2}u = 15 \\implies u = 30$$</div><div class='explanation-step'>Since \\(u = x + 9 = 30\\), solve for \\(x\\).</div><div class='explanation-math'>$$x = 30 - 9 = 21$$</div>"
+  "explanation": "<div class='explanation-step'>Clear the fractions by multiplying both sides of the equation by the least common denominator, \\(6\\).</div><div class='explanation-math'>$$4(x+9) - 1(x+9) = 90$$</div><div class='explanation-step'>The expression \\((x+9)\\) appears in both terms, so combine them: \\(4\\) of them minus \\(1\\) of them is \\(3\\) of them.</div><div class='explanation-math'>$$\\begin{aligned}3(x+9) &= 90 \\\\ x + 9 &= 30 \\\\ x &= 21\\end{aligned}$$</div><div class='explanation-step'>Alternatively, plug in the answer choices. Try \\(x = 21\\), so \\(x + 9 = 30\\).</div><div class='explanation-math'>$$\\frac{2}{3}(30) - \\frac{1}{6}(30) = 20 - 5 = 15 \\checkmark$$</div>"
 },
  {
       "id": "MathT2-2E-019",
