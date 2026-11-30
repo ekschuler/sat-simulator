@@ -2819,7 +2819,7 @@
     {
       "style": "passage",
       "align": "left",
-      "text": "<strong>Text 1</strong><br>Ecologists increasingly rely on data collected by volunteer birdwatchers to track migration patterns. In one survey of eastern North America, volunteers submitted over two million sightings in a single season, a volume no team of professional researchers could match. Because volunteers report from far more locations than any professional survey can cover, their data offers a more complete picture of how species move across the continent than traditional methods can."
+      "text": "<strong>Text 1</strong><br>Ecologists increasingly rely on data collected by volunteer birdwatchers to track migration patterns. In one survey of eastern North America, volunteers submitted over two million sightings in a single season, a volume no team of professional researchers could match. Because volunteers report from far more locations than any professional survey can cover, their data offers a more complete picture of how species move across the continent than traditional methods can offer."
     },
     {
       "style": "passage",
@@ -3945,7 +3945,7 @@
     "answerIndex": 1,
     "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions at level 3, the correct answer must capture the central argument precisely. Before looking at choices, summarize: Popper argued that theories cannot be proven true, only falsified, and that the ability to be falsified is what makes a theory scientific.</div><div class='explanation-step'><strong>A)</strong> Directly contradicts Popper&rsquo;s view — he argued that no amount of confirming evidence proves a theory true. The passage explicitly states this. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Captures the asymmetry at the heart of Popper&rsquo;s argument: theories can&rsquo;t be proven true, but they can be falsified, and the capacity to be falsified is the criterion for being scientific. Keep B.</div><div class='explanation-step'><strong>C)</strong> Overstates Popper&rsquo;s position — he argued that theories are falsifiable in principle, not that all theories will inevitably be falsified. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Too narrow — Popper&rsquo;s point about counterexamples is that they can disprove theories, not specifically that they generate new research questions. The passage does not mention research questions. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
-  {
+{
   "id": "V-L3-035",
   "type": "mcq",
   "level": 3,
@@ -3958,7 +3958,7 @@
     "vocabulary",
     "sentence completion"
   ],
-  "stem": "Though celebrated for her rigorous research, the historian was criticized by those who argued that her calm, measured prose masked a point of view far from <span class='blank'>_______</span>.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "stem": "Though celebrated for her rigorous research, the historian was criticized by those who argued that her calm, measured prose masked a point of view far from <span class='blank'>_______</span>, since her selection of sources and framing of events revealed commitments she never acknowledged.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
     "meticulous",
     "doctrinaire",
@@ -3966,7 +3966,7 @@
     "circumspect"
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>The critics claim that the historian's \"calm, measured prose\" hid a point of view, so they are saying her viewpoint was not neutral. The phrase \"far from\" reverses the blank, so the blank needs a word meaning <em>free of strong feeling or bias</em>.</div><div class='explanation-step'><strong>A)</strong> \"meticulous\" means careful and precise. The passage says she is celebrated for rigorous research, so saying her view was far from meticulous would contradict the praise and not describe the critics' complaint. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"doctrinaire\" means rigidly committed to a set of ideas. Saying her view was far from doctrinaire would mean it was not ideological, which is the opposite of what the critics argue. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"dispassionate\" means not influenced by strong feeling or bias. A viewpoint far from dispassionate is one with strong commitments, which is what the critics say her calm prose hides. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"circumspect\" means cautious and careful about risks. The critics' complaint is about bias, not about how cautious she was. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The critics claim that the historian's \"calm, measured prose\" hid a point of view, and that her choices of sources and framing \"revealed commitments she never acknowledged.\" The phrase \"far from\" reverses the blank, so the blank needs a word meaning <em>free of strong feeling or bias</em>.</div><div class='explanation-step'><strong>A)</strong> \"meticulous\" means careful and precise. The passage says she is celebrated for rigorous research, so saying her view was far from meticulous would contradict the praise and not describe the critics' complaint. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"doctrinaire\" means rigidly committed to a set of ideas. Saying her view was far from doctrinaire would mean it was not ideological, which is the opposite of what the critics argue. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"dispassionate\" means not influenced by strong feeling or bias. A viewpoint far from dispassionate is one with strong commitments, which is what the critics say her calm prose hides. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"circumspect\" means cautious and careful about risks. The critics' complaint is about bias, not about how cautious she was. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L3-036",
@@ -3978,7 +3978,7 @@
     "skill": "Vocabulary in Context"
   },
   "tags": ["vocabulary", "sentence completion"],
-  "stem": "The senator's career had been defined by combative press conferences and pointed public criticism of his rivals. Observers were therefore surprised that his address never named a single opponent and dwelt instead on priorities that both parties shared, a performance one commentator called remarkably <span class='blank'>_______</span>.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "stem": "The senator, whose career had been defined by combative press conferences and pointed public criticism of his rivals, surprised observers with a remarkably <span class='blank'>_______</span> address that never named a single opponent and dwelt instead on priorities that both parties shared.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
     "evasive",
     "dogmatic",
@@ -4730,7 +4730,7 @@
     {
       "style": "default",
       "align": "left",
-      "text": "Rather than assigning blame for the collapse of the earlier talks, the mediator opened by naming each delegation's grievances in turn, an approach that participants later praised as remarkably <span class='blank'>_______</span>."
+      "text": "Participants later praised the mediator's remarkably <span class='blank'>_______</span> approach, which began not with an assignment of blame for the collapse of the earlier talks but with a naming of each delegation's grievances in turn."
     },
     {
       "style": "question",
@@ -4745,7 +4745,7 @@
     "austere"
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>The mediator did not blame anyone and instead named \"each delegation's grievances in turn.\" The blank describes an approach that treated both sides fairly, so it needs a word meaning <em>fair and impartial</em>.</div><div class='explanation-step'><strong>A)</strong> \"stoic\" means not showing emotion. The passage is about how the mediator treated the delegations, not about how much feeling the mediator showed. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"oblique\" means indirect. Naming each delegation's grievances is direct, not roundabout. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"evenhanded\" means treating all sides fairly, which fits a mediator who gave each delegation's grievances equal attention. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"austere\" means stern or severe. Nothing in the passage suggests the mediator was harsh, and participants praised the approach. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The mediator began by naming \"each delegation's grievances in turn\" and did not assign blame. This describes an approach that treated both sides fairly, so the blank needs a word meaning <em>fair and impartial</em>.</div><div class='explanation-step'><strong>A)</strong> \"stoic\" means not showing emotion. The passage is about how the mediator treated the delegations, not about how much feeling the mediator showed. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"oblique\" means indirect. Naming each delegation's grievances is direct, not roundabout. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"evenhanded\" means treating all sides fairly, which fits a mediator who gave each delegation's grievances equal attention. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"austere\" means stern or severe. Nothing in the passage suggests the mediator was harsh, and participants praised the approach. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L3-064",
