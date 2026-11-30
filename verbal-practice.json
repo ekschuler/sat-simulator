@@ -12,22 +12,19 @@
   "questions": [
 
     {
-      "id": "V-L1-001",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Words in Context",
-        "skill": "Vocabulary in Context"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["vocabulary", "sentence completion"],
-
-      "stem": "Dr. Erika Chavez, acknowledges the complexity of aviary migrations and believes that technological advancements in tracking methods <span class='blank'>_______</span> researchers' ability to discover new migration patterns.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "id": "V-L1-001",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "Dr. Erika Chavez acknowledges the complexity of avian migrations but believes that technological advancements in tracking methods <span class='blank'>_______</span> researchers' ability to discover new migration patterns.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
     "diminish",
     "inhibit",
@@ -35,34 +32,30 @@
     "ignore"
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>Here, it is noted that bird migrations are complex. But &ldquo;while&rdquo; signals that there is something that can make them less complex. Even though migrations are complex, &ldquo;technological advancements&rdquo; can <em>help</em>, or <em>support</em> or perhaps even <em>enhance</em> &ldquo;researchers' ability to discover new migration patterns.&rdquo;</div><div class='explanation-step'><strong>A)</strong> &ldquo;diminish&rdquo; means to lessen, so this is the opposite of what you&rsquo;re seeking. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;inhibit&rdquo; means prevent or hinder, so this is also the opposite of help or enhance. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;amplify&rdquo; means to make greater or larger, so this matches enhance. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;ignore&rdquo; means to disregard, which is not the intended meaning of the blank. Eliminate D.</div><br><br>This means <strong>C</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The word \"but\" signals a contrast. Chavez admits that migrations are complex, which is a challenge, but she believes that \"technological advancements\" will have a positive effect on researchers' ability to discover new migration patterns. The blank needs a word that means <em>improve</em> or <em>strengthen</em>.</div><div class='explanation-step'><strong>A)</strong> \"diminish\" means to lessen, which is the opposite of an improvement. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"inhibit\" means to hinder or hold back, which is also the opposite of an improvement. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"amplify\" means to make greater, which matches <em>strengthen</em>. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"ignore\" means to disregard, and advancements cannot ignore an ability. The word does not make sense in the sentence. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
-
 {
-      "id": "V-L1-002",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Words in Context",
-        "skill": "Vocabulary in Context"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["vocabulary", "sentence completion"],
-
-      "stem": "In the realm of urban planning, the relationship between the city transportation commission and contractors serves as a model that <span class='blank'>_______</span>collaborative and sustainable development.  Contractors collaborate closely with transportation commission members to design transport hubs that integrate with the community to enhance the experience of the city’s residents.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "id": "V-L1-002",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "In the realm of urban planning, the relationship between the city transportation commission and contractors serves as a model of collaboration that <span class='blank'>_______</span> sustainable development. Contractors work closely with commission members to design transport hubs that integrate with the community and improve the experience of the city's residents.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
     "undermines",
     "contradicts",
     "isolates",
-    "epitomizes"
+    "fosters"
   ],
   "answerIndex": 3,
-  "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>In the first sentence, there are not too many clues as to which direction this passage is headed.  In other words, the blank could either be something positive or negative about &ldquo;collaboration and sustainable development.&rdquo;  Although the noted relationship is a &ldquo;model,&rdquo; it could be a model for something that is not working well.  But in the second sentence the description is a positive one; close collaboration helps the city.  Therefore, suitable words for this blank are <em>exemplifies</em>, <em>showcases</em> or <em>represents</em>.</div><div class='explanation-step'><strong>A)</strong> &ldquo;undermines&rdquo; means to lessen the effectiveness or power of, so this is closer to the opposite of help or enhance. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;contradicts&rdquo; means to assert the opposite of, so is not relevant to the blank. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;isolates&rdquo; means to cause something to be alone, which is irrelevant to collaboration and sustainable development. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;epitomizes&rdquo; means to be a perfect example of, so this matches exemplifies or represents. This means <strong>D</strong> is the correct answer."
+  "explanation": "<div class='explanation-step'>The second sentence describes the collaboration in positive terms. Contractors \"work closely with commission members\" to design hubs that \"improve the experience\" of residents. That makes the collaboration a good model, so the blank needs a word meaning <em>encourages</em> or <em>supports</em>.</div><div class='explanation-step'><strong>A)</strong> \"undermines\" means to weaken, which is the opposite of what a good model does. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"contradicts\" means to conflict with. A collaboration that benefits residents would not conflict with sustainable development. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"isolates\" means to set apart from others, which is the opposite of close collaboration. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"fosters\" means to encourage the growth of, which matches the positive description in the second sentence. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
 },
 {
       "id": "V-L1-003",
@@ -117,30 +110,27 @@
   "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>Here, nutritionists argue that supplements &ldquo;should be taken with food.&rdquo; The blank is a word that describes how they feel about taking food on an empty stomach, and so they must think this is a bad idea. They might argue that it is <em>harmful</em> or <em>a bad idea</em> to take them on an empty stomach.</div><div class='explanation-step'><strong>A)</strong> &ldquo;tactful&rdquo; means means sensitive in dealing with something, which does not make sense in the blank.  Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;detrimental&rdquo; means harmful, which matches the pre-generated answer. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;essential&rdquo; means necessary, and more likely nutritionists think it is necessary to take supplements with food, not on an empty stomach. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;favorable&rdquo; means advantageous. Again, nutritionists do not think it is beneficial to take supplements on an empty stomach. Eliminate D.</div><br><br>This means <strong>B</strong> is the correct answer."
 },
 {
-      "id": "V-L1-005",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Words in Context",
-        "skill": "Vocabulary in Context"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["vocabulary", "sentence completion"],
-
-      "stem": "Bloggers have contended that social media applications, video platforms, and blogs have <span class='blank'>_______</span> diverse representation of voices in industries that historically excluded non-white voices by providing anybody with a computer and an internet connection the ability to create and promote their own content.  Lifestyle and travel blogger Sophia provides an example of this changing landscape with her successful travel blog: her pioneering blog has brought light to the lack of Black voices in the travel industry and she is committed to using her platform to give voice to the communities she interacts with through her travel.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "id": "V-L1-005",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "Bloggers have contended that social media applications, video platforms, and blogs have <span class='blank'>_______</span> diverse representation of voices in industries that historically excluded non-white voices by providing anybody with a computer and an internet connection the ability to create and promote their own content. Lifestyle and travel blogger Sophia provides an example of this changing landscape. Her pioneering travel blog has drawn attention to the lack of Black voices in the travel industry, and she is committed to using her platform to give voice to the communities she meets while traveling.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
-    "bolstered",
+    "predicted",
     "weakened",
-    "rejected",
-    "deceived"
+    "bolstered",
+    "exaggerated"
   ],
-  "answerIndex": 0,
-  "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>In this passage, the blank is a word that describes what &ldquo;social media applications, video platforms, and blogs&rdquo; have done for (or against) &ldquo;diverse representation of voices.&rdquo;  Those voices used to be &ldquo;excluded,&rdquo; but there is an example of how blogs have brought to light a lack of Black voices in a particular industry.  All of this points to a word like <em>supported</em> or <em>highlighted</em>.</div><div class='explanation-step'><strong>A)</strong> &ldquo;bolstered&rdquo; means propped up or supported, which matches the pre-generated answer and the clues in the text.  Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;weaken&rdquo; means to lessen the impact of, which is the opposite of what the passage suggests that blogs and other social media have done for Black voices. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;rejected&rdquo; means dismiss, which is not what is argued has happened to Black voices through social media applications.  Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;deceived&rdquo; means lied or misled. This choice is closer to the opposite of what the blank requires. Eliminate D.</div><br><br>This means <strong>A</strong> is the correct answer."
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The blank describes what social media applications, video platforms, and blogs have done for \"diverse representation of voices.\" The passage says these platforms give \"anybody\" the ability to create and promote content, and Sophia's blog is an example of the \"changing landscape\" in an industry that historically excluded certain voices. The blank needs a word meaning <em>strengthened</em> or <em>supported</em>.</div><div class='explanation-step'><strong>A)</strong> \"predicted\" means to say that something will happen. The platforms did not foretell diverse representation, they helped create it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"weakened\" means to lessen the strength of, which is the opposite of what the passage describes. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"bolstered\" means supported or strengthened, which matches the passage's description of platforms that open the door for more voices. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"exaggerated\" means to make something seem larger than it is. The passage presents the growth of diverse voices as real, not overstated. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
       "id": "V-L1-006",
@@ -185,27 +175,27 @@
   "explanation": "<div class='explanation-step'>For <em>Main Purpose</em> questions, it helps to come up with your own answer before looking at the choices. The correct answer should capture both the <em>tone</em> of the passage (often revealed by the verb at the start of the answer choice) and its <em>central idea or purpose</em>.</div><div class='explanation-step'>This poem describes a difficult time with \"Our world, so worn and weary,\" and \"sorrow, pain, and wrong.\"  To alleviate this hardship, the author speaks of \"music, pure and strong\" that will \"soothe all its sorrow\" and \"girdle the world with peace.\"  The main purpose is to <em>describe how music can help in difficult times</em>.</div><div class='explanation-step'><strong>A)</strong> This answer states that the purpose is to \"campaign for a new national anthem.\" While the tone could be <em>to campaign</em>, a national anthem is not mentioned. Eliminate A. </div><div class='explanation-step'><strong>B)</strong> This answer states that the purpose is to \"support\" soldiers. The poem, if anything, seems to be more about using music to end war, not to \"support\" soldiers. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This answer states that the purpose is to \"assert\" how music is powerful in healing pain. This matches the pre-generated answer and captures the purpose of the poem.  Keep C.</div><div class='explanation-step'><strong>D)</strong> This answer states that the purpose is \"narrate a time when a song was used to create peace.\" This poem is not about one specific event. Eliminate D.</div><br><br>This means <strong>C</strong> is the correct answer."
 },
 {
-      "id": "V-L1-007",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Text Structure and Purpose",
-        "skill": "Main Purpose"
-      },
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["main idea", "main purpose"],
-      "stem": "In the late 20th century, while studying butterfly diets, biologist Dr. Mariana Alonso observed that some butterfly species consumed more pollen than was previously thought. Butterflies had long been known to eat plant nectar and tree sap, but that they also consumed such large quantities of pollen was a newer finding. Upon further research, what she found was that pollen is a rich source of protein that is fundamental to the diet of many butterfly species. This led to the conclusion that the relationship between butterflies and flowers as it relates to pollination is a mutually beneficial one.<br><br>Which choice best states the main purpose of the passage?",
-      "choices": [
-        "To present a biologist's finding that pollen plays a significant role in the diet of some butterfly species.",
-        "To explain how butterflies contribute to the pollination of flowering plants.",
-        "To argue that butterflies rely on pollen as their primary food source.",
-        "To compare the dietary habits of different butterfly species."
-      ],
-      "answerIndex": 0,
-      "explanation": "<div class='explanation-step'>For <em>Main Purpose</em> questions, it helps to come up with your own answer before looking at the choices. The correct answer should capture both the <em>tone</em> of the passage (often revealed by the verb at the start of the answer choice) and its <em>central idea or purpose</em>.</div><div class='explanation-step'>The passage describes a biologist&rsquo;s observation that butterflies consume more pollen than previously recognized, and explains that pollen is a significant protein source for many species. The purpose is to present this finding.</div><div class='explanation-step'><strong>A)</strong> This answer accurately captures the passage&rsquo;s focus on Dr. Alonso&rsquo;s finding about the role of pollen in butterfly diets. Keep A.</div><div class='explanation-step'><strong>B)</strong> This answer is about the contribution butterflies make to pollination of flowering plants; this is only mentioned briefly in the final sentence. The passage is primarily about butterfly diet, not about butterflies&rsquo; role as pollinators. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This answer says that butterflies rely on pollen for food; the passage says pollen is &ldquo;fundamental&rdquo; to the diet of many species, but does not claim it is the <em>primary</em> food source. Additionally, there is a mismatch in tone as this passage is not <em>to argue</em> for something. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This asnwer says that the passage makes a comparison, but it does not, in fact, compare the habits of different species; it discusses a general pattern observed across butterfly species. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
+  "id": "V-L1-007",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Text Structure and Purpose",
+    "skill": "Main Purpose"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["main idea", "main purpose"],
+  "stem": "In the late 20th century, while studying butterfly diets, biologist Dr. Mariana Alonso observed that some butterfly species consumed more pollen than was previously thought. Butterflies had long been known to eat plant nectar and tree sap, but their consumption of such large quantities of pollen was a newer finding. Further research showed that pollen is a rich source of protein that is fundamental to the diet of many butterfly species. This led Alonso to conclude that the relationship between butterflies and flowers is mutually beneficial, since butterflies pollinate the flowers they feed on.<br><br>Which choice best states the main purpose of the passage?",
+  "choices": [
+    "To present a biologist's finding that pollen is a key part of the diet of many butterflies.",
+    "To explain how butterflies contribute to the pollination of many flowering plants.",
+    "To argue that butterflies depend on pollen more than on nectar or tree sap.",
+    "To compare the dietary habits of several different butterfly species and their food sources."
+  ],
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'>The passage describes a biologist's observation that butterflies consume more pollen than previously recognized, and it explains that pollen is a significant source of protein for many species. The purpose is to present this finding, so look for a choice that names a discovery about butterfly diets.</div><div class='explanation-step'><strong>A)</strong> This matches the passage's focus on Dr. Alonso's finding about the role of pollen in butterfly diets. Keep A.</div><div class='explanation-step'><strong>B)</strong> Pollination is mentioned only briefly in the last sentence, as part of Alonso's conclusion. The passage is mainly about what butterflies eat, not how they pollinate. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The passage says pollen is \"fundamental\" to the diet of many species, but it never says butterflies depend on it more than on nectar or sap. The passage also reports a finding and does not argue for a position. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage does not compare species. It describes a general pattern across many butterfly species. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
       "id": "V-L1-008",
@@ -536,27 +526,25 @@
   "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The passage introduces a belief that some historians, Govetti and Ebeid, hold about tertiary sources. The next sentence reveals that their view is not widely shared, so the relationship between the two ideas is one of contrast. The correct transition should function like &ldquo;but.&rdquo;</div><div class='explanation-step'><strong>A)</strong>&ldquo;However,&rdquo; correctly signals contrast between the minority view of Govetti and Ebeid and the majority view of other historians. Keep A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;Due to this,&rdquo; indicates a cause-and-effect relationship, which does not fit the contrast between these ideas. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;Decreasingly,&rdquo; means that something is happening less often, which is unrelated to the relationship between the sentences. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;Equally important,&rdquo; introduces an additional point of similar weight, not a contrasting idea. Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
 },
 {
-      "id": "V-L1-020",
-      "type": "mcq",
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Words in Context",
-        "skill": "Vocabulary in Context"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["vocabulary", "sentence completion"],
-
-      "stem": "A misinterpretation of Stravinsky's ballet &ldquo;The Rite of Spring,&rdquo; bolstered by provocative themes and chaotic choreography, <span class='blank'>_______</span> negative reactions at its 1913 premiere that rioting and fighting broke out among members of the audience.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "id": "V-L1-020",
+  "type": "mcq",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "Stravinsky's ballet <em>The Rite of Spring</em>, with its provocative themes and chaotic choreography, <span class='blank'>_______</span> such negative reactions at its 1913 premiere that rioting and fighting broke out among members of the audience.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
-    "contradicted most",
-    "incited such",
-    "minimized the",
-    "ignored the"
+    "prevented",
+    "provoked",
+    "concealed",
+    "overlooked"
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>Here, the ballet was misinterpreted and had &ldquo;provocative themes and chaotic choreography,&rdquo; leading to &ldquo;negative reactions&rdquo; so extreme that they caused &ldquo;rioting.&rdquo; The word or phrase in the blank must therefore convey the idea of <em>causing</em> or <em>bringing about</em> these reactions.</div><div class='explanation-step'><strong>A)</strong> &ldquo;contradicted most&rdquo; means the reactions were in opposition to the misinterpretation. If that were true, the reactions wouldn’t have caused rioting. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;incited such&rdquo; means caused or stirred up, which precisely expresses the cause-and-effect relationship between the misinterpretation and the rioting. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;minimized the&rdquo; means to make something less significant. This is the opposite of what occurred. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;ignored the&rdquo; suggests that the misinterpretation ignored the reactions, which doesn’t fit logically or grammatically. Eliminate D.</div><br><br>This means <strong>B</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The ballet had \"provocative themes and chaotic choreography,\" and the audience reaction was so negative that \"rioting and fighting broke out.\" The blank needs a verb meaning <em>caused</em> or <em>stirred up</em>, since the ballet's features led to the negative reactions.</div><div class='explanation-step'><strong>A)</strong> \"prevented\" means stopped from happening, which is the opposite of what occurred. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"provoked\" means caused or stirred up a reaction, which matches the cause-and-effect relationship in the sentence. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"concealed\" means hid. Reactions that led to rioting were not hidden, and a ballet cannot conceal how an audience feels. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"overlooked\" means failed to notice. The sentence describes reactions that could not be missed, since they led to rioting. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
  {
     "id": "V-L1-021",
@@ -899,22 +887,19 @@
     "explanation": "<div class='explanation-step'>For <em>Logical Completion</em> questions, the correct answer follows directly from the evidence in the passage without overstating it.</div><div class='explanation-step'>The passage describes how the waggle dance encodes direction and distance, and how observing bees can fly directly to the food source. The logical conclusion is that the dance successfully transmits precise location information.</div><div class='explanation-step'><strong>A)</strong> This directly follows from the evidence: bees communicate direction and distance through movement and other bees act on it accurately. Keep A.</div><div class='explanation-step'><strong>B)</strong> The passage does not say bees cannot find food on their own. This overstates the conclusion. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The passage does not mention competition with other species. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage does not compare the experience levels of dancers vs. observers. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
   },
 {
-      "id": "V-L2-001",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Words in Context",
-        "skill": "Vocabulary in Context"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["vocabulary", "sentence completion"],
-
-      "stem": "When analyzing presidential speeches, historians frequently highlight an orator’s ability to <span class='blank'>_______</span> deliver a speech in order to inspire and garner the support of the masses. Abraham Lincoln is known for this skill as his speeches and his delivery were clear, expressive, and powerful.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "id": "V-L2-001",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "When analyzing presidential speeches, historians frequently highlight an orator's ability to <span class='blank'>_______</span> deliver a speech in order to inspire and garner the support of the masses. Abraham Lincoln is known for this skill as his speeches and his delivery were clear, expressive, and graceful.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
     "disparagingly",
     "eloquently",
@@ -922,34 +907,30 @@
     "emphatically"
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>Here, the word in the blank describes how presidents deliver speeches \"to inspire and garner the support of the masses.\" The next sentence gives more clues, describing Lincoln’s speeches as \"clear, expressive, and powerful.\" Therefore, the correct word should mean something like <em>clearly</em> or <em>expressively</em>.</div><div class='explanation-step'><strong>A)</strong> \"disparagingly\" means in a disrespectful way, contradicting the positive tone of the passage. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"eloquently\" means in a fluent, persuasive, and expressive way, which matches the clues \"clear, expressive, and powerful.\" Keep B.</div><div class='explanation-step'><strong>C)</strong> \"incompletely\" means lacking, which doesn’t describe effective speech delivery. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"emphatically\" means forcefully or with emphasis. While somewhat positive, it doesn’t capture the nuance of clarity and expressiveness emphasized in the passage. Eliminate D.</div><br><br>This means <strong>B</strong> is the correct answer."
+  "explanation": "<div class='explanation-step'>The blank describes how an orator delivers a speech \"to inspire and garner the support of the masses.\" The next sentence gives more clues, describing Lincoln's speeches and delivery as \"clear, expressive, and graceful.\" The correct word should mean something like <em>expressively</em> or <em>gracefully</em>.</div><div class='explanation-step'><strong>A)</strong> \"disparagingly\" means in a way that shows disrespect, which contradicts the positive tone of the passage. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"eloquently\" means in a fluent, expressive, and persuasive way, which matches \"clear, expressive, and graceful.\" Keep B.</div><div class='explanation-step'><strong>C)</strong> \"incompletely\" means not fully. This does not describe an effective speech meant to inspire. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"emphatically\" means with force. Nothing in the passage describes the speeches as forceful, only as clear, expressive, and graceful. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
-
 {
-      "id": "V-L2-002",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Craft and Structure",
-        "topic": "Words in Context",
-        "skill": "Vocabulary in Context"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["vocabulary", "sentence completion"],
-
-      "stem": "As the vast quantity of evidence mounts from a wide variety of sources in favor of nationwide education reform, it is a surprise that national legislation has entertained <span class='blank'>_______</span> number of modifications to education policy. State legislators and the education secretary will seek to highlight this disparity at the next open sessions on education reform.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "id": "V-L2-002",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "As the vast quantity of evidence mounts from a wide variety of sources in favor of nationwide education reform, it is a surprise that Congress has enacted a <span class='blank'>_______</span> number of modifications to education policy. State legislators and the education secretary will seek to highlight this disparity at the next open sessions on education reform.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
   "choices": [
-    "a paltry",
-    "a sizeable",
-    "an unspecified",
-    "an indecisive"
-  ],
-  "answerIndex": 0,
-  "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions, use clues from the passage to determine what type of word or phrase fits in the blank. Look for signal words that show whether the blank should be a synonym, an antonym, or a cause-and-effect relationship to another part of the sentence.</div><div class='explanation-step'>Here, the passage states that there is &ldquo;a vast quantity of evidence&rdquo; supporting nationwide education reform, but follows this with &ldquo;it is a surprise that national legislation has entertained … number of modifications.&rdquo; The phrase &ldquo;it is a surprise&rdquo; signals contrast, suggesting that the number of modifications must be smaller than expected. Later, the passage refers to this as a &ldquo;disparity,&rdquo; reinforcing the idea of an unexpectedly small number of changes.</div><div class='explanation-step'><strong>A)</strong> &ldquo;paltry&rdquo; means small, and fits perfectly with the context of <em>surprisingly few modifications</em>. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;sizeable&rdquo; means large or significant, the opposite of what the passage suggests. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;unspecified&rdquo; means undefined or not stated, which doesn’t relate to the surprising smallness described. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;`indecisive&rdquo; means uncertain or hesitant, which describes a person’s behavior, not a number or quantity. Eliminate D.</div><br><br>This means <strong>A</strong> is the correct answer."
+  "prolific",
+  "sporadic",
+  "negligible",
+  "disparate"
+],
+"answerIndex": 2,
+"explanation": "<div class='explanation-step'>The passage says there is \"a vast quantity of evidence\" supporting nationwide education reform, but it then says \"it is a surprise\" that Congress has enacted a certain number of modifications. The word \"surprise\" signals a contrast, so the number of modifications must be much smaller than the evidence would suggest. The next sentence calls this a \"disparity,\" which supports the idea of a surprisingly small number.</div><div class='explanation-step'><strong>A)</strong> \"prolific\" means producing a great deal, so it suggests a large amount, which is the opposite of what the passage suggests. It also describes a producer, such as a writer, and not a number. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"sporadic\" means occurring at irregular intervals. It describes timing, not how many modifications there are. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"negligible\" means so small as to be hardly worth considering, which fits a surprisingly small number of modifications. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"disparate\" means distinct or very different from one another. It looks like \"disparity\" in the next sentence, but it does not describe a quantity. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
       "id": "V-L2-003",
@@ -1030,46 +1011,43 @@
   "explanation": "<div class='explanation-step'>For <em>Supporting or Weakening Claim</em> questions, first identify the <em>claim</em>. This passage discusses a filmmaker and his impact on how Native Americans are portrayed in film and television. The student claims that <em>Harjo has completely changed the &ldquo;stereotypical&rdquo; way Native Americans were portrayed, and that many Native peoples connect with his films.</em> The correct answer will include evidence that supports Harjo’s authentic and thorough representation of Native people.</div><div class='explanation-step'><strong>A)</strong> states that Harjo hires a diverse filmmaking crew that includes writers and actors who represent many Native perspectives. While this partially supports the claim by showing some authentic Native involvement, it doesn’t directly establish that Harjo’s films fully upend stereotypes. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> states that Harjo mimics the way Native Americans have always been portrayed in Hollywood. This contradicts the student’s claim—if Harjo were imitating those portrayals, his films would reinforce stereotypes rather than challenge them. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> states that Harjo’s entire regular cast and crew, including writers, are Native people who drive genuine storytelling. This directly supports the student’s claim that Harjo’s work provides an authentic lens reflecting Native experiences, as it shows that Native people themselves shape the narratives. Keep C.</div><div class='explanation-step'><strong>D)</strong> states that Harjo only films in Oklahoma to represent the Seminole Nation authentically. While this might show some cultural grounding, it’s too narrow; the student’s claim is about broader Native representation, not just one tribe or region. Eliminate D.</div><br><br>This means <strong>C</strong> is the correct answer."
 },
 {
-      "id": "V-L2-006",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-       "domain": "Craft and Structure",
-      "topic": "Text Structure and Purpose",
-      "skill": "Main Purpose"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["main idea", "main purpose"],
-
-      "stemSegments": [
-  {
-    "text": "The following text is from Ernest Hemingway’s 1940 novel <em>For Whom the Bell Tolls</em>.  Robert Jordan is an American fighting against the Fascists in Spain during the Spanish Civil War.",
-    "align": "left",
-    "style": "default"
+  "id": "V-L2-006",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Text Structure and Purpose",
+    "skill": "Main Purpose"
   },
-  {
-    "text": "He had not liked Gaylord's, the hotel in Madrid the Russians had taken over, when he first went there because it seemed too luxurious and the food was too good for a besieged city and the talk too cynical for a war. But I corrupted very easily, he thought. Why should you not have as good food as could be organized when you came back from something like this?",
-    "align": "left",
-    "style": "passage"
-  },
-  {
-    "text": "Which choice best states the main purpose of the text?",
-    "align": "left",
-    "style": "question"
-  }
-],
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["main idea", "main purpose"],
+  "stemSegments": [
+    {
+      "text": "The following text is from Ernest Hemingway's 1940 novel <em>For Whom the Bell Tolls</em>. Robert Jordan is an American fighting against the Fascists in Spain during the Spanish Civil War.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "He had not liked Gaylord's, the hotel in Madrid the Russians had taken over, when he first went there because it seemed too luxurious and the food was too good for a besieged city and the talk too cynical for a war. But I corrupted very easily, he thought. Why should you not have as good food as could be organized when you came back from something like this?",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "Which choice best states the main purpose of the text?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
   "choices": [
-    "To explain Jordan’s changing feelings about enjoying oneself and good things during a war.",
-    "To cast doubt on Jordan’s commitment to the war effort.",
-    "To describe Jordan’s disgust that people can enjoy luxuries during a war.",
-    "To highlight Jordan’s love of luxurious living."
+    "To explain Jordan's changing feelings about enjoying oneself and good things during a war.",
+    "To cast doubt on Jordan's commitment to the war effort by criticizing the people he meets in Madrid.",
+    "To describe Jordan's lasting disgust at the luxurious way the Russians live in a besieged city.",
+    "To highlight Jordan's love of luxurious living and his eagerness to enjoy it in a besieged city."
   ],
   "answerIndex": 0,
-  "explanation": "<div class='explanation-step'>For <em>Main Purpose</em> questions, it helps to come up with your own answer before looking at the choices. The correct answer should capture both the <em>tone</em> of the passage (often revealed by the verb at the start of the answer choice) and its <em>central idea or purpose</em>.</div><div class='explanation-step'>In this passage, Jordan had an idea about Gaylord's that it was too luxurious for wartime, but then he had a change of heart and felt that he should be able to enjoy &ldquo;good food&rdquo; during wartime. The main purpose, therefore, is to <em>describe that Jordan changed his mind and came to think it's okay to enjoy luxuries even during the war.</em>  At first, he judges Gaylord’s hotel as inappropriate for a war setting, but later he accepts that it’s reasonable to enjoy good food and comfort after hardship.</div><div class='explanation-step'><strong>A)</strong> The verb <em>explain</em> fits the reflective, introspective tone of the passage, and this choice directly captures Jordan’s changing feelings about enjoying luxuries during war. Keep A.</div><div class='explanation-step'><strong>B)</strong> The verb <em>cast doubt</em> implies that the passage questions Jordan’s loyalty to the war effort, but nothing in the text suggests his dedication is wavering. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The verb <em>describe</em> is neutral, but this choice focuses only on Jordan’s initial disgust, ignoring his later change of heart. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The phrase <em>highlight Jordan’s love of luxurious living</em> misrepresents the passage; Jordan doesn’t love luxury. He simply comes to accept it as okay to enjoy even during wartime. Eliminate D.</div><br><br>This means <strong>A</strong> is the correct answer."
+  "explanation": "<div class='explanation-step'>The text shows Jordan changing his mind. At first he judges Gaylord's as too luxurious for a city under siege. Then he admits he was \"corrupted very easily\" and asks why he should not enjoy good food after coming back from the fighting. The main purpose is to explain this shift in his attitude toward comfort during a war.</div><div class='explanation-step'><strong>A)</strong> The verb <em>explain</em> fits the reflective tone of the passage, and this choice captures Jordan's changing feelings about enjoying good things during a war. Keep A.</div><div class='explanation-step'><strong>B)</strong> This choice says the passage casts doubt on Jordan's commitment. Nothing in the text questions his dedication, and the passage does not criticize the people around him. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This choice covers only Jordan's first reaction. It ignores that he later accepts the luxury, and the word \"lasting\" contradicts that change. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This choice says Jordan loves luxury and is eager to enjoy it. The text shows that he first disliked the luxury and then came to accept it, not that he craves it. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
       "id": "V-L2-007",
@@ -1474,46 +1452,45 @@
     "answerIndex": 1,
     "explanation": "<div class='explanation-step'>For <em>According to the Text</em> questions, the correct answer will be directly stated in the passage. The passage says cities have begun removing highways &ldquo;citing studies showing that their removal often revitalizes surrounding neighborhoods and reduces rather than increases traffic.&rdquo;</div><div class='explanation-step'><strong>A)</strong> The passage does not mention property values or limit the benefits to wealthy neighborhoods. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This directly paraphrases the passage's explanation. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage says planners argued highways would reduce congestion — it does not say this was proven wrong or that planners now believe highways never worked. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Federal funding is never mentioned in the passage. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
-  
   {
-    "id": "V-L2-021",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Text Structure and Purpose",
-      "skill": "Overall Structure"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["overall structure", "science prose", "Darwin"],
-    "stemSegments": [
-      {
-        "text": "The following text is from Charles Darwin&rsquo;s <em>On the Origin of Species</em>, first published in 1859.",
-        "align": "left",
-        "style": "default"
-      },
-      {
-        "text": "It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us.",
-        "align": "left",
-        "style": "passage"
-      },
-      {
-        "text": "Which choice best describes the overall structure of the text?",
-        "align": "left",
-        "style": "question"
-      }
-    ],
-    "choices": [
-      "It presents a scientific hypothesis and then provides experimental evidence to support it.",
-      "It describes a vivid natural scene and uses it as a foundation for a broader philosophical reflection.",
-      "It contrasts the complexity of animal life with the relative simplicity of plant life.",
-      "It argues that the laws governing nature remain undiscovered and require further scientific investigation."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Overall Structure</em> questions, identify what each part of the passage is doing. This passage begins with a detailed sensory description of a natural scene (the entangled bank), then shifts to a reflection on what that scene implies — that all its complexity has been produced by natural laws.</div><div class='explanation-step'><strong>A)</strong> The passage does not present a hypothesis or offer experimental evidence — it observes and reflects. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This accurately describes the two-part structure: vivid description of nature, followed by a philosophical observation about natural laws. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage does not contrast animals and plants — both are presented as equally complex products of natural laws. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Darwin says the laws are &ldquo;acting around us,&rdquo; suggesting they are observable and known, not undiscovered. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L2-021",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Text Structure and Purpose",
+    "skill": "Overall Structure"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["overall structure", "science prose", "Darwin"],
+  "stemSegments": [
+    {
+      "text": "The following text is from Charles Darwin's <em>On the Origin of Species</em>, first published in 1859.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us.",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "Which choice best describes the overall structure of the text?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "It begins with a general claim about nature and then offers several examples to support it.",
+    "It describes a natural scene in detail and then reflects on what that scene suggests about its origins.",
+    "It presents a scientific puzzle about living things and then proposes a solution to it.",
+    "It compares two contrasting natural settings and then states which one is more complex."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The text is a single sentence, but it has two parts. The first part describes an entangled bank, listing the plants, birds, insects, and worms found there. The second part, which begins with \"and to reflect that,\" steps back and says that all of these forms \"have all been produced by laws acting around us.\" The structure is a detailed description followed by a reflection on what it means.</div><div class='explanation-step'><strong>A)</strong> The text does not open with a general claim. It opens with a description of the bank, and the claim about natural laws comes last. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This matches the two parts of the text, a detailed description of a scene followed by a reflection on how its forms came to exist. Keep B.</div><div class='explanation-step'><strong>C)</strong> The text does not pose a puzzle or propose a solution. It observes the scene and reflects on it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The text describes only one setting, the entangled bank, and does not compare it with another or rank anything. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
 {
     "id": "V-L2-022",
     "type": "mcq",
@@ -1764,33 +1741,33 @@
     "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions, use the surrounding context to determine which word most logically and precisely completes the text.</div><div class='explanation-step'>The passage describes a director who presented facts without steering viewers toward a particular interpretation. The blank must capture this quality of not taking sides or imposing a viewpoint.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Impartial&rdquo; means not favoring any side, which precisely captures the director&rsquo;s approach of presenting facts and letting viewers decide. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Superficial&rdquo; means lacking depth. The passage describes a careful, deliberate approach, not a shallow one. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Provocative&rdquo; means intended to stir strong reactions or controversy, which contradicts the director&rsquo;s neutral approach. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Sentimental&rdquo; means overly emotional or nostalgic, which does not match the objective tone described. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
 },
 {
-    "id": "V-L2-030",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The city council's decision to demolish the historic theater was met with <span class='blank'>_______</span> from longtime residents, many of whom had attended performances there for decades and viewed the building as an irreplaceable part of the community's identity.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "indifference",
-      "curiosity",
-      "resistance",
-      "confusion"
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions, use the surrounding context to determine which word most logically and precisely completes the text.</div><div class='explanation-step'>The passage describes residents who had deep personal connections to the theater and viewed it as irreplaceable. The blank describes their reaction to the demolition decision.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Indifference&rdquo; means a lack of concern. Residents who valued the building deeply would not be indifferent to its demolition. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Curiosity&rdquo; implies interest without a strong emotional stake. The passage describes residents with deep personal connections, suggesting a stronger reaction. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Resistance&rdquo; means active opposition, which fits residents who cared deeply about preserving a building they considered irreplaceable. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Confusion&rdquo; implies the residents did not understand the decision. The passage does not suggest they were puzzled — they were emotionally invested. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-030",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The city council's decision to demolish the historic theater was met with <span class='blank'>_______</span> from longtime residents, many of whom had attended performances there for decades, viewed the building as an irreplaceable part of the community's identity, and quickly organized a petition to save it.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "deference",
+    "nostalgia",
+    "defiance",
+    "ambivalence"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The blank describes how longtime residents reacted to the council's decision. The passage says they viewed the theater as \"irreplaceable\" and \"quickly organized a petition to save it.\" These details show that the residents openly opposed the council, so the blank needs a word meaning <em>bold resistance to authority</em>.</div><div class='explanation-step'><strong>A)</strong> \"deference\" means respectful yielding to someone's decision. Residents who organized a petition against the council were not yielding to it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"nostalgia\" means a sentimental longing for the past. The residents may have felt it, but it does not describe their reaction to the decision, and it does not explain the petition. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"defiance\" means open resistance to authority, which fits residents who responded to the council's decision with a petition. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"ambivalence\" means having mixed feelings. The residents viewed the theater as \"irreplaceable\" and acted quickly to save it, so their feelings were not mixed. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
     "id": "V-L2-031",
@@ -2249,42 +2226,42 @@
     "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to illustrate that birds use multiple navigational cues.</div><div class='explanation-step'><strong>A)</strong> This names three specific cues from the notes &mdash; the sun, star patterns, and Earth&rsquo;s magnetic field &mdash; and shows that birds switch between them depending on conditions. This directly illustrates the use of multiple cues. Keep A.</div><div class='explanation-step'><strong>B)</strong> This is a strong trap: it uses specific data from the notes, but it focuses on what happens when one cue is removed rather than illustrating that multiple cues exist. It supports a different claim about the importance of magnetic navigation. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This describes the biological mechanism behind one cue in detail but does not illustrate the use of multiple cues. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This refers to navigational challenges rather than navigational cues, and it does not illustrate the use of multiple systems. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
 },
   {
-    "id": "V-L2-046",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "vocabulary",
-      "words in context"
-    ],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The committee&rsquo;s report was thorough, citing dozens of studies and interviewing hundreds of stakeholders over the course of two years. Its conclusions, however, were <span class='blank'>_______</span>: rather than recommending bold action, it called for further review and additional consultation."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "controversial",
-      "delayed",
-      "cautious",
-      "incomplete"
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions, use the surrounding context to determine which word or phrase most logically and precisely completes the text.</div><div class='explanation-step'>The passage contrasts the committee&rsquo;s thorough process with its conclusions, which fell short of &ldquo;bold action.&rdquo;</div><div class='explanation-step'><strong>A)</strong> &ldquo;Controversial&rdquo; implies disagreement or conflict, but the passage focuses on the conclusions being weak, not disputed. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Delayed&rdquo; refers to timing, but the passage is describing the nature of the conclusions, not when they arrived. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Cautious&rdquo; captures the sense of holding back from bold action, which fits the contrast the passage draws. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Incomplete&rdquo; suggests something is missing or unfinished, but the conclusions are described as deliberately restrained, not unfinished. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-046",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": [
+    "vocabulary",
+    "words in context"
+  ],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The committee's report was thorough, citing dozens of studies and interviewing hundreds of stakeholders over the course of two years. Its conclusions, however, were <span class='blank'>_______</span>. Rather than recommending bold action, the report called for further review and additional consultation."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "contentious",
+    "protracted",
+    "noncommittal",
+    "cursory"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The word \"however\" signals a contrast between the committee's thorough process and its conclusions. The next sentence explains the conclusions. The report did not recommend \"bold action\" and instead called for \"further review and additional consultation.\" The blank needs a word meaning <em>avoiding a firm position</em>.</div><div class='explanation-step'><strong>A)</strong> \"contentious\" means likely to cause disagreement. The passage never says the conclusions were disputed, only that they did not take a strong stand. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"protracted\" means lasting a long time. The two-year process may fit this word, but the blank describes the conclusions, not the length of the work. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"noncommittal\" means avoiding a definite position, which fits a report that recommends more review in place of action. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"cursory\" means done quickly and without attention to detail. The first sentence says the report was thorough, so this is the opposite of what the passage says. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
     "id": "V-L2-047",
     "type": "mcq",
@@ -2529,70 +2506,70 @@
     "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to present evidence that habitat loss is a significant factor in the decline.</div><div class='explanation-step'><strong>A)</strong> This states that the population has declined but does not provide evidence about habitat loss specifically. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This focuses on climate change, not habitat loss, and actually introduces an alternative explanation rather than supporting the stated goal. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This cites a specific, quantified example of habitat loss (165 million acres of milkweed eliminated) and explains why it matters (milkweed is the only food source for caterpillars). It directly supports the claim that habitat loss is a significant factor. Keep C.</div><div class='explanation-step'><strong>D)</strong> This focuses on conservation efforts and acknowledges continued decline but does not present evidence about habitat loss as a cause. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
   },
 {
-    "id": "V-L2-054",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "vocabulary",
-      "words in context"
-    ],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The archaeologist's initial excitement gave way to frustration as the dig site yielded only <span class='blank'>_______</span> evidence — a few shards of pottery, a corroded coin, and some animal bones — making it impossible to draw firm conclusions about who had inhabited the settlement or when."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "misleading",
-      "ancient",
-      "incomplete",
-      "scattered"
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions, use the surrounding context to determine which word most logically and precisely completes the text.</div><div class='explanation-step'>The passage describes evidence consisting of only a few items — shards, a coin, some bones — and states this makes firm conclusions impossible. The blank calls for a word that describes evidence that is only partial and insufficient.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Misleading&rdquo; implies the evidence pointed in a wrong direction, but the passage says only that conclusions were impossible, not that the evidence was deceptive. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Ancient&rdquo; describes the age of the evidence, not its quantity or quality. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Incomplete&rdquo; captures the sense that the evidence was only partial — not enough to draw conclusions. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Scattered&rdquo; refers to physical distribution, not to the insufficiency of the evidence. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-054",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
-{
-    "id": "V-L2-055",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": [
+    "vocabulary",
+    "words in context"
+  ],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The archaeologist's initial excitement gave way to frustration as the dig site yielded only <span class='blank'>_______</span> evidence, namely a few shards of pottery, a corroded coin, and some animal bones. This made it impossible to draw firm conclusions about who had inhabited the settlement or when."
     },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The urban planning commission had spent months developing a proposal that all parties initially seemed to support. When the vote finally came, however, two council members who had expressed enthusiasm for the project <span class='blank'>_______</span>, casting the deciding votes against it.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "abstained",
-      "objected",
-      "relented",
-      "capitulated"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions, use the surrounding context to determine which word most logically and precisely completes the text.</div><div class='explanation-step'>The passage describes council members who had been enthusiastic but then cast the deciding votes against the proposal. The blank must capture this act of active opposition that directly contradicts their earlier support.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Abstained&rdquo; means declined to vote either way. The passage says they cast deciding votes against it, so they did not abstain. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Objected&rdquo; means actively opposed, which fits: they voted against the proposal despite having expressed enthusiasm for it. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Relented&rdquo; means gave in after resistance, implying they ultimately voted in favor — the opposite of what the passage describes. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Capitulated&rdquo; also means gave in or surrendered, implying they voted in favor under pressure. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "voluminous",
+    "spurious",
+    "tangible",
+    "fragmentary"
+  ],
+  "answerIndex": 3,
+  "explanation": "<div class='explanation-step'>The blank describes the evidence the dig site yielded. The passage lists only a few small items, which includes broken pieces and a corroded coin, and says this made firm conclusions impossible. The blank needs a word meaning <em>made up of small, incomplete pieces</em>.</div><div class='explanation-step'><strong>A)</strong> \"voluminous\" means large in quantity, which is the opposite of the few items the passage lists. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"spurious\" means false or not genuine. The passage says the evidence was too limited, not that it was fake. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"tangible\" means able to be touched or physically real. The items are physical, but the word does not explain why firm conclusions were impossible. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"fragmentary\" means consisting of small, broken, or incomplete parts, which fits shards, a corroded coin, and a few bones that cannot support firm conclusions. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L2-055",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The urban planning commission had spent months developing a proposal that all parties initially seemed to support. When the vote finally came, however, two council members who had expressed enthusiasm for the project <span class='blank'>_______</span> their earlier support, casting the deciding votes against it.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+  "reaffirmed",
+  "tempered",
+  "retracted",
+  "justified"
+],
+"answerIndex": 2,
+"explanation": "<div class='explanation-step'>The word \"however\" signals a reversal. All parties \"initially seemed to support\" the proposal, but two council members who had been enthusiastic cast \"the deciding votes against it.\" The blank needs a verb meaning <em>took back</em>, since it takes the object \"their earlier support.\"</div><div class='explanation-step'><strong>A)</strong> \"reaffirmed\" means confirmed again, which is the opposite of what the members did when they voted against the proposal. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"tempered\" means softened or moderated. Casting the deciding votes against the proposal is a complete reversal, not a softening. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"retracted\" means took back something said or offered earlier, which fits members who had shown enthusiasm and then voted against the proposal. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"justified\" means explained or defended. The members did not defend their earlier support, they abandoned it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
     {
       "id": "V-L2-056",
@@ -2621,42 +2598,42 @@
   "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested</strong>. Here, the answer choices offer different ways of joining two clauses, so this question focuses on <strong>Sentence Structure (Run-ons and Fragments)</strong>. </div><div class='explanation-step'>To answer, determine whether the clauses before and after the blank are independent or dependent. The first clause (&ldquo;The term `dwarf planet'…was adopted&rdquo;) has a subject (<em>term</em>) and a verb (<em>was</em>), so it’s independent. The clause after the blank (&ldquo;it was ultimately used...&rdquo;) also has both a subject (term) and a verb (was), making it another independent clause. Two independent clauses must be joined with a semicolon, a comma and a coordinating conjunction (for, and, nor, but, or, yet, so), or by separating them into two sentences.</div><div class='explanation-step'><strong>A)</strong>&ldquo;planets and&rdquo;  includes a conjunction but no comma, so it creates in a run-on.  Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;planets, and&rdquo; correctly separates the two independent clauses into two complete sentences.  Keep B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;planets&rdquo; lacks any punctuation or conjunction to connect the clauses, creating a run-on. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;planets,&rdquo; uses a comma but no conjunction, again creating a run-on. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>."
 },
   {
-    "id": "V-L2-057",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "vocabulary",
-      "words in context"
-    ],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "Although the two researchers had reached the same conclusion, their methods were entirely <span class='blank'>_______</span>: one relied on large-scale survey data collected over a decade, while the other drew exclusively on close readings of historical documents."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "unreliable",
-      "innovative",
-      "distinct",
-      "controversial"
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions, use the surrounding context to determine which word or phrase most logically and precisely completes the text.</div><div class='explanation-step'>The passage contrasts two methods — one using survey data, one using historical documents — making clear they are very different from each other. &ldquo;Divergent&rdquo; describes how the methods differ.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Unreliable&rdquo; would imply the methods were flawed, but the passage does not question their validity. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Innovative&rdquo; implies novelty, but the passage is about the difference between the two methods, not their originality. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Distinct&rdquo; captures the sense that the methods were clearly different from each other, which matches the contrast described. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Controversial&rdquo; implies disagreement or debate about the methods, but the passage only describes their differences, not any dispute. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-057",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": [
+    "vocabulary",
+    "words in context"
+  ],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "Although the two researchers had reached the same conclusion, their methods were entirely <span class='blank'>_______</span>. One relied on large-scale survey data collected over a decade, while the other drew exclusively on close readings of historical documents."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "derivative",
+    "incompatible",
+    "divergent",
+    "rigorous"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The word \"although\" signals a contrast. The researchers reached the same conclusion, but their methods were very different. The next sentence confirms this by describing one method that used survey data and another that used historical documents. The blank needs a word meaning <em>going in different directions</em>.</div><div class='explanation-step'><strong>A)</strong> \"derivative\" means copied from or based on another source. The two methods are described as completely different, so neither is based on the other. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"incompatible\" means unable to exist or work together. Both methods led to the same conclusion, so they clearly worked. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"divergent\" means developing in different directions, which fits methods that share nothing but their result. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"rigorous\" means thorough and strict. The passage describes how the methods differ, not how careful they were. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
 {
   "id": "V-L2-058",
   "type": "mcq",
@@ -2677,7 +2654,7 @@
     {
       "style": "default",
       "align": "left",
-      "text": "The city council expected its plan for a pedestrian bridge over the river to be popular, but many residents were <span class='blank'>_______</span> about it, praising the shorter walk to the train station while also worrying that the bridge would draw crowds to their quiet street."
+      "text": "The city council expected its plan for a pedestrian bridge over the river to be popular, but many residents offered only <span class='blank'>_______</span> approval, praising the shorter walk to the train station while also worrying that the bridge would draw crowds to their quiet street."
     },
     {
       "style": "question",
@@ -2686,13 +2663,13 @@
     }
   ],
   "choices": [
-    "indifferent",
-    "enthusiastic",
-    "ambivalent",
-    "apprehensive"
+    "effusive",
+    "tacit",
+    "qualified",
+    "unanimous"
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>The blank describes how many residents felt about the bridge. The sentence gives two reactions from the same people, praise for the shorter walk and worry about crowds, so the word must describe mixed feelings.</div><div class='explanation-step'><strong>A)</strong> \"indifferent\" means not caring either way. The residents clearly care, since they praise one effect and worry about another. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"enthusiastic\" means eager and positive. This fits the praise but ignores the worry. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"ambivalent\" means having both positive and negative feelings at once. This matches the praise and the worry. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"apprehensive\" means anxious or uneasy. This fits the worry but ignores the praise. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The word \"only\" and the phrase \"but many residents\" show that the approval was limited. Residents praised one effect of the bridge but also worried about another. The blank needs a word meaning <em>approval that comes with reservations</em>.</div><div class='explanation-step'><strong>A)</strong> \"effusive\" means enthusiastic without restraint. Residents who worry about crowds are not showing unrestrained approval. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"tacit\" means understood without being spoken. The residents openly praised the bridge, so their approval was spoken. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"qualified\" means limited by conditions or reservations, which matches residents who approve of one effect while worrying about another. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"unanimous\" means shared by everyone. The passage says only \"many residents,\" and their approval came with worries, so it was not complete agreement. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
     "id": "V-L2-059",
@@ -2822,7 +2799,48 @@
     "answerIndex": 1,
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The answer choices are different verb forms, so this question tests <strong>Verb Tense</strong>.</div><div class='explanation-step'>The sentence describes two past events: the storm knocking out communications, and the rescue team arriving. The storm&rsquo;s action happened before the team arrived. When one past action precedes another, the earlier action takes the past perfect tense: &ldquo;had + past participle.&rdquo;</div><div class='explanation-step'><strong>A)</strong> &ldquo;Has&rdquo; is present perfect and refers to an action connected to the present, not to a sequence of past events. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Had&rdquo; correctly forms the past perfect (&ldquo;had knocked&rdquo;), indicating the storm&rsquo;s action was completed before the team arrived. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Was&rdquo; forms a past progressive (&ldquo;was knocked&rdquo;), which implies the action was ongoing at a point in the past rather than completed before another past event. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Have&rdquo; is plural present perfect and does not agree with the singular subject &ldquo;the storm.&rdquo; Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
-
+{
+  "id": "V-L2-064",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Cross-Text Connections",
+    "skill": "Cross-Text Connections"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": [
+    "cross-text connections",
+    "paired texts"
+  ],
+  "stemSegments": [
+    {
+      "style": "passage",
+      "align": "left",
+      "text": "<strong>Text 1</strong><br>Ecologists increasingly rely on data collected by volunteer birdwatchers to track migration patterns. In one survey of eastern North America, volunteers submitted over two million sightings in a single season, a volume no team of professional researchers could match. Because volunteers report from far more locations than any professional survey can cover, their data offers a more complete picture of how species move across the continent than traditional methods can."
+    },
+    {
+      "style": "passage",
+      "align": "left",
+      "text": "<strong>Text 2</strong><br>Volunteer sightings do provide enormous volume, but volume alone does not guarantee a complete picture. Volunteers tend to submit observations from parks, backyards, and roadsides, places that are easy to reach, while remote forests and wetlands go largely unobserved. As a result, the data may reveal where people look for birds more than where birds actually travel."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that volunteer data offers a more complete picture of migration?"
+    }
+  ],
+  "choices": [
+    "By arguing that volunteers frequently misidentify the species they report, which makes their sightings unreliable.",
+    "By agreeing that volunteer data is more complete than professional data but cautioning that it is harder to analyze.",
+    "By pointing out that a large number of sightings does not ensure coverage of the places birds travel, since volunteers observe mostly in easily reached areas.",
+    "By recommending that professional researchers replace volunteers in migration studies so that remote areas are surveyed."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>Text 1 claims that volunteer data is more complete because it covers far more locations. To predict the response of Text 2, find the part of Text 2 that challenges that claim.</div><div class='explanation-step'>Text 2 grants that volunteers provide \"enormous volume\" but says that \"volume alone does not guarantee a complete picture.\" It then explains that volunteers report from places that are \"easy to reach,\" while \"remote forests and wetlands go largely unobserved.\"</div><div class='explanation-step'><strong>A)</strong> Text 2 never mentions misidentified species. Its concern is where volunteers observe, not whether they identify birds correctly. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Text 2 does not agree that the data is more complete. It argues that the data leaves out important areas, and it says nothing about analysis. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches Text 2, which says large volume does not ensure a complete picture because volunteers observe mainly in easily reached places. Keep C.</div><div class='explanation-step'><strong>D)</strong> Text 2 does not recommend replacing volunteers or say who should survey remote areas. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
 {
       "id": "V-L3-001",
       "type": "mcq",
@@ -2970,46 +2988,43 @@
   "explanation": "<div class='explanation-step'>For <em>Sentence Function</em> questions, it helps to read the sentence before and after the underlined sentence. Identify what the underlined sentence does in relation to the previous sentence (i.e. introduces a new idea, supports a claim, contrasts with earlier information, etc.).</div><div class='explanation-step'>Here, the passage vividly describes a dramatic sunset before a storm, using detailed visual imagery and color. The underlined sentence shifts slightly from this description to a comment about how artists reacted to the scene, noting that painters captured it and that their work would likely be displayed publicly. The function of the underlined sentence is <em>to highlight the beauty of the sunset since artists were inspired to paint it, and those paintings are worthy of publication.</em></div><div class='explanation-step'><strong>A)</strong> states that its purpose is to shift the focus to a broader historical context. This is incorrect; the sentence remains focused on the same event, not a larger historical context. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> states that its purpose is to introduce skepticism about artists’ roles, but there is no doubt or criticism here, only admiration. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> states that its purpose is to emphasize how the natural scene inspired artistic interpretation of its symbolic meaning. This fits perfectly, since it shows that the scene’s striking beauty led artists to depict it. Keep C.</div><div class='explanation-step'><strong>D)</strong> states that the purpose of the sentence is to suggest the scene’s visual impact was overestimated, but the tone is admiring, not dismissive. Eliminate D.</div><br><br>This means <strong>C</strong> is the correct answer."
 },
 {
-      "id": "V-L3-006",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-       "domain": "Craft and Structure",
-      "topic": "Text Structure and Purpose",
-      "skill": "Main Purpose"
-      },
-
-      "level": 3,
-      "set": "Verbal Practice",
-      "tags": ["main idea", "main purpose"],
-
-      "stemSegments": [
-  {
-    "text": "The following text is adapted from H.G. Wells’ 1895 dystopian novel The Time Machine.  A character referred to as the Time Traveller has just demonstrated his time machine to his friends by making it vanish before their eyes.",
-    "align": "left",
-    "style": "default"
+  "id": "V-L3-006",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Inferences",
+    "skill": "Inferences"
   },
-  {
-    "text": "I think that at that time none of us quite believed in the Time Machine. The fact is, the Time Traveller was one of those men who are too clever to be believed: you never felt that you saw all round him; you always suspected some subtle reserve, some ingenuity in ambush, behind his lucid frankness. Had Filby shown the model and explained the matter in the Time Traveller’s words, we should have shown him far less scepticism. For we should have perceived his motives: a pork butcher could understand Filby. But the Time Traveller had more than a touch of whim among his elements, and we distrusted him. Things that would have made the fame of a less clever man seemed tricks in his hands.",
-    "align": "left",
-    "style": "passage"
-  },
-  {
-    "text": "Based on the text, what does the narrator think about the Time Traveller’s presentation of the Time Machine?",
-    "align": "left",
-    "style": "question"
-  }
-],
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["inferences", "narrator's perspective"],
+  "stemSegments": [
+    {
+      "text": "The following text is adapted from H.G. Wells's 1895 novel <em>The Time Machine</em>. A character referred to as the Time Traveller has just demonstrated his time machine to his friends by making it vanish before their eyes.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "I think that at that time none of us quite believed in the Time Machine. The fact is, the Time Traveller was one of those men who are too clever to be believed: you never felt that you saw all round him; you always suspected some subtle reserve, some ingenuity in ambush, behind his lucid frankness. Had Filby shown the model and explained the matter in the Time Traveller's words, we should have shown him far less scepticism. For we should have perceived his motives: a pork butcher could understand Filby. But the Time Traveller had more than a touch of whim among his elements, and we distrusted him. Things that would have made the fame of a less clever man seemed tricks in his hands.",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "Based on the text, what does the narrator think about the Time Traveller's presentation of the Time Machine?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
   "choices": [
-    "If the Time Traveller was famous, the Time Machine would be believable.",
-    "If the Time Machine was presented by Filby, it would have been less believable.",
-    "If a pork butcher presented the Time Machine, it would have been more believable.",
-    "If the Time Machine was presented by somebody less intelligent than the Time Traveller, it would have been more believable."
+    "If the Time Traveller were famous, the Time Machine would be believable.",
+    "If Filby had presented the Time Machine, it would have been less believable.",
+    "If a pork butcher had presented the Time Machine, it would have been more believable.",
+    "If someone less clever had presented the Time Machine, it would have been more believable."
   ],
   "answerIndex": 3,
-  "explanation": "<div class='explanation-step'>For <em>According to the Text</em> questions, the correct answer will be directly supported by the passage, though often expressed in slightly different wording. Use process of elimination to find the answer that matches what the text explicitly or logically states.</div><div class='explanation-step'>Here, a character named the Time Traveller presents a time machine to his friends, but he is &ldquo;too clever to be believed.&rdquo; If Filby (another character), had presented the Time Machine, his friend &ldquo;should have shown him far less scepticism.&rdquo; The narrator also adds that &ldquo;a pork butcher could understand Filby,&rdquo; suggesting that Filby, a more ordinary man, would have seemed more believable. The narrator thinks that the Time Traveller's presentation is <em>less believable coming from him, rather than an ordinary person like Filby.</em></div><div class='explanation-step'><strong>A)</strong> states that if the Time Traveller was famous, the Time Machine would be believable. The text never mentions fame, so eliminate A.</div><div class='explanation-step'><strong>B)</strong> states that if the Time Machine was presented by Filby, it would have been less believable. This directly contradicts the passage, which says they would have been <em>less sceptical</em> if Filby had shown it. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> states that if a pork butcher presented the Time Machine, it would have been more believable. The pork butcher is only mentioned as someone who could understand Filby, not as a presenter. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> states that if the Time Machine was presented by somebody less intelligent than the Time Traveller, it would have been more believable. This matches the narrator’s reasoning—because the Time Traveller was &ldquo;too clever,&rdquo; his audience distrusted him. This means <strong>D</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The question asks what the narrator thinks, and the text does not state it in one sentence. Combine the narrator's remarks to see what he would conclude.</div><div class='explanation-step'>The narrator says the Time Traveller was \"too clever to be believed\" and that people \"suspected some subtle reserve\" behind his frankness. He adds that if Filby had shown the model, \"we should have shown him far less scepticism,\" and that things that would have made \"the fame of a less clever man seemed tricks in his hands.\" Together, these lines show that the Time Traveller's cleverness made his demonstration less convincing, and that a less clever presenter would have been believed more.</div><div class='explanation-step'><strong>A)</strong> The text mentions fame only as something a demonstration would have brought a less clever man. It does not say the Time Machine would be believable if the Time Traveller were famous. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The narrator says the audience would have shown \"far less scepticism\" if Filby had presented it, so it would have been more believable, not less. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The pork butcher appears only in a remark that his motives would have been easy to understand. The text never says he would present the machine or be believed. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This matches the narrator's reasoning. Because the Time Traveller was \"too clever,\" his audience distrusted him, and a less clever presenter would have seemed more believable. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L3-007",
@@ -3547,72 +3562,72 @@
   "explanation": "<div class='explanation-step'>The goal is to show that a strength of the road network, its ability to move people and messages quickly, also helped the conquerors. The correct answer must connect a benefit of the roads to the Inca with their later use by the Spanish.</div><div class='explanation-step'><strong>A)</strong> This choice mentions the Spanish use of the roads, but it does not name any strength of the network for the Inca. It covers only half of the goal. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This choice describes how the roads were built and what they included, but it never mentions the Spanish. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This choice names a strength of the network, fast communication across the empire, and says the same roads helped the Spanish conquer it. This accomplishes the goal. Keep C.</div><div class='explanation-step'><strong>D)</strong> This choice mentions both the roads and the conquest, but it presents them as two unrelated facts. It does not show that the roads helped the conquerors. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-023",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Text Structure and Purpose",
-      "skill": "Function of a Sentence"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["sentence function", "humanities", "Tocqueville"],
-    "stemSegments": [
-      {
-        "text": "The following text is from Alexis de Tocqueville&rsquo;s <em>Democracy in America</em>, first published in 1835.",
-        "align": "left",
-        "style": "default"
-      },
-      {
-        "text": "I know of no country in which there is so little independence of mind and real freedom of discussion as in America. In America the majority raises formidable barriers around the liberty of opinion; within these barriers an author may write what he pleases, but woe to him if he goes beyond them. <u>Not that he is in danger of an auto-da-f&eacute;, but he is exposed to continued obloquy and persecution.</u>",
-        "align": "left",
-        "style": "passage"
-      },
-      {
-        "text": "Which choice best describes the function of the underlined sentence in the text?",
-        "align": "left",
-        "style": "question"
-      }
-    ],
-    "choices": [
-      "It introduces a counterargument that Tocqueville will go on to refute.",
-      "It clarifies the nature of the consequences faced by dissenters, distinguishing social censure from physical violence.",
-      "It provides a historical example of censorship in order to support the preceding claim.",
-      "It suggests that American society has grown more tolerant than European societies of the period."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Function of a Sentence</em> questions, read the sentence before and after the underlined sentence to understand what it does in context. The preceding sentence warns that an author faces consequences for crossing the majority&rsquo;s barriers. The underlined sentence then specifies what kind of consequences: not physical violence (auto-da-f&eacute; refers to execution by burning) but social persecution (obloquy means public disgrace).</div><div class='explanation-step'><strong>A)</strong> The sentence does not introduce a counterargument — it elaborates on the previous claim by specifying the type of punishment. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This precisely describes the sentence&rsquo;s function: it distinguishes what the danger is not (physical violence) from what it is (social censure and persecution). Keep B.</div><div class='explanation-step'><strong>C)</strong> The sentence does not cite a historical example — an auto-da-f&eacute; is mentioned only as a contrast to clarify what kind of danger is not present. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Tocqueville is criticizing American society, not praising its tolerance relative to Europe. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-023",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Text Structure and Purpose",
+    "skill": "Function of a Sentence"
   },
-  {
-    "id": "V-L3-024",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["sentence function", "humanities", "Tocqueville"],
+  "stemSegments": [
+    {
+      "text": "The following text is from Alexis de Tocqueville's <em>Democracy in America</em>, first published in 1835.",
+      "align": "left",
+      "style": "default"
     },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The economist's forecast proved remarkably <span class='blank'>_______</span>: every major prediction she had made eighteen months earlier, from the direction of interest rates to the pace of job growth, aligned closely with the data that ultimately emerged.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "ambitious",
-      "prescient",
-      "cautious",
-      "contested"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For more challenging <em>Words in Context</em> questions, two or more choices may often seem plausible. The correct answer must be the most precise fit given the surrounding context.</div><div class='explanation-step'>The passage describes a forecast made eighteen months earlier that turned out to closely match what actually happened. The blank must capture the quality of having accurately predicted future events.</div><div class='explanation-step'><strong>A)</strong> \"Ambitious\" describes the scale or boldness of a goal, not the accuracy of a prediction. A forecast can be ambitious without being accurate. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"Prescient\" means having accurate knowledge of future events before they occur, which precisely captures a forecast that correctly predicted interest rates and job growth eighteen months in advance. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"Cautious\" describes the approach taken rather than its accuracy. A cautious forecast that turned out to be correct would still be described as accurate or prescient, not cautious. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Contested\" means disputed or challenged, but the passage describes a forecast that proved accurate, not one that was debated. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+    {
+      "text": "I know of no country in which there is so little independence of mind and real freedom of discussion as in America. In America the majority raises formidable barriers around the liberty of opinion; within these barriers an author may write what he pleases, but woe to him if he goes beyond them. <u>Not that he is in danger of an auto-da-f&eacute;, but he is exposed to continued obloquy and persecution.</u>",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "Which choice best describes the function of the underlined sentence in the text?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "It concedes that censorship in America is less harsh than it is elsewhere.",
+    "It specifies the form that the punishment for crossing the barriers takes.",
+    "It illustrates the preceding claim with an example of a punished author.",
+    "It reinforces the preceding claim by likening censorship to an execution."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The sentence before the underlined one says an author who crosses the majority's barriers will suffer, with the words \"woe to him.\" The underlined sentence then says what that suffering is. It is not an \"auto-da-f&eacute;,\" which refers to an execution by burning, but \"continued obloquy and persecution,\" meaning public disgrace and harassment. The sentence therefore explains the form the punishment takes.</div><div class='explanation-step'><strong>A)</strong> The first sentence says there is no country with \"so little independence of mind\" as America, so the author does not think American censorship is mild. The sentence describes a different kind of punishment, not a milder one. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This matches the sentence, which tells the reader what kind of punishment follows when an author crosses the barriers. Keep B.</div><div class='explanation-step'><strong>C)</strong> The sentence does not describe any particular author or event. It makes a general statement about what any author would face. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The sentence mentions an execution only to say it is not the danger. It does not compare American censorship to an execution. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
+  {
+  "id": "V-L3-024",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "Few analysts anticipated the downturn, which made economist Lena Okafor's forecast, published eighteen months before it began, seem all the more <span class='blank'>_______</span> to her colleagues.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "meticulous",
+    "prescient",
+    "fortuitous",
+    "conventional"
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The passage says that few analysts anticipated the downturn, but Okafor's forecast came eighteen months before it began. That detail suggests she saw it coming when most others did not. The blank needs a word describing someone who knew what would happen before it did.</div><div class='explanation-step'><strong>A)</strong> \"meticulous\" means careful and precise. The passage says nothing about how carefully she worked, only about what she predicted and when. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"prescient\" means having knowledge of events before they happen, which fits a forecast that anticipated a downturn that most analysts missed. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"fortuitous\" means happening by lucky chance. The passage does not suggest the forecast was a lucky guess, and the word describes events, not a forecast. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"conventional\" means following accepted ideas. Since few analysts anticipated the downturn, her forecast was the opposite of conventional. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
     "id": "V-L3-025",
@@ -3638,27 +3653,27 @@
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, a sentence beginning with a participial phrase tests <strong>Modifier Placement</strong>. When a sentence opens with a participial phrase, the noun immediately following the comma must be the person or thing performing the action described in the phrase.</div><div class='explanation-step'>Here, &ldquo;Having analyzed thousands of patient records&rdquo; describes whoever did the analyzing. Only people (researchers) can analyze records, so the subject after the comma must be the researchers.</div><div class='explanation-step'><strong>A)</strong> Places &ldquo;the link&rdquo; as the subject after the comma. A link cannot analyze patient records — this creates a dangling modifier. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Places &ldquo;the researchers&rdquo; immediately after the comma as the subject, correctly identifying who did the analyzing. Keep B.</div><div class='explanation-step'><strong>C)</strong> Uses an expletive construction (&ldquo;it was...who&rdquo;) that buries the true subject and creates an awkward, grammatically strained sentence. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Places &ldquo;a firm link&rdquo; as the subject in a passive construction — a link cannot analyze records, so this is also a dangling modifier. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
 },
 {
-    "id": "V-L3-026",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Contrast"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["logical transition", "qualification", "economics"],
-    "stem": "Proponents of universal basic income argue that it would reduce poverty and give workers greater bargaining power by providing a financial safety net independent of employment. <span class='blank'>_______</span> economists who study labor markets note that a poorly designed program could reduce workforce participation rates, potentially slowing economic growth.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "Even so,",
-      "Therefore,",
-      "Similarly,",
-      "As a result,"
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas. To find the correct answer, identify how the ideas connect.</div><div class='explanation-step'>The first sentence presents the potential benefits of universal basic income. The second introduces a concern raised by economists — not a direct rebuttal, but a qualification that acknowledges the benefits while raising a complication. The transition must concede the first point before introducing that complication.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Even so,&rdquo; correctly signals that the economists&rsquo; concern exists alongside and despite the benefits described — it concedes the first point while introducing a qualification. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Therefore,&rdquo; signals that the second idea follows as a logical consequence of the first. The economists&rsquo; concern is not a consequence of UBI&rsquo;s benefits. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Similarly,&rdquo; signals that the two ideas are alike or parallel, but the economists&rsquo; concern contrasts with rather than mirrors the first sentence. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;As a result,&rdquo; signals causation, implying the economists&rsquo; concern is a direct result of UBI&rsquo;s benefits. The passage does not suggest this causal relationship. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
+  "id": "V-L3-026",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Transitions",
+    "skill": "Logical Transitions"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "qualification", "economics"],
+  "stem": "Proponents of universal basic income argue that it would reduce poverty and give workers greater bargaining power by providing a financial safety net independent of employment. <span class='blank'>_______</span> economists who study labor markets caution that a poorly designed program could reduce workforce participation rates, slowing economic growth enough to offset these benefits.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "Even so,",
+    "Therefore,",
+    "Similarly,",
+    "For example,"
+  ],
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'>The blank connects two sentences, so compare what each one says about universal basic income. The first sentence lists its benefits, saying it \"would reduce poverty\" and \"give workers greater bargaining power.\" The second sentence says a poorly designed program could slow economic growth \"enough to offset these benefits.\" The words \"offset these benefits\" show that the second sentence works against the first, so the transition must signal contrast.</div><div class='explanation-step'><strong>A)</strong> \"even so\" signals that the second idea holds despite the first. The economists' warning about offsetting the benefits stands even if the benefits are real. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"therefore\" would mean the economists' warning follows from the benefits. The text says the harm would offset the benefits, not result from them. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"similarly\" would mean the second sentence is alike in direction to the first. The first sentence describes benefits and the second describes something that cancels them, so they point in opposite directions. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"for example\" would mean the economists' concern is one case of the benefits described. Slower economic growth is not an example of reducing poverty or giving workers bargaining power. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
   {
     "id": "V-L3-027",
@@ -3844,34 +3859,34 @@
     "answerIndex": 1,
     "explanation": "<div class='explanation-step'>For <em>Passage + Table</em> questions, the correct answer must use specific data to support both parts of the claim. Dr. Webb claims (1) public-facing workers were disproportionately affected compared to remote workers, and (2) healthcare workers had the most dramatic increase of any group.</div><div class='explanation-step'><strong>A)</strong> States that healthcare workers had the highest stress levels in both years, but this addresses absolute levels, not the size of the increase. It also does not address the comparison with remote workers. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Healthcare workers increased by 27 percentage points (41% to 68%) — the largest increase in the table — while finance workers increased by only 8 points (31% to 39%). This directly supports both parts of Dr. Webb&rsquo;s claim using specific data. Keep B.</div><div class='explanation-step'><strong>C)</strong> States that all groups showed increased stress, which is too vague and does not address the disproportionate impact on public-facing workers or the healthcare finding. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Frames tech workers&rsquo; increase as a challenge to Dr. Webb&rsquo;s claim rather than supporting it. The goal is to support, not undermine. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
-  {
-    "id": "V-L3-032",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The negotiators had worked for months to reach an agreement, but the talks ultimately <span class='blank'>_______</span> when a last-minute dispute over enforcement mechanisms proved impossible to resolve. Both delegations departed without signing any agreement, and neither side indicated any intention to return to the table.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "suspended",
-      "collapsed",
-      "accelerated",
-      "concluded"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions at level 3, two or more choices may seem plausible. The correct answer must be the most precise fit given the surrounding context.</div><div class='explanation-step'>The passage makes clear that the breakdown was permanent: both delegations left without an agreement and neither indicated any intention to return. The blank must capture a complete, irreversible failure.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Suspended&rdquo; is the strongest trap — it is academic-sounding and implies the talks were halted. However, &ldquo;suspended&rdquo; suggests a temporary pause with the possibility of resumption, which directly contradicts the passage&rsquo;s statement that neither side intended to return to the table. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Collapsed&rdquo; means broke down completely and permanently, which fits the passage precisely: an irresolvable dispute, no agreement signed, no intention to continue. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Accelerated&rdquo; means sped up, which is the opposite of what the passage describes. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Concluded&rdquo; implies the talks ended successfully or neutrally, but the passage describes a failure with no deal reached. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+{
+  "id": "V-L3-032",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "Observers had expected a signing ceremony that week, since both delegations had called the talks productive. A last-minute dispute over enforcement mechanisms proved impossible to resolve, however, and the negotiations that had occupied diplomats for months ultimately <span class='blank'>_______</span>.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "culminated",
+    "dissipated",
+    "foundered",
+    "recessed"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The passage sets up an expected signing, then says a dispute \"proved impossible to resolve.\" The word \"however\" marks the reversal, so the negotiations did not end in an agreement. The blank needs a word meaning <em>failed after running into serious trouble</em>.</div><div class='explanation-step'><strong>A)</strong> \"culminated\" means reached a high point or a final result. It suggests the months of work paid off, but the passage says the dispute could not be resolved. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"dissipated\" means faded away gradually. The passage describes a sudden, \"last-minute\" dispute, not a slow decline. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"foundered\" means failed, especially after running into difficulties, which fits negotiations that could not get past a dispute. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"recessed\" means paused for a break. A recess implies the talks would resume, but a dispute \"impossible to resolve\" suggests the talks failed. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
     "id": "V-L3-033",
@@ -3931,48 +3946,48 @@
     "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions at level 3, the correct answer must capture the central argument precisely. Before looking at choices, summarize: Popper argued that theories cannot be proven true, only falsified, and that the ability to be falsified is what makes a theory scientific.</div><div class='explanation-step'><strong>A)</strong> Directly contradicts Popper&rsquo;s view — he argued that no amount of confirming evidence proves a theory true. The passage explicitly states this. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Captures the asymmetry at the heart of Popper&rsquo;s argument: theories can&rsquo;t be proven true, but they can be falsified, and the capacity to be falsified is the criterion for being scientific. Keep B.</div><div class='explanation-step'><strong>C)</strong> Overstates Popper&rsquo;s position — he argued that theories are falsifiable in principle, not that all theories will inevitably be falsified. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Too narrow — Popper&rsquo;s point about counterexamples is that they can disprove theories, not specifically that they generate new research questions. The passage does not mention research questions. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
   {
-    "id": "V-L3-035",
-    "type": "mcq",
-    "level": 3,
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "tags": [
-      "vocabulary",
-      "sentence completion"
-    ],
-    "stem": "Though celebrated for her rigorous research, the historian was also criticized by those who argued that her apparent objectivity was fabricated and that her selection of sources and framing of events reflected commitments far from <span class='blank'>_______</span>, however neutral her prose style appeared on the surface.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
-    "choices": [
-      "transparent",
-      "impartial",
-      "consistent",
-      "detached"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions at level 3, the blank must capture a precise quality the critics say the historian lacks. The critics argue her &ldquo;apparent objectivity was itself a pose&rdquo; — her source selection and framing revealed underlying commitments despite a neutral prose surface. The blank must mean something like genuinely neutral or free from bias.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Impartial&rdquo; means treating all sides equally — close, but the key distinction is that &ldquo;disinterested&rdquo; specifically means having no personal stake or vested interest in the outcome, which is the quality critics say her source selection undermines. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Disinterested&rdquo; means free from personal interest or bias — precisely what the critics argue she is not, since her framing reveals underlying commitments. This is also a classic vocabulary trap: students often confuse &ldquo;disinterested&rdquo; (unbiased) with &ldquo;uninterested&rdquo; (indifferent). Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Detached&rdquo; means emotionally removed — the critics are questioning her intellectual bias, not her emotional involvement. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Rigorous&rdquo; means thorough and demanding — her scholarship is described as meticulous, so calling it &ldquo;far from rigorous&rdquo; would contradict the passage. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-035",
+  "type": "mcq",
+  "level": 3,
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
+  "tags": [
+    "vocabulary",
+    "sentence completion"
+  ],
+  "stem": "Though celebrated for her rigorous research, the historian was criticized by those who argued that her calm, measured prose masked a point of view far from <span class='blank'>_______</span>.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": [
+    "meticulous",
+    "doctrinaire",
+    "dispassionate",
+    "circumspect"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The critics claim that the historian's \"calm, measured prose\" hid a point of view, so they are saying her viewpoint was not neutral. The phrase \"far from\" reverses the blank, so the blank needs a word meaning <em>free of strong feeling or bias</em>.</div><div class='explanation-step'><strong>A)</strong> \"meticulous\" means careful and precise. The passage says she is celebrated for rigorous research, so saying her view was far from meticulous would contradict the praise and not describe the critics' complaint. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"doctrinaire\" means rigidly committed to a set of ideas. Saying her view was far from doctrinaire would mean it was not ideological, which is the opposite of what the critics argue. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"dispassionate\" means not influenced by strong feeling or bias. A viewpoint far from dispassionate is one with strong commitments, which is what the critics say her calm prose hides. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"circumspect\" means cautious and careful about risks. The critics' complaint is about bias, not about how cautious she was. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
 {
-    "id": "V-L3-036",
-    "type": "mcq",
-    "level": 3,
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "tags": ["vocabulary", "sentence completion"],
-    "stem": "After years of combative press conferences and pointed public criticism of his rivals, the senator surprised observers with a remarkably <span class='blank'>_______</span> address — one that extended olive branches to former opponents, acknowledged areas of common ground, and deliberately avoided the sharp-edged rhetoric that had defined his earlier career.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
-    "choices": [
-      "subdued",
-      "measured",
-      "contrite",
-      "conciliatory"
-    ],
-    "answerIndex": 3,
-    "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions at level 3, the direction change is key. After &ldquo;years of combative&rdquo; behavior, the senator surprised with the opposite. The blank describes a speech that &ldquo;extended olive branches,&rdquo; &ldquo;acknowledged common ground,&rdquo; and avoided sharp rhetoric. The word must capture the specific quality of seeking reconciliation.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Subdued&rdquo; means quiet or restrained in tone. While the address was less combative, the key feature is the active reaching out to opponents, which &ldquo;subdued&rdquo; doesn&rsquo;t capture. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Measured&rdquo; means careful and deliberate — it describes the manner of speech, not the intent to reconcile with opponents. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Contrite&rdquo; means feeling guilt or remorse. The senator is reaching out to opponents, not admitting wrongdoing or apologizing for past behavior. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Conciliatory&rdquo; means intended to make peace and reduce hostility — precisely what extending olive branches, acknowledging common ground, and avoiding sharp rhetoric accomplishes. Keep D.</div><br><br>The correct answer is <strong>D</strong>."
+  "id": "V-L3-036",
+  "type": "mcq",
+  "level": 3,
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
+  "tags": ["vocabulary", "sentence completion"],
+  "stem": "The senator's career had been defined by combative press conferences and pointed public criticism of his rivals. Observers were therefore surprised that his address never named a single opponent and dwelt instead on priorities that both parties shared, a performance one commentator called remarkably <span class='blank'>_______</span>.<br><br>Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": [
+    "evasive",
+    "dogmatic",
+    "conciliatory",
+    "ingratiating"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The senator had a history of \"combative\" behavior, but this address \"never named a single opponent\" and focused on priorities \"that both parties shared.\" Observers were surprised, so the speech was the opposite of his usual approach. The blank needs a word meaning <em>aimed at easing conflict</em>.</div><div class='explanation-step'><strong>A)</strong> \"evasive\" means avoiding a direct answer. The senator did not name opponents, but he spoke directly about shared priorities, so he was not dodging anything. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"dogmatic\" means rigidly insisting on one's own views. This is the opposite of an address that emphasized common ground. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"conciliatory\" means intended to reduce hostility and win goodwill, which fits a speech that avoided attacks and highlighted shared goals. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"ingratiating\" means trying to win favor through flattery. Nothing in the passage suggests that the senator flattered anyone, only that he stopped attacking. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
     "id": "V-L3-037",
     "type": "mcq",
@@ -4432,49 +4447,48 @@
     "answerIndex": 2,
     "explanation": "<div class='explanation-step'>For <em>Logical Completion</em> questions with a table, the correct answer must follow directly from what the data actually shows, without overstating or introducing outside assumptions.</div><div class='explanation-step'>The table shows two things: first, the percentages of income persistence vary widely by region (from ~39% in Region 4 to ~71% in Region 1); second, within each region, the rates for low-income and high-income families are similar to each other.</div><div class='explanation-step'><strong>A)</strong> In every region, the percentage for low-income families is slightly higher than for high-income families, which would suggest the opposite. But the differences are small and the data does not establish that one group is meaningfully more successful. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Social mobility is not equally limited across all regions &mdash; Region 1 shows much higher persistence (around 70%) than Region 4 (around 38%). Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This directly reflects the data: the rates of intergenerational income persistence vary substantially by region, from roughly 38&ndash;39% in Region 4 to 68&ndash;71% in Region 1. Keep C.</div><div class='explanation-step'><strong>D)</strong> The table shows income persistence rates, not whether an economic system is equitable. Drawing a conclusion about equity goes beyond what the data supports. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
   },
-  {
-    "id": "V-L3-054",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Cross-Text Connections",
-      "skill": "Identifying Agreement and Disagreement"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": [
-      "cross-text connections",
-      "paired texts",
-      "agreement disagreement"
-    ],
-    "stemSegments": [
-      {
-        "style": "passage",
-        "align": "left",
-        "text": "<strong>Text 1</strong><br>Proponents of universal basic income (UBI) argue that providing all citizens with an unconditional cash payment would reduce poverty more effectively than existing welfare programs. Because UBI places no restrictions on how funds are spent, it respects the autonomy of recipients and avoids the bureaucratic inefficiencies that plague means-tested programs. Pilot studies conducted in Finland, Kenya, and several American cities have shown that recipients generally use cash transfers responsibly, investing in food, education, and small businesses rather than discretionary spending."
-      },
-      {
-        "style": "passage",
-        "align": "left",
-        "text": "<strong>Text 2</strong><br>The appeal of universal basic income rests on an empirical claim that deserves scrutiny: that unconditional cash transfers produce better outcomes than targeted assistance. The pilot studies frequently cited by UBI advocates are methodologically limited. They involve small, self-selected populations observed over short time horizons, making it difficult to draw conclusions about how a permanent, universal program would function at scale. A program that appears to work for a few hundred participants in a controlled study may generate very different behavioral responses when implemented across an entire economy."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which statement best describes a point on which the authors of Text 1 and Text 2 would most likely agree?"
-      }
-    ],
-    "choices": [
-      "UBI pilot studies demonstrate that recipients spend cash transfers responsibly.",
-      "The effectiveness of UBI as a policy depends at least in part on how recipients actually use the funds they receive.",
-      "Existing welfare programs are less efficient than a universal basic income system would be.",
-      "UBI should be implemented gradually to allow researchers to study its effects at scale before full adoption."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Cross-Text Connections</em> questions asking about agreement, find a claim that both authors would accept based on what each text actually says. Be careful: the correct answer does not have to be stated explicitly in both texts, but it must be consistent with both authors&rsquo; positions.</div><div class='explanation-step'>Text 1 cites pilot studies showing recipients use funds for food, education, and small businesses &mdash; responsible uses. Text 2 questions whether those pilot results scale, but does not deny that recipient behavior matters. Both authors treat how recipients use funds as relevant to evaluating UBI.</div><div class='explanation-step'><strong>A)</strong> The author of Text 2 explicitly questions the pilot studies, so they would not agree that the studies demonstrate responsible spending conclusively. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Both authors treat recipient behavior as central to evaluating UBI: Text 1 cites responsible spending as evidence for UBI; Text 2 raises questions about whether spending behavior at scale would differ. Both implicitly agree that how recipients use funds matters for assessing the policy. Keep B.</div><div class='explanation-step'><strong>C)</strong> The author of Text 2 does not make this claim and might not agree with it, as their concern is about UBI&rsquo;s scalability, not a comparison to existing programs. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Neither text recommends a gradual implementation strategy. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+{
+  "id": "V-L3-054",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Cross-Text Connections",
+    "skill": "Cross-Text Connections"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": [
+    "cross-text connections",
+    "paired texts"
+  ],
+  "stemSegments": [
+    {
+      "style": "passage",
+      "align": "left",
+      "text": "<strong>Text 1</strong><br>Proponents of universal basic income (UBI) argue that providing all citizens with an unconditional cash payment would reduce poverty more effectively than existing welfare programs. Because UBI places no restrictions on how funds are spent, it respects the autonomy of recipients and avoids the bureaucratic inefficiencies that plague means-tested programs. Pilot studies conducted in Finland, Kenya, and several American cities have shown that recipients generally use cash transfers responsibly, investing in food, education, and small businesses rather than discretionary spending."
+    },
+    {
+      "style": "passage",
+      "align": "left",
+      "text": "<strong>Text 2</strong><br>The appeal of universal basic income rests on an empirical claim that deserves scrutiny, that unconditional cash transfers produce better outcomes than targeted assistance. The pilot studies frequently cited by UBI advocates are methodologically limited. They involve small, self-selected populations observed over short time horizons, making it difficult to draw conclusions about how a permanent, universal program would function at scale. A program that appears to work for a few hundred participants in a controlled study may generate very different behavioral responses when implemented across an entire economy."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 about the pilot studies?"
+    }
+  ],
+  "choices": [
+    "By arguing that recipients in the pilot studies spent their cash transfers irresponsibly.",
+    "By accepting the findings of the pilot studies but arguing that welfare programs are cheaper to administer.",
+    "By questioning whether results from small, short pilot studies would hold for a permanent program across an entire economy.",
+    "By arguing that the pilot studies were flawed because they did not include recipients from enough countries."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>Text 1 claims that pilot studies show recipients use cash transfers responsibly. To predict the response of Text 2, find the part of Text 2 that discusses those studies.</div><div class='explanation-step'>Text 2 calls the pilot studies \"methodologically limited\" and says they involve \"small, self-selected populations observed over short time horizons.\" It adds that a program that works for \"a few hundred participants\" may produce \"very different behavioral responses\" across \"an entire economy.\" The author does not dispute what the studies found. The author disputes whether the results would carry over to a permanent, universal program.</div><div class='explanation-step'><strong>A)</strong> Text 2 never says recipients spent their money irresponsibly. Its objection is about the design and scale of the studies. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Text 2 does not accept that the studies prove UBI works, and it says nothing about the administrative cost of welfare programs. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches Text 2, which questions whether findings from small, short studies would hold for a permanent program across an entire economy. Keep C.</div><div class='explanation-step'><strong>D)</strong> Text 2 criticizes the size, selection and length of the studies. It never mentions how many countries were included. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
     "id": "V-L3-055",
     "type": "mcq",
@@ -4631,174 +4645,174 @@
     "explanation": "<div class='explanation-step'>For <em>Logical Completion</em> questions, the correct answer follows directly from the evidence without overstating it. At level 3, wrong answers are designed to use plausible language while misapplying or extending the passage&rsquo;s logic.</div><div class='explanation-step'>The key finding is that loss aversion is more pronounced under time pressure and stress &mdash; conditions that limit deliberate, careful thinking. The conclusion must connect this observation to what it implies about the cognitive mechanisms involved.</div><div class='explanation-step'><strong>A)</strong> The passage does not say loss aversion is learned or that it diminishes with experience. This introduces ideas not supported by the passage. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage does not compare outcomes of quick vs. deliberate decisions. This distorts the finding. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This directly follows from the evidence: if loss aversion intensifies when people are under pressure and have less time to think, it suggests that automatic (rather than deliberate) cognitive processes play a role in driving it. Keep C.</div><div class='explanation-step'><strong>D)</strong> Income levels are not mentioned in the passage. This introduces an unsupported variable. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
   },
  {
-    "id": "V-L3-061",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": [
-      "vocabulary",
-      "words in context"
-    ],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The philosopher argued that most political disagreements are not rooted in differences of fact but in differences of value, and that these value conflicts are, in an important sense, <span class='blank'>_______</span>, since no amount of evidence or argument can bridge a fundamental disagreement about what ultimately matters."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "misunderstood",
-      "irresolvable",
-      "widespread",
-      "harmful"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions at level 3, two or more choices may seem plausible. The correct answer must be the most logical and precise fit given the surrounding context.</div><div class='explanation-step'>The passage argues that value conflicts cannot be resolved through evidence or argument. &ldquo;Intractable&rdquo; describes conflicts that resist resolution — they cannot be worked through or overcome.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Misunderstood&rdquo; would imply the conflicts stem from a failure of comprehension, but the philosopher argues they are genuine and deep, not merely miscommunications. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Irresolvable&rdquo; precisely captures the meaning: no evidence or argument can bridge these conflicts, so they cannot be resolved. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Widespread&rdquo; refers to how common the conflicts are, not to whether they can be resolved. The passage is about their nature, not their frequency. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Harmful&rdquo; describes consequences, but the passage focuses on whether the conflicts can be resolved, not on their effects. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-061",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
-{
-    "id": "V-L3-062",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": [
+    "vocabulary",
+    "words in context"
+  ],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The philosopher argued that most political disagreements are rooted not in differences of fact but in differences of value. No new evidence, she observed, can show that someone's deepest commitments are mistaken, and so such conflicts are in an important sense <span class='blank'>_______</span>."
     },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The biographer faced an unusual challenge: her subject had been <span class='blank'>_______</span> in his output, leaving behind over forty novels, hundreds of essays, and thousands of letters, yet had said almost nothing in any of them about his own inner life or motivations.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "influential",
-      "prolific",
-      "meticulous",
-      "celebrated"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions at level 3, the correct answer requires careful attention to what the word is doing in context rather than relying on its most familiar meaning.</div><div class='explanation-step'>The passage immediately specifies what made the subject&rsquo;s output notable: forty novels, hundreds of essays, thousands of letters. The blank must capture the sheer quantity of what was produced, not the quality, reception, or manner of production.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Influential&rdquo; describes the impact of the work on others, but the passage is about the volume of the output, not its effect. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Prolific&rdquo; means producing a large quantity of work, which fits precisely: the passage lists an enormous body of writing. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Meticulous&rdquo; is the strongest trap &mdash; it describes careful, precise attention to detail, which sounds plausible for a writer. However, &ldquo;meticulous&rdquo; refers to how the subject worked, not how much he produced. The passage is about volume, not craft. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Celebrated&rdquo; refers to how the work was received by others, not to the quantity of what was produced. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "inscrutable",
+    "ephemeral",
+    "intractable",
+    "spurious"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The philosopher says that disagreements about values cannot be settled by new evidence, since evidence cannot show that someone's deepest commitments are mistaken. The phrase \"and so\" signals that the blank follows from this idea. The blank needs a word meaning <em>very difficult or impossible to resolve</em>.</div><div class='explanation-step'><strong>A)</strong> \"inscrutable\" means impossible to understand. The philosopher says the conflicts cannot be settled, not that they cannot be understood. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"ephemeral\" means lasting a very short time. Conflicts that evidence cannot settle would persist, so this is the opposite of the philosopher's point. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"intractable\" means hard to manage or resolve, which fits conflicts that no new evidence can settle. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"spurious\" means false or not genuine. The philosopher treats these conflicts as real and deep, not as illusions. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L3-062",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The biographer faced an unusual challenge. Her subject had left behind over forty novels, hundreds of essays, and thousands of letters, yet he had nonetheless been remarkably <span class='blank'>_______</span> about his own inner life.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "candid",
+    "reticent",
+    "prolific",
+    "fastidious"
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The biographer's challenge is unusual because her subject wrote a huge amount, yet \"nonetheless\" the blank describes how he treated his inner life. The word \"nonetheless\" signals a contrast with the large output, so the blank needs a word meaning <em>unwilling to reveal feelings or thoughts</em>.</div><div class='explanation-step'><strong>A)</strong> \"candid\" means open and honest. A subject who left thousands of pages but was candid about his inner life would not create a challenge for his biographer. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"reticent\" means reluctant to share thoughts or feelings, which fits a writer who produced so much and revealed so little about himself. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"prolific\" means producing a great deal. It fits his output but not the contrast with \"nonetheless,\" and it does not describe how he treated his inner life. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"fastidious\" means extremely careful about details. The passage does not suggest he was careful about his inner life, only that he did not write about it. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L3-063",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": [
+    "vocabulary",
+    "words in context"
+  ],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "Rather than assigning blame for the collapse of the earlier talks, the mediator opened by naming each delegation's grievances in turn, an approach that participants later praised as remarkably <span class='blank'>_______</span>."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "stoic",
+    "oblique",
+    "evenhanded",
+    "austere"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The mediator did not blame anyone and instead named \"each delegation's grievances in turn.\" The blank describes an approach that treated both sides fairly, so it needs a word meaning <em>fair and impartial</em>.</div><div class='explanation-step'><strong>A)</strong> \"stoic\" means not showing emotion. The passage is about how the mediator treated the delegations, not about how much feeling the mediator showed. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"oblique\" means indirect. Naming each delegation's grievances is direct, not roundabout. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"evenhanded\" means treating all sides fairly, which fits a mediator who gave each delegation's grievances equal attention. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"austere\" means stern or severe. Nothing in the passage suggests the mediator was harsh, and participants praised the approach. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L3-064",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "Though the committee had initially opposed the proposal, its resistance <span class='blank'>_______</span> over three hours of testimony from engineers, economists, and community representatives.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "calcified",
+    "lingered",
+    "abated",
+    "galvanized"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The word \"though\" signals a contrast with the committee's initial opposition. If the resistance had stayed the same or grown, the sentence would not set up that contrast. The blank needs a word meaning <em>gradually weakened</em>.</div><div class='explanation-step'><strong>A)</strong> \"calcified\" means hardened into a rigid state. Resistance that hardened would not contrast with the committee's initial opposition. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"lingered\" means stayed on without change. Unchanged resistance would not fit the contrast set up by \"though.\" Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"abated\" means became less intense, which fits a contrast with the committee's initial opposition. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"galvanized\" means stirred into action. Resistance that was energized would not contrast with the committee's initial opposition. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-063",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": [
-      "vocabulary",
-      "words in context"
-    ],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The senator&rsquo;s speech was widely praised for its <span class='blank'>_______</span> tone: rather than inflaming an already tense debate with accusations, she acknowledged the concerns of both sides and proposed a framework for negotiation."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "calculated",
-      "restrained",
-      "formal",
-      "persuasive"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Vocabulary in Context</em> questions at level 3, two choices may seem plausible. The correct answer must fit the specific meaning in context.</div><div class='explanation-step'>The passage contrasts a &ldquo;measured&rdquo; tone with &ldquo;inflaming&rdquo; the debate — the senator chose not to escalate but instead acknowledged both sides. The word describes careful, controlled speech that avoids excess.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Calculated&rdquo; implies deliberate strategy for personal gain, which has a somewhat negative connotation not present in the passage. The passage praises the tone, not criticizes it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Restrained&rdquo; captures the sense of holding back from inflammatory language and speaking in a controlled, even-handed way. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Formal&rdquo; refers to register or style, not to the quality of emotional control the passage describes. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Persuasive&rdquo; refers to effectiveness at changing minds, but the passage focuses on tone and approach, not outcome. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-065",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
   },
-{
-    "id": "V-L3-064",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": [
+    "vocabulary",
+    "words in context"
+  ],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "The anthropologist cautioned against reading the ritual as purely symbolic. In her view, the ceremony served a <span class='blank'>_______</span> function within the community as it established alliances between families, redistributed food resources, and provided a structured opportunity to resolve ongoing disputes."
     },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The committee was initially skeptical of the proposal, but after three hours of testimony from engineers, economists, and community representatives, their resistance gradually <span class='blank'>_______</span>, and by the end of the session they had agreed to fund a pilot program.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "abated",
-      "ameliorated",
-      "intensified",
-      "transformed"
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions at level 3, pay close attention to how a word interacts with its surrounding context. The correct answer must fit both the meaning and the grammar of the sentence precisely.</div><div class='explanation-step'>The passage describes the committee&rsquo;s resistance diminishing over time until they agreed to fund a pilot program. The blank describes what happened to their resistance.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Abated&rdquo; means gradually diminished in intensity, which precisely captures the resistance losing force over three hours of testimony until agreement was reached. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Ameliorated&rdquo; means improved or made better, but it does not collocate naturally with &ldquo;resistance&rdquo; &mdash; conditions, situations, and symptoms can be ameliorated, but resistance is not the kind of thing that ameliorates. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Intensified&rdquo; means grew stronger, which is the opposite of what the passage describes. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Transformed&rdquo; implies the resistance changed into something else entirely rather than simply diminishing in strength. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
+    {
+      "style": "question",
+      "align": "left",
+      "text": "Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "cultural",
+    "practical",
+    "political",
+    "transactional"
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The anthropologist warns against reading the ritual as \"purely symbolic,\" so the blank needs a word meaning that the ceremony had real, concrete effects. The examples that follow all describe things the ceremony actually accomplished.</div><div class='explanation-step'><strong>A)</strong> \"cultural\" describes the setting of the ritual, but cultural meanings can be symbolic. It does not contrast with the \"purely symbolic\" reading. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"practical\" means concerned with real results, which fits a ceremony that formed alliances, shared food, and settled disputes. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"political\" fits alliances and disputes, but it does not cover the redistribution of food. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"transactional\" fits the exchange of food, but forming alliances and resolving disputes are not simple exchanges. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
-  {
-    "id": "V-L3-065",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": [
-      "vocabulary",
-      "words in context"
-    ],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The anthropologist cautioned against reading the ritual as purely symbolic. In her view, the ceremony served a <span class='blank'>_______</span> function within the community: it established alliances between families, redistributed food resources, and provided a structured opportunity to resolve ongoing disputes."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "cultural",
-      "practical",
-      "political",
-      "transactional"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions at level 3, the correct answer must be the most precise fit given the context, not just a related idea.</div><div class='explanation-step'>The anthropologist contrasts a &ldquo;purely symbolic&rdquo; reading with a &ldquo;pragmatic&rdquo; function. The examples that follow — establishing alliances, redistributing food, resolving disputes — are all real-world, functional outcomes, not symbolic meanings.</div><div class='explanation-step'><strong>A)</strong> &ldquo;cultural&rdquo; describes the context of the ritual but does not capture the contrast with symbolic that &ldquo;pragmatic&rdquo; is drawing. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;practical&rdquo; directly captures the meaning: the ceremony accomplishes real, concrete purposes in the world rather than only carrying symbolic meaning. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;political&rdquo; might describe one aspect (alliances, dispute resolution), but &ldquo;pragmatic&rdquo; is broader than political and encompasses the food redistribution as well. Eliminate C.</div><<div class='explanation-step'><strong>D)</strong> &ldquo;transactional&rdquo; captures the exchange and material aspects of the ceremony — particularly the redistribution of food — but it implies a quid-pro-quo dynamic that is too narrow. The ceremony also establishes alliances and resolves disputes, which go beyond a purely transactional framework. Eliminate D.</div></div><br><br>The correct answer is <strong>B</strong>."
-  },
 {
     "id": "V-L3-066",
     "type": "mcq",
@@ -4928,33 +4942,33 @@
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The blank completes a list introduced by a colon, so this question tests <strong>Parallelism</strong>.</div><div class='explanation-step'>The list contains two items already: &ldquo;expanding access to early childhood education&rdquo; and &ldquo;strengthening partnerships with local government agencies.&rdquo; Both are gerund phrases. The third item must also be a gerund phrase.</div><div class='explanation-step'><strong>A)</strong> This is an independent clause, not a gerund phrase. It cannot be a list item parallel to the other two. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;The establishment of&rdquo; is a noun phrase, not a gerund phrase. It does not match &ldquo;expanding&rdquo; and &ldquo;strengthening.&rdquo; Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Establishing a new endowment fund&rdquo; is a gerund phrase that matches the form of the other two list items. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;To establish&rdquo; is an infinitive, not a gerund. It does not match the gerund form established by the other list items. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
   },
   {
-    "id": "V-L3-071",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Craft and Structure",
-      "topic": "Words in Context",
-      "skill": "Vocabulary in Context"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["vocabulary", "words in context"],
-    "stemSegments": [
-      {
-        "style": "default",
-        "align": "left",
-        "text": "The novelist&rsquo;s latest work was praised for its <span class='blank'>_______</span> portrayal of life in postwar Europe, depicting poverty, displacement, and moral ambiguity without softening the harsh realities that survivors faced.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
-      }
-    ],
-    "choices": [
-      "critical",
-      "unsparing",
-      "pessimistic",
-      "vivid"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Words in Context</em> questions at level 3, two or more choices may seem plausible. The correct answer must be the most precise fit given the surrounding context.</div><div class='explanation-step'>The passage describes a portrayal that depicts harsh realities &ldquo;without softening&rdquo; them. The blank must capture the author&rsquo;s refusal to flinch from difficult subject matter, not merely the quality or content of the depiction.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Critical&rdquo; implies passing negative judgment on the subject, but the passage describes depicting reality honestly, not critiquing it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Unsparing&rdquo; means holding nothing back and refusing to soften difficult truths &mdash; exactly what the passage describes. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Pessimistic&rdquo; implies a negative outlook or expectation about the future, but the passage is about honest depiction of past events, not the author&rsquo;s attitude toward what lies ahead. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Vivid&rdquo; is the strongest trap &mdash; a vivid portrayal is richly detailed and striking, which fits the content. However, &ldquo;vivid&rdquo; describes the quality of the imagery, not the author&rsquo;s refusal to soften difficult truths. A portrayal can be vivid without being unsparing. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-071",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Craft and Structure",
+    "topic": "Words in Context",
+    "skill": "Vocabulary in Context"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["vocabulary", "words in context"],
+  "stemSegments": [
+    {
+      "style": "default",
+      "align": "left",
+      "text": "Writing in plain, almost clinical prose and refusing survivors the comfort of redemptive endings, the novelist earned praise for a <span class='blank'>_______</span> portrayal of life in postwar Europe.<br><br>Which choice completes the text with the most logical and precise word or phrase?"
+    }
+  ],
+  "choices": [
+    "critical",
+    "unsparing",
+    "sentimental",
+    "vivid"
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The novelist writes in \"plain, almost clinical prose\" and refuses survivors \"the comfort of redemptive endings.\" Together, these details describe a portrayal that does not soften or decorate hard truths. The blank needs a word meaning <em>holding nothing back</em>.</div><div class='explanation-step'><strong>A)</strong> \"critical\" means expressing disapproval. The passage describes how honestly the novelist depicts postwar life, not whether the novelist condemns it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"unsparing\" means harsh in refusing to soften difficult truths, which fits plain prose and no redemptive endings. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"sentimental\" means driven by tender emotion. A portrayal that refuses comforting endings is the opposite. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"vivid\" means rich in striking imagery. The passage says the prose is \"plain\" and \"almost clinical,\" which does not suggest richly colorful description. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 }
 ]
 }
