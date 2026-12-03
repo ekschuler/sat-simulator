@@ -662,31 +662,28 @@
     "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The first sentence states that astronomers believed the universe was static. The second sentence introduces Hubble&rsquo;s discovery that the universe is actually expanding. These two ideas are in direct opposition, so the correct transition must signal contrast.</div><div class='explanation-step'><strong>A)</strong> &ldquo;However,&rdquo; correctly signals contrast between the prevailing belief and Hubble&rsquo;s contradicting discovery. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Therefore,&rdquo; signals a conclusion or result, but Hubble&rsquo;s findings did not follow from the belief in a static universe. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Similarly,&rdquo; signals that two ideas are alike, but the two sentences describe opposing views. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;In addition,&rdquo; signals that the second idea adds to the first, but the second sentence contradicts rather than extends the first. Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
   },
   {
-    "id": "V-L1-026",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Information and Ideas",
-      "topic": "Central Ideas and Details",
-      "skill": "Central Claim"
-    },
-    "level": 1,
-    "set": "Verbal Practice",
-    "tags": [
-      "central ideas",
-      "main idea"
-    ],
-    "stem": "In the mid-nineteenth century, the city of Chicago faced a severe public health crisis: its streets and buildings had been constructed at ground level, leaving the city with no drainage system and making it vulnerable to repeated outbreaks of cholera and typhoid. To solve the problem, city engineers devised an unprecedented plan to raise the entire city several feet above its original elevation by using hydraulic jacks to lift buildings while new sewer infrastructure was laid beneath them. The project, completed over several decades, transformed Chicago into one of the most sanitary cities in the United States.<br><br>Which choice best states the main idea of the text?",
-    "choices": [
-      "Chicago suffered from repeated disease outbreaks in the nineteenth century due to poor urban planning.",
-      "Chicago engineers solved a public health crisis by physically raising the city to install an effective drainage system.",
-      "Hydraulic jacks were an important technological innovation that made large-scale construction projects possible.",
-      "The completion of Chicago&rsquo;s sewer system made it a model of urban sanitation for other American cities."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Central Ideas and Details</em> questions, the correct answer captures what the entire passage is about, not just one part of it.</div><div class='explanation-step'>The passage describes a problem (poor drainage causing disease outbreaks), the solution (raising the city to install sewers), and the result (Chicago became a sanitary city). The main idea encompasses all three parts.</div><div class='explanation-step'><strong>A)</strong> This captures only the problem described in the first sentence, not the solution or outcome. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This captures the problem, the engineering solution, and the public health outcome. It reflects the full arc of the passage. Keep B.</div><div class='explanation-step'><strong>C)</strong> Hydraulic jacks are a detail in the passage, not its main focus. The passage is about Chicago&rsquo;s public health problem and solution, not about the technology itself. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This captures the outcome but ignores the problem and the engineering solution that are central to the passage. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L1-026",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Main Idea"
   },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["central ideas", "main idea"],
+  "stem": "In the 1850s, Chicago was a rapidly growing city built on flat, low-lying ground that drained poorly, and its residents suffered repeated outbreaks of waterborne diseases such as cholera. Engineers concluded that the city needed a system of sewers, but the ground had too little slope for waste to drain away through pipes laid at the existing street level. Their solution was to raise the grade of downtown streets by several feet, lifting buildings with jackscrews so that sewers could be installed beneath them. The work took years, and many businesses stayed open while their buildings were slowly raised.<br><br>Which choice best states the main idea of the text?",
+  "choices": [
+    "Rapid population growth in the 1850s was the main cause of Chicago's repeated disease outbreaks.",
+    "Jackscrews allowed workers to raise buildings safely while the businesses inside them stayed open.",
+    "Chicago overcame a drainage problem by changing the height of its streets and buildings.",
+    "Chicago's sewer system became a model that other cities copied in the decades that followed."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The main idea should cover the whole passage, not just one part. The passage describes a problem (poor drainage and disease outbreaks), why the problem was hard to solve (too little slope), and the solution (raising the streets and buildings so sewers could be built).</div><div class='explanation-step'><strong>A)</strong> The passage says that disease spread because the ground drained poorly. It does not say that population growth was the main cause. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The jackscrews and the businesses staying open are details that support the solution, but they are not what the whole passage is about. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This covers the problem, a drainage problem, and the solution, changing the height of the streets and buildings. It fits the whole passage. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage never says that other cities copied Chicago's sewer system. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
 {
     "id": "V-L1-027",
     "type": "mcq",
@@ -857,7 +854,7 @@
   "answerIndex": 2,
   "explanation": "<div class='explanation-step'>To find the function of the underlined sentence, look at what comes before it. The passage describes two explanations, invasions by the Sea Peoples and internal factors such as drought and famine. The underlined sentence then says that most contemporary historians believe no single cause is enough and that a combination of stresses led to the collapse. The sentence pulls the earlier explanations together and reports what most historians now think.</div><div class='explanation-step'><strong>A)</strong> The sentence does not dismiss the Sea Peoples. It says no single cause is sufficient, which leaves room for invasions as one of several causes. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The sentence does not name a new cause. It combines the kinds of stresses already described. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches the sentence, which reports the current view of most historians that several causes combined. Keep C.</div><div class='explanation-step'><strong>D)</strong> The sentence does not suggest that the collapse cannot be explained. It offers a way of explaining it, through several causes working together. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
-  {
+{
   "id": "V-L1-033",
   "type": "mcq",
   "mode": "practice",
@@ -879,6 +876,29 @@
   ],
   "answerIndex": 2,
   "explanation": "<div class='explanation-step'>The passage explains that the dance shows direction and distance, and that bees watching it can fly straight to a food source they have never visited. The conclusion should follow from this without going beyond it, such as <em>the dance passes along detailed location information</em>.</div><div class='explanation-step'><strong>A)</strong> The passage shows that bees can use the dance to find food, but it does not say they rely on it exclusively or cannot find food on their own. This goes beyond the evidence. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage says nothing about competition from other insects or about how the dance evolved. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The dance gives direction and distance, and observers fly straight to a place they have never visited. This shows that the dance carries detailed information about where food is. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage does not compare the experience of the bees that perform the dance with the experience of those that watch it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L1-034",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Supporting Detail"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["detail", "science", "astronomy"],
+  "stem": "When the Hubble Space Telescope reached orbit in 1990, every image it sent back was blurry. Engineers soon traced the problem to its main mirror, which had been ground into a slightly incorrect shape, an error of only about two micrometers at its edge. Because the telescope was orbiting hundreds of miles above Earth, the mirror could not simply be replaced. Instead, engineers designed a set of small corrective mirrors, which astronauts installed during a 1993 servicing mission. The repair restored the telescope's sharp vision.<br><br>According to the text, why were Hubble's early images blurry?",
+  "choices": [
+    "The telescope's orbit was too high for its instruments to focus on distant objects.",
+    "Its main mirror was cracked by the stress of launch.",
+    "Its main mirror was slightly misshapen.",
+    "The corrective mirrors that astronauts installed in 1993 were not aligned properly."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The question asks why the early images were blurry, so look for the cause the text gives. The text says engineers traced the problem to the main mirror, which had been ground into a slightly incorrect shape.</div><div class='explanation-step'><strong>A)</strong> The text mentions the telescope's orbit only to explain why the mirror could not be replaced. It never says the orbit affected focusing. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The text says the mirror was ground into the wrong shape, which is a flaw in how it was made, not damage caused by launch. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> A mirror ground into a slightly incorrect shape is a mirror that is slightly misshapen, and the text names this as the cause of the blurry images. Keep C.</div><div class='explanation-step'><strong>D)</strong> The corrective mirrors were installed in 1993 to fix the problem, which had already been causing blurry images since 1990. They could not have caused it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L2-001",
@@ -1041,38 +1061,35 @@
   "explanation": "<div class='explanation-step'>The text shows Jordan changing his mind. At first he judges Gaylord's as too luxurious for a city under siege. Then he admits he was \"corrupted very easily\" and asks why he should not enjoy good food after coming back from the fighting. The main purpose is to explain this shift in his attitude toward comfort during a war.</div><div class='explanation-step'><strong>A)</strong> The verb <em>explain</em> fits the reflective tone of the passage, and this choice captures Jordan's changing feelings about enjoying good things during a war. Keep A.</div><div class='explanation-step'><strong>B)</strong> This choice says the passage casts doubt on Jordan's commitment. Nothing in the text questions his dedication, and the passage does not criticize the people around him. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This choice covers only Jordan's first reaction. It ignores that he later accepts the luxury, and the word \"lasting\" contradicts that change. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This choice says Jordan loves luxury and is eager to enjoy it. The text shows that he first disliked the luxury and then came to accept it, not that he craves it. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L2-007",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-       "domain": "Information and Ideas",
-"topic": "Central Ideas and Details",
-"skill": "Main Idea"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["main idea", "main purpose"],
-
-      "stemSegments": [
-  {
-    "text": "The following text is from Richard Lovelace’s 1642 poem &ldquo;To Althea, from Prison.&rdquo;  The poem was written while Lovelace was imprisoned and was written as a letter to a woman named Althea.",
-    "align": "left",
-    "style": "default"
+  "id": "V-L2-007",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Main Idea"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["main idea", "poetry"],
+  "stemSegments": [
     {
-  "text": "Stone Walls do not a Prison make,\nNor Iron bars a Cage;\nMinds innocent and quiet take,\nThat for an Hermitage.\n\nIf I have freedom in my Love,\nAnd in my soul am free,\nAngels alone that soar above,\nEnjoy such Liberty.",
-  "align": "center",
-  "style": "poem"
-},
-  {
-    "text": "What is the main idea of the text?",
-    "align": "left",
-    "style": "question"
-  }
-],
+      "text": "The following text is from Richard Lovelace's poem \"To Althea, from Prison.\" Lovelace wrote the poem while he was imprisoned, and its speaker addresses a woman named Althea.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "Stone Walls do not a Prison make,\nNor Iron bars a Cage;\nMinds innocent and quiet take,\nThat for an Hermitage.\n\nIf I have freedom in my Love,\nAnd in my soul am free,\nAngels alone that soar above,\nEnjoy such Liberty.",
+      "align": "center",
+      "style": "poem"
+    },
+    {
+      "text": "What is the main idea of the text?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
   "choices": [
     "The speaker feels trapped inside the prison of his mind and the actual prison.",
     "The speaker believes that if he feels free in his mind he cannot be confined by prison.",
@@ -1080,49 +1097,46 @@
     "The speaker believes that it is just that he is imprisoned for his wrongdoing."
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions, the correct answer will capture the <strong>central concept</strong> that connects all parts of the passage, not just one example or detail.</div><div class='explanation-step'>Here, the speaker, writing from prison, claims that the physical prison is not what creates imprisonment with &ldquo;Stone Walls do not a Prison make, Nor Iron bars a Cage.&rdquo;  It explains that with love, he is actually free even though he is in prison. The central idea, then, is that <em>spiritual or emotional freedom cannot be taken away by physical imprisonment.</em></div><div class='explanation-step'><strong>A)</strong> states that the speaker feels trapped both physically and mentally. This directly contradicts the poem, where the speaker emphasizes his inner freedom despite being in prison. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> states that the speaker believes that if he feels free in his mind, he cannot be confined by prison. This exactly matches the main idea of the poem: that freedom of the mind and soul transcends physical barriers. Keep B.</div><div class='explanation-step'><strong>C)</strong> states that the speaker feels he has served his sentence and should be freed. There is no mention of his sentence length or a plea for release. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> states that the speaker believes he deserves imprisonment. The poem makes no reference to guilt or wrongdoing. Eliminate D.</div><br><br>This means <strong>B</strong> is the correct answer."
+  "explanation": "<div class='explanation-step'>The correct answer must capture the central idea that connects the whole poem. The speaker is writing from prison, and he claims that \"stone walls do not a prison make, nor iron bars a cage.\" He goes on to say that if he has freedom in his love and is free in his soul, he enjoys a liberty that only angels share. The central idea is that freedom of the mind and spirit cannot be taken away by physical imprisonment.</div><div class='explanation-step'><strong>A)</strong> The speaker does not feel trapped in his mind. He says that his soul is free despite the prison. This contradicts the poem. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The speaker says that walls and bars do not make a prison for a mind that is free in love and in the soul. This matches the central idea. Keep B.</div><div class='explanation-step'><strong>C)</strong> The poem does not mention the length of a sentence or ask for release. The speaker is focused on being free while he is imprisoned. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The speaker describes minds that are \"innocent and quiet,\" which does not suggest that he believes he deserves his punishment. The poem is not about justice. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L2-008",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Information and Ideas",
-        "topic": "Central Ideas and Details",
-        "skill": "Key Detail"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["text completion"],
-
-       "stemSegments": [
-  {
-    "text": "The following text is from Charles Dicken’s 1859 novel <em>A Tale of Two Cities</em>.",
-    "align": "left",
-    "style": "default"
+  "id": "V-L2-008",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Supporting Detail"
   },
-  {
-    "text": "In England, there was scarcely an amount of order and protection to justify much national boasting.  Daring burglaries by armed men, and highway robberies, took place in the capital itself every night; families were publicly cautioned not to go out of town without removing their furniture to upholsterers’ warehouses for security…thieves snipped off diamond crosses from the necks of noble lords at Court drawing-rooms.",
-    "align": "left",
-    "style": "passage"
-  },
-  {
-    "text": "According to the text, what is true about England at this time?",
-    "align": "left",
-    "style": "question"
-  }
-],
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["supporting detail", "literature"],
+  "stemSegments": [
+    {
+      "text": "The following text is from Charles Dickens's 1859 novel <em>A Tale of Two Cities</em>.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "In England, there was scarcely an amount of order and protection to justify much national boasting. Daring burglaries by armed men, and highway robberies, took place in the capital itself every night; families were publicly cautioned not to go out of town without removing their furniture to upholsterers' warehouses for security…thieves snipped off diamond crosses from the necks of noble lords at Court drawing-rooms.",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "According to the text, what is true about England at this time?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
   "choices": [
     "It was a period when the people of England could be proud of their country.",
-    "Families never went out of town without relocating their furniture.",
-    "There were robberies in the city capital every night.",
-    "Nobody was proud of England."
+    "Families were legally required to store their furniture before leaving town.",
+    "Crimes were committed in the capital on a nightly basis.",
+    "Thieves avoided the wealthy and targeted ordinary tradesmen."
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>For <em>According to the Text</em> questions, the correct answer will be directly supported by the passage, though often expressed in slightly different wording.  Here, the passage describes England during a particular period. Use process of elimination to find the statement is true about England during that time.</div><div class='explanation-step'><strong>A)</strong> states that it was a period when the people of England could be proud of their country. The passage contradicts this in the first sentence, which states there was &ldquo;scarcely an amount of order and protection to justify much national boasting.&rdquo; Eliminate A.</div><div class='explanation-step'><strong>B)</strong> says that families <em>never</em> went out of town without relocating their furniture. The passage only says that families were &ldquo;publicly cautioned&rdquo; to do this, but that they <em>never</em> did is too strong. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> says that there were robberies in the city capital every night.  Although <em>every</em> is strong language requiring strong evidence, the passage <em>does</em> directly support this, stating that &ldquo;highway robberies took place in the capital itself every night.&rdquo; Keep C.</div><div class='explanation-step'><strong>D)</strong> says that nobody was proud of England. Like B, this uses overly strong wording. The passage says there wasn’t much reason for boasting, but it doesn’t say that <em>nobody</em> felt pride. Eliminate D.</div><br><br>This means <strong>C</strong> is the correct answer."
+  "explanation": "<div class='explanation-step'>The correct answer must be directly supported by the passage, though it may be worded differently. The passage describes crime and weak protection in England at this time, so look for the statement that matches those details.</div><div class='explanation-step'><strong>A)</strong> The first sentence says there was \"scarcely an amount of order and protection to justify much national boasting,\" which contradicts the idea that people could be proud. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage says that families were \"publicly cautioned\" to remove their furniture, which is a warning and not a legal requirement. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The passage says that burglaries and highway robberies \"took place in the capital itself every night.\" This matches a nightly pattern of crime in the capital. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage says thieves \"snipped off diamond crosses from the necks of noble lords,\" so they did target the wealthy. This contradicts the statement. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L2-009",
@@ -1400,51 +1414,51 @@
   "explanation": "<div class='explanation-step'>For <em>Illustrating Claims</em> questions, where you are asked to find a supporting quotation, the correct answer will directly and completely illustrate the claim made in the question. Here, the claim is that Longfellow’s poem reflects on the <em>urbanization of natural landscapes</em> and its impact on the Native American chief. The correct line should contrast the natural beauty of the past with the man-made urban world of the present.</div><div class='explanation-step'><strong>A)</strong>This line focuses on the chief himself, comparing him to a &ldquo;driving cloud,&rdquo; but it does not mention anything about the changing landscape or urbanization. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>This line contrasts the &ldquo;streets&rdquo; the chief now walks with the &ldquo;green turf of the prairies&rdquo; he once knew, and the of the city with the &ldquo;sweet air of the mountains.&rdquo; These images directly show the loss of nature and the rise of urban settings. Keep B.</div><div class='explanation-step'><strong>C)</strong>This line describes the beauty of nature with &ldquo;the maple leaves,&rdquo; and &ldquo;pine trees,&rdquo; but doesn’t contrast the natural <em>past</em> with the urbanized <em>present</em>. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>This line describes European expansion westward but focuses on colonization, not on the transformation of the landscape itself. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>.</div>"
 },
  {
-    "id": "V-L2-019",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Information and Ideas",
-      "topic": "Central Ideas and Details",
-      "skill": "Main Idea"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["main idea", "science", "ecology"],
-    "stem": "Mycorrhizal fungi form symbiotic relationships with the roots of most plant species, exchanging nutrients for sugars. Recent research has shown that these fungal networks can transfer carbon, water, and even chemical distress signals between trees, leading some scientists to describe forests as having a kind of underground communication system. However, critics argue that describing this as \"communication\" anthropomorphizes a purely chemical process with no intentional signaling involved.<br><br>Which choice best states the main idea of the text?",
-    "choices": [
-      "Mycorrhizal fungi are primarily beneficial to individual trees rather than to forest ecosystems as a whole.",
-      "While fungal networks enable resource and signal transfer between trees, whether this constitutes communication is debated.",
-      "Scientists have conclusively demonstrated that trees communicate intentionally through underground fungal networks.",
-      "Critics of the mycorrhizal network theory argue that fungi harm rather than help trees."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions, the correct answer must capture both the central finding and the overall point of the passage, not just one detail. Before looking at the choices, it helps to come up with your own answer before looking at the choices. This passage explains that researchers found that fungal networks transfer resources and signals between trees, but critics dispute whether this counts as communication.</div><div class='explanation-step'><strong>A)</strong> This answer says that the fungi are more beneficial to individual trees, but the passage never distinguishes between benefits to individual trees vs. forest ecosystems.  Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This answer identifies the finding (resource and signal transfer) and the debate (whether it constitutes communication), and this captures both parts of the passage. Keep B.</div><div class='explanation-step'><strong>C)</strong> This answer says that communication has been <em>\"conclusively demonstrated,\"</em> and the word \"intentionally\" is precisely what critics dispute. This overstates the claim by using language that is too strong. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This answer says that critics question the word \"communication,\" not whether fungi help trees. This misrepresents their position as that is not what critics question. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L2-019",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Main Idea"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["main idea", "science", "ecology"],
+  "stem": "Mycorrhizal fungi form symbiotic relationships with the roots of most plant species, exchanging nutrients for sugars. Recent research has shown that these fungal networks can transfer carbon, water, and even chemical distress signals between trees, leading some scientists to describe forests as having a kind of underground communication system. However, critics argue that describing this as \"communication\" anthropomorphizes a purely chemical process with no intentional signaling involved.<br><br>Which choice best states the main idea of the text?",
+  "choices": [
+    "Mycorrhizal fungi are primarily beneficial to individual trees rather than to forest ecosystems as a whole.",
+    "Fungal networks move resources and signals among trees, but scientists disagree about calling this communication.",
+    "Scientists have conclusively demonstrated that trees communicate intentionally through underground fungal networks.",
+    "Critics of the mycorrhizal network research argue that the fungi harm rather than help the trees they live on."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The main idea should cover both parts of the passage. Fungal networks transfer resources and signals between trees, and critics dispute whether calling this communication is accurate.</div><div class='explanation-step'><strong>A)</strong> The passage never compares benefits to individual trees with benefits to forest ecosystems. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This covers the finding that fungal networks move resources and signals among trees, along with the disagreement over whether to call it communication. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage says that critics dispute the idea that any signaling is intentional, so the claim that scientists have \"conclusively demonstrated\" intentional communication is far too strong. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The critics object to describing the process as communication, not to the fungi's effect on trees. The passage says nothing about fungi harming trees. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
   {
-    "id": "V-L2-020",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Information and Ideas",
-      "topic": "Central Ideas and Details",
-      "skill": "Supporting Detail"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["according to the text", "social science"],
-    "stem": "In the mid-twentieth century, urban planners in the United States prioritized highway construction through city centers, a policy that displaced hundreds of thousands of residents who were disproportionately from low-income and minority communities. Planners at the time argued that highways would stimulate economic growth and reduce traffic congestion. Decades later, many cities have begun removing urban highways, citing studies showing that their removal often revitalizes surrounding neighborhoods and reduces rather than increases traffic through a phenomenon known as induced demand reversal.<br><br>According to the text, why have some cities begun removing urban highways?",
-    "choices": [
-      "Highway removal has been shown to increase property values in wealthy neighborhoods.",
-      "Studies suggest that removing urban highways can revitalize neighborhoods and reduce traffic.",
-      "Urban planners now believe that highways were never effective at reducing congestion.",
-      "Federal funding for highway maintenance has been significantly reduced."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>According to the Text</em> questions, the correct answer will be directly stated in the passage. The passage says cities have begun removing highways &ldquo;citing studies showing that their removal often revitalizes surrounding neighborhoods and reduces rather than increases traffic.&rdquo;</div><div class='explanation-step'><strong>A)</strong> The passage does not mention property values or limit the benefits to wealthy neighborhoods. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This directly paraphrases the passage's explanation. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage says planners argued highways would reduce congestion — it does not say this was proven wrong or that planners now believe highways never worked. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Federal funding is never mentioned in the passage. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L2-020",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Supporting Detail"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["according to the text", "social science"],
+  "stem": "In the mid-twentieth century, urban planners in the United States prioritized highway construction through city centers, a policy that displaced hundreds of thousands of residents who were disproportionately from low-income and minority communities. Planners at the time argued that highways would stimulate economic growth and reduce traffic congestion. Decades later, many cities have begun removing urban highways, citing studies showing that their removal often revitalizes surrounding neighborhoods and reduces rather than increases traffic, a phenomenon known as traffic evaporation.<br><br>According to the text, why have some cities begun removing urban highways?",
+  "choices": [
+    "Highway removal has been shown to increase property values in wealthy neighborhoods.",
+    "Research suggests that taking out highways can improve nearby neighborhoods and cut traffic.",
+    "Urban planners now believe that highways were never effective at reducing congestion.",
+    "Residents displaced by highway construction have demanded that cities remove the highways."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The question asks why some cities have begun removing highways, so look for the reason the passage gives. The passage says that cities are \"citing studies showing that their removal often revitalizes surrounding neighborhoods and reduces rather than increases traffic.\"</div><div class='explanation-step'><strong>A)</strong> The passage says that removal revitalizes surrounding neighborhoods, but it does not mention property values or limit the benefit to wealthy neighborhoods. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This matches the studies the passage cites. Removing highways can improve nearby neighborhoods and reduce traffic. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage says that planners at the time argued that highways would reduce congestion. It does not say they now believe highways never worked. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage says that residents were displaced, but it does not say that they have demanded removal or that this is why cities are removing highways. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L2-021",
   "type": "mcq",
@@ -1983,19 +1997,16 @@
   },
   "level": 2,
   "set": "Verbal Practice",
-  "tags": [
-    "central ideas",
-    "according to the text"
-  ],
-  "stem": "The development of the Haber-Bosch process in the early twentieth century transformed global agriculture by making it possible to synthesize ammonia from atmospheric nitrogen on an industrial scale. Before this process existed, farmers relied primarily on organic sources of nitrogen such as manure and guano to fertilize crops, and this severely limited agricultural output. The synthetic fertilizers made possible by the Haber-Bosch process allowed farmers to dramatically increase crop yields, supporting a rapid expansion of the global population throughout the twentieth century. Historians estimate that nearly half of the nitrogen found in the bodies of people alive today came originally from the Haber-Bosch process.<br><br>According to the text, what was one limitation of agriculture before the Haber-Bosch process?",
+  "tags": ["central ideas", "according to the text"],
+  "stem": "The development of the Haber-Bosch process in the early twentieth century transformed global agriculture by making it possible to synthesize ammonia from atmospheric nitrogen on an industrial scale. Before this process existed, farmers relied primarily on organic sources of nitrogen such as manure and guano to fertilize crops, and this severely limited agricultural output. The synthetic fertilizers made possible by the Haber-Bosch process allowed farmers to dramatically increase crop yields, supporting a rapid expansion of the global population throughout the twentieth century. Researchers estimate that nearly half of the nitrogen found in the bodies of people alive today came originally from the Haber-Bosch process.<br><br>According to the text, what was one limitation of agriculture before the Haber-Bosch process?",
   "choices": [
     "Farmers had no available source of nitrogen with which to fertilize their crops.",
     "Synthetic fertilizers were too expensive for most farmers to use on a large scale.",
-    "Dependence on manure and guano limited how much food could be grown.",
+    "Organic fertilizers could support only a limited amount of food production.",
     "The global population grew faster than agricultural output could support."
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>The question asks for a limitation of agriculture before the Haber-Bosch process, so look for the part of the passage that describes farming before that point.</div><div class='explanation-step'>The passage says that before the process existed, farmers \"relied primarily on organic sources of nitrogen such as manure and guano to fertilize crops, and this severely limited agricultural output.\" The limitation is that these sources restricted how much food could be produced.</div><div class='explanation-step'><strong>A)</strong> The passage says farmers did have a source of nitrogen, since they used manure and guano. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage never mentions the cost of synthetic fertilizers. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches the passage, which says reliance on organic nitrogen sources severely limited agricultural output. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage says the process supported population growth after it was developed. It does not say that population outpaced food production before it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>The question asks for a limitation of agriculture before the Haber-Bosch process, so look for the part of the passage that describes farming before that point.</div><div class='explanation-step'>The passage says that before the process existed, farmers \"relied primarily on organic sources of nitrogen such as manure and guano to fertilize crops, and this severely limited agricultural output.\" The limitation is that these sources restricted how much food could be produced.</div><div class='explanation-step'><strong>A)</strong> The passage says farmers did have a source of nitrogen, since they used manure and guano. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage never mentions the cost of synthetic fertilizers. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches the passage, which says that reliance on organic nitrogen sources severely limited agricultural output. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage says the process supported population growth after it was developed. It does not say that population outpaced food production before it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
     "id": "V-L2-038",
@@ -2121,32 +2132,28 @@
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The answer choices are different verb forms, so this question tests <strong>Subject-Verb Agreement</strong> with correlative conjunctions.</div><div class='explanation-step'>When a sentence uses &ldquo;neither...nor,&rdquo; the verb agrees with the noun closest to it. The two subjects are &ldquo;the lead researcher&rdquo; (singular) and &ldquo;her graduate students&rdquo; (plural). Because &ldquo;her graduate students&rdquo; is closest to the verb, the verb must be plural.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Was&rdquo; is singular and would agree with &ldquo;the lead researcher,&rdquo; but the subject closest to the verb is the plural &ldquo;graduate students.&rdquo; Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Were&rdquo; is plural and correctly agrees with &ldquo;graduate students,&rdquo; the noun closest to the verb. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Has been&rdquo; is singular and does not agree with the plural subject closest to the verb. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Is&rdquo; is singular and does not agree with the plural subject closest to the verb. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
   {
-    "id": "V-L2-043",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Information and Ideas",
-      "topic": "Central Ideas and Details",
-      "skill": "Supporting Detail"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "central ideas",
-      "according to the text",
-      "history"
-    ],
-    "stem": "The Roman road network, which eventually stretched over 250,000 miles across three continents, was engineered for durability as much as speed. Roads were built in layers, with a foundation of large stones topped by gravel and then finished with fitted paving stones. Drainage ditches ran alongside most roads to prevent water from eroding the surface. This combination of careful construction and systematic maintenance allowed many Roman roads to remain in use for centuries after the collapse of the empire itself.<br><br>According to the text, what allowed Roman roads to remain functional long after the empire collapsed?",
-    "choices": [
-      "The layered construction of Roman roads, which included a foundation of large stones and fitted paving stones on top, made them resistant to wear over time.",
-  "The drainage ditches built alongside Roman roads prevented water erosion, which was the primary cause of road deterioration in the ancient world.",
-  "The multilayered design and ongoing upkeep of Roman roads enabled them to outlast the civilization that built them.",
-  "Roman roads were built wide enough and durable enough that later civilizations found them practical to continue using without significant modification."
-],
-"answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Central Ideas and Details</em> questions, the correct answer will be directly stated in the passage.</div><div class='explanation-step'>The passage states that &ldquo;a combination of careful construction and systematic maintenance allowed many Roman roads to remain in use for centuries after the collapse of the empire itself.&rdquo;</div><div class='explanation-step'><strong>A)</strong> The passage mentions the length of the network but does not suggest it is what kept roads in use after the collapse. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage does not mention locally sourced materials or climate adaptation. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This directly paraphrases the passage: layered construction with drainage plus systematic maintenance. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage does not say later civilizations repaired or expanded the roads. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-043",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Supporting Detail"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["central ideas", "according to the text", "history"],
+  "stem": "The Roman road network, which eventually stretched over 250,000 miles across three continents, was engineered for durability as much as speed. Roads were built in layers, with a foundation of large stones topped by gravel and then finished with fitted paving stones. Drainage ditches ran alongside most roads to prevent water from eroding the surface. This combination of careful construction and systematic maintenance allowed many Roman roads to remain in use for centuries after the collapse of the empire itself.<br><br>According to the text, what allowed Roman roads to remain functional long after the empire collapsed?",
+  "choices": [
+    "The great length of the network meant that damaged sections could simply be bypassed.",
+    "Builders used materials quarried near each road, which kept repairs fast and inexpensive.",
+    "Their sturdy, layered design and regular upkeep kept the roads usable for centuries.",
+    "Later civilizations repaired and expanded the roads after the empire's collapse."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The question asks what allowed the roads to remain functional after the empire collapsed, so look for the reason the passage gives. The last sentence says that \"a combination of careful construction and systematic maintenance allowed many Roman roads to remain in use for centuries after the collapse of the empire itself.\"</div><div class='explanation-step'><strong>A)</strong> The passage mentions the length of the network, but it does not say that length let damaged sections be bypassed or that it helped roads last. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage does not mention where materials were quarried or how quickly repairs could be made. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The passage credits careful construction, including the layers and the drainage, together with systematic maintenance. A sturdy, layered design and regular upkeep match these two reasons. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage says the roads remained in use, but it does not say that later civilizations repaired or expanded them. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L2-044",
   "type": "mcq",
@@ -2841,6 +2848,107 @@
   "explanation": "<div class='explanation-step'>Text 1 claims that volunteer data is more complete because it covers far more locations. To predict the response of Text 2, find the part of Text 2 that challenges that claim.</div><div class='explanation-step'>Text 2 grants that volunteers provide \"enormous volume\" but says that \"volume alone does not guarantee a complete picture.\" It then explains that volunteers report from places that are \"easy to reach,\" while \"remote forests and wetlands go largely unobserved.\"</div><div class='explanation-step'><strong>A)</strong> Text 2 never mentions misidentified species. Its concern is where volunteers observe, not whether they identify birds correctly. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Text 2 does not agree that the data is more complete. It argues that the data leaves out important areas, and it says nothing about analysis. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches Text 2, which says large volume does not ensure a complete picture because volunteers observe mainly in easily reached places. Keep C.</div><div class='explanation-step'><strong>D)</strong> Text 2 does not recommend replacing volunteers or say who should survey remote areas. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
+  "id": "V-L2-065",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Supporting Detail"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["central ideas", "according to the text", "literature"],
+  "stemSegments": [
+    {
+      "text": "The following text is from Zora Neale Hurston's <em>Dust Tracks on a Road</em>, published in 1942.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "I was born in a Negro town. I do not mean by that the black back-side of an average town. Eatonville, Florida is, and was at the time of my birth, a pure Negro town — charter, mayor, council, town marshal and all. It was not the first Negro community in America, but it was the first to be incorporated, the first attempt at organized self-government on the part of Negroes in America.",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "According to the text, what does Hurston emphasize about Eatonville that distinguishes it from other Black communities?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "It was the first Black community in the United States to be incorporated.",
+    "It was the first Black community in the United States, with its own mayor and council.",
+    "It was larger and more politically active than other Black communities of its era.",
+    "It was founded specifically to serve as a model for Black self-governance."
+  ],
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'>The question asks what distinguishes Eatonville from other Black communities. Hurston says that it \"was not the first Negro community in America, but it was the first to be incorporated, the first attempt at organized self-government.\" The distinction is that it was the first to be incorporated.</div><div class='explanation-step'><strong>A)</strong> This matches the passage, which says Eatonville was the first Black community to be incorporated. Keep A.</div><div class='explanation-step'><strong>B)</strong> Hurston says directly that Eatonville was not the first Black community. It was first only in being incorporated. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The passage says nothing about the size of Eatonville or how politically active it was compared with other communities. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage does not say why Eatonville was founded or describe it as a model for anything. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L2-066",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Supporting Detail"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["central ideas", "according to the text", "science writing"],
+  "stemSegments": [
+    {
+      "text": "The following text is from Rachel Carson's <em>The Sea Around Us</em>, published in 1951.",
+      "align": "left",
+      "style": "default"
+    },
+    {
+      "text": "Beginnings are apt to be shadowy, and so it is with the beginnings of that great mother of life, the sea. Many people have debated how and when the earth got its ocean, and it is not surprising that their explanations do not always agree. For the plain and inescapable truth is that no one was there to see, and in the absence of eye-witness accounts there is bound to be a certain amount of disagreement. So if I tell here the story of how the young planet Earth acquired an ocean, it must be a story pieced together from many sources and containing whole chapters the details of which we can only imagine.",
+      "align": "left",
+      "style": "passage"
+    },
+    {
+      "text": "According to the text, why do explanations of how the earth acquired its ocean differ?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "Scientists have not agreed on how old the planet itself is.",
+    "No one witnessed the event, so accounts must be assembled from other sources.",
+    "Researchers have gathered too little modern data about the ocean to test any explanation.",
+    "Each explanation relies on a different set of ancient written records."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>Carson says that explanations \"do not always agree\" and gives the reason. \"No one was there to see,\" and \"in the absence of eye-witness accounts there is bound to be a certain amount of disagreement.\" She adds that any account must be \"pieced together from many sources.\" The correct choice states this reason.</div><div class='explanation-step'><strong>A)</strong> The passage says nothing about the age of the planet or any disagreement over it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This matches the passage, which says that no one was there to observe the event, so accounts have to be assembled from other sources. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage does not say that scientists lack modern data. It says that no one witnessed the event. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage says accounts are pieced together from many sources, but it does not say that the sources are ancient written records or that each explanation uses a different set. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L2-067",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Detail"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["detail", "history", "Voynich manuscript"],
+  "stem": "The Voynich manuscript, a handwritten illustrated codex believed to date from the early fifteenth century, has resisted every attempt at decipherment since the antiquarian Wilfrid Voynich acquired it in 1912. It is written in an unknown script that may represent an unknown language or a cipher, and its illustrations show plants, astronomical diagrams, and human figures engaged in activities no one has been able to explain. Some scholars argue that it is an elaborate hoax containing no meaningful content, while others contend that it encodes genuine information in a system no one has yet cracked. The manuscript is held at Yale University's Beinecke Rare Book and Manuscript Library.<br><br>According to the text, what do scholars disagree about regarding the Voynich manuscript?",
+  "choices": [
+    "What the human figures in its illustrations are doing and why.",
+    "Which language the manuscript's unknown script was originally used to record.",
+    "Whether the plants in its illustrations were drawn from real specimens.",
+    "Whether the book carries genuine information or is a deliberate fabrication."
+  ],
+  "answerIndex": 3,
+  "explanation": "<div class='explanation-step'>The question asks what scholars disagree about, so look for where the text describes opposing views. The text says some scholars call the manuscript a hoax with no meaningful content, while others say it encodes genuine information.</div><div class='explanation-step'><strong>A)</strong> The text says the activities of the figures are unexplained, but it never says scholars disagree about them. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The text says the script is unknown and may represent an unknown language or a cipher, but it does not describe scholars disagreeing over which language it records. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The text mentions the plants, but it does not say whether they were drawn from real specimens or describe any disagreement about them. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This matches the two views in the text. One side calls the book a hoax, which is a deliberate fabrication, and the other says it carries genuine encoded information. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
+},
+{
       "id": "V-L3-001",
       "type": "mcq",
       "mode": "practice",
@@ -3499,28 +3607,28 @@
     "explanation": "<div class='explanation-step'>For <em>Passage + Table</em> questions, the correct answer must use specific data from the table to support the precise claim in the passage. Dr. Osei claims that (1) warmer forests <em>consistently</em> support greater species richness, and (2) this pattern holds <em>across the full range</em> of temperatures studied.</div><div class='explanation-step'><strong>A)</strong> compares only Forest E and Forest A. While the comparison is accurate, it addresses only two data points and does not demonstrate the consistent pattern across all five forests that Dr. Osei claims. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> states that every forest with a higher temperature also has greater species richness, and that this holds across all five ecosystems from 3&deg;C to 27&deg;C. This directly supports both parts of Dr. Osei's claim — the consistent relationship and its broad range. Keep B.</div><div class='explanation-step'><strong>C)</strong> compares only Forest C and Forest A, demonstrating the pattern for just two data points. This provides weak support for a claim about consistency across all five ecosystems. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> states that the two warmest forests account for more than half the total species richness. While consistent with the data, this does not directly address the temperature-drives-biodiversity relationship or its consistency across the full range. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
   {
-    "id": "V-L3-021",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Information and Ideas",
-      "topic": "Central Ideas and Details",
-      "skill": "Main Idea"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["main idea", "literary criticism", "humanities"],
-    "stem": "The literary critic Roland Barthes argued in his 1967 essay that the birth of the reader must come at the cost of the death of the author &mdash; that once a text is released, the author&rsquo;s intentions become irrelevant to its meaning. This position challenged the dominant critical practice of biographical interpretation, in which understanding a work required understanding its creator&rsquo;s life and intentions. Barthes&rsquo; argument was not that authors are unimportant as people, but that authorial intent cannot and should not constrain the meanings a text generates for its readers.<br><br>Which choice best states the main idea of the text?",
-    "choices": [
-      "Barthes argued that literary criticism should focus on authors&rsquo; biographies rather than readers&rsquo; interpretations.",
-      "Barthes believed that authors intentionally write texts with multiple meanings in order to engage readers.",
-      "Barthes contended that a text&rsquo;s meaning is generated by its readers rather than determined by its author&rsquo;s intentions.",
-      "Barthes&rsquo; 1967 essay marked the end of biographical interpretation as a critical practice."
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions, two choices often seem plausible — the correct answer must be precise, not just vaguely related to the passage. Before looking at choices, summarize: Barthes argued that authorial intent is irrelevant to meaning, and that readers generate meaning instead.</div><div class='explanation-step'><strong>A)</strong> This is the opposite of Barthes&rsquo; position — he argued against biographical interpretation, not for it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This attributes intentionality to authors, which is precisely what Barthes rejected. He argued authorial intent doesn&rsquo;t constrain meaning — not that authors plant multiple meanings deliberately. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This accurately captures the central claim: readers generate meaning, and authorial intent does not determine it. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage says Barthes challenged biographical interpretation but does not say the practice ended. This overstates. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L3-021",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Inference",
+    "skill": "Inference"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["inference", "literary criticism", "humanities"],
+  "stem": "The literary critic Roland Barthes argued in his 1967 essay that the reader can come into being only if the author is, in effect, put to death; once a text is released, the author's intentions become irrelevant to its meaning. This position challenged the dominant critical practice of biographical interpretation, in which understanding a work required understanding its creator's life and intentions. Rather than treating a work as a window onto the person who wrote it, Barthes proposed that a text's meaning is realized in the act of reading.<br><br>Based on the text, how would Barthes most likely respond to a critic who claims that a poem's meaning is settled by a letter in which the poet explains what she intended?",
+  "choices": [
+    "He would treat the letter as the most reliable guide to what the poem means, since the poet knows the work best.",
+    "He would doubt the letter because poets cannot be trusted to describe their own work honestly.",
+    "He would say that the poet's explanation does not settle what the poem means.",
+    "He would argue that the poem has no stable meaning because readers will always disagree about it."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>The passage says that a work's meaning does not come from the author's intentions and is realized when the text is read. A poet's letter explaining her intentions is exactly the kind of authorial evidence that Barthes treats as irrelevant to meaning, so he would not accept it as settling the question.</div><div class='explanation-step'><strong>A)</strong> This is the opposite of Barthes's position. He challenged the practice of treating the author's life and intentions as the key to a work. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The passage says that intentions are irrelevant to meaning. It does not say they are dishonest, so Barthes would not need to doubt the poet's honesty to set the letter aside. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> Because the passage says that authorial intentions become irrelevant to meaning, Barthes would hold that the poet's explanation does not decide what the poem means. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage says that meaning is realized in reading, but it does not say that meaning is unstable or that readers will always disagree. This goes beyond the evidence. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
 {
   "id": "V-L3-022",
   "type": "mcq",
@@ -3748,28 +3856,28 @@
   "explanation": "<div class='explanation-step'>The claim is that Whitman presents the self as large enough to hold conflicting impulses without resolving them. The correct quotation must show the speaker accepting inconsistency and linking it to the size of the self.</div><div class='explanation-step'><strong>A)</strong> These lines stress a bond between the speaker and the reader, since every atom of the speaker belongs equally to the reader. They are about connection, not about conflicting impulses. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The speaker admits to contradicting himself and accepts it with \"very well then,\" without trying to resolve it. He then explains that he is \"large\" and contains \"multitudes,\" which ties the contradiction to the size of the self. Both parts of the claim are illustrated. Keep B.</div><div class='explanation-step'><strong>C)</strong> These lines name two roles the speaker takes on, poet of the body and poet of the soul. They show a pairing but not a conflict the speaker accepts without resolving it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> These lines claim that the soul and the body are equal in importance, so the two statements balance each other and do not conflict. They do not show the self holding opposing impulses. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-029",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Information and Ideas",
-      "topic": "Central Ideas and Details",
-      "skill": "Main Idea"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["main idea", "history of science", "medicine"],
-    "stem": "When Ignaz Semmelweis proposed in 1847 that physicians were transmitting fatal infections to patients by failing to wash their hands between performing autopsies and delivering babies, his colleagues largely rejected the theory. The medical establishment found the idea that doctors themselves could be causing patient deaths implausible and offensive to professional dignity. Semmelweis grew increasingly frustrated and erratic in his advocacy, ultimately being committed to a mental institution where he died in 1865. Ironically, he likely died from the same type of infection he had spent his career trying to prevent. His theory was vindicated only after Louis Pasteur&rsquo;s germ theory provided a scientific mechanism to explain it.<br><br>Which choice best states the main idea of the text?",
-    "choices": [
-      "Semmelweis failed to prevent hospital infections because he lacked access to modern sanitation equipment.",
-      "Despite proposing a correct and potentially life-saving theory, Semmelweis was rejected by the medical establishment and died without seeing his work validated.",
-      "The medical community&rsquo;s resistance to Semmelweis&rsquo;s theory demonstrates that scientific progress is always contentious and slow.",
-      "Pasteur&rsquo;s germ theory was more scientifically rigorous than Semmelweis&rsquo;s handwashing hypothesis and ultimately replaced it."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions at level 3, the correct answer must capture the full arc of the passage precisely — not just one element. Before looking at choices, summarize: Semmelweis had a correct theory, was rejected for non-scientific reasons, and died before his work was accepted.</div><div class='explanation-step'><strong>A)</strong> The passage does not mention sanitation equipment — Semmelweis&rsquo;s proposal was specifically about handwashing, not equipment. This distorts the content. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Captures all three key elements: his theory was correct, the establishment rejected it, and he died without vindication. Keep B.</div><div class='explanation-step'><strong>C)</strong> Overgeneralizes from one case to a broad claim about all scientific progress. The passage does not make this argument — it tells one specific story. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Misrepresents the relationship between Semmelweis and Pasteur. Pasteur&rsquo;s theory explained and vindicated Semmelweis&rsquo;s work — it did not replace or supersede it. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-029",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Information and Ideas",
+    "topic": "Central Ideas and Details",
+    "skill": "Main Idea"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["main idea", "history of science", "medicine"],
+  "stem": "When Ignaz Semmelweis proposed in 1847 that physicians were transmitting fatal infections to patients by failing to wash their hands between performing autopsies and delivering babies, his colleagues largely rejected the theory. The medical establishment found the idea that doctors themselves could be causing patient deaths implausible and offensive to professional dignity. Semmelweis grew increasingly frustrated and erratic in his advocacy, ultimately being committed to a mental institution where he died in 1865. Ironically, he likely died from the same type of infection he had spent his career trying to prevent. His theory was vindicated only after Louis Pasteur's germ theory provided a scientific mechanism to explain it.<br><br>Which choice best states the main idea of the text?",
+  "choices": [
+    "Semmelweis failed to prevent hospital infections because he lacked access to modern sanitation equipment.",
+    "Despite proposing a correct and potentially life-saving theory, Semmelweis was rejected by the medical establishment and died without seeing his work validated.",
+    "The medical community's resistance to Semmelweis's theory demonstrates that scientific progress is always contentious and slow.",
+    "Pasteur's germ theory was more scientifically rigorous than Semmelweis's handwashing hypothesis and ultimately replaced it."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>The main idea must capture the full arc of the passage, not just one element. Semmelweis proposed a theory that turned out to be correct, the medical establishment rejected it, and he died before it was accepted.</div><div class='explanation-step'><strong>A)</strong> The passage does not mention sanitation equipment. Semmelweis's proposal was about handwashing, so this distorts the content. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This captures all three key elements. His theory was correct, the establishment rejected it, and he died before it was vindicated. Keep B.</div><div class='explanation-step'><strong>C)</strong> This generalizes from one case to a broad claim about all scientific progress. The passage tells one specific story and does not make this argument. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This misrepresents the relationship between Semmelweis and Pasteur. Pasteur's germ theory explained and vindicated Semmelweis's work, and it did not replace it. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
 {
   "id": "V-L3-030",
   "type": "mcq",
@@ -3987,122 +4095,8 @@
   "answerIndex": 2,
   "explanation": "<div class='explanation-step'>The senator had a history of \"combative\" behavior, but this address \"never named a single opponent\" and focused on priorities \"that both parties shared.\" Observers were surprised, so the speech was the opposite of his usual approach. The blank needs a word meaning <em>aimed at easing conflict</em>.</div><div class='explanation-step'><strong>A)</strong> \"evasive\" means avoiding a direct answer. The senator did not name opponents, but he spoke directly about shared priorities, so he was not dodging anything. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"dogmatic\" means rigidly insisting on one's own views. This is the opposite of an address that emphasized common ground. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"conciliatory\" means intended to reduce hostility and win goodwill, which fits a speech that avoided attacks and highlighted shared goals. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"ingratiating\" means trying to win favor through flattery. Nothing in the passage suggests that the senator flattered anyone, only that he stopped attacking. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
-  {
-  "id": "V-L3-037",
-  "type": "mcq",
-  "level": 2,
-  "skill": {
-    "domain": "Information and Ideas",
-    "topic": "Central Ideas and Details",
-    "skill": "Supporting Detail"
-  },
-  "stemSegments": [
-    {
-      "text": "The following text is from Zora Neale Hurston's <em>Dust Tracks on a Road</em>, published in 1942.",
-      "align": "left",
-      "style": "default"
-    },
-    {
-      "text": "I was born in a Negro town. I do not mean by that the black back-side of an average town. Eatonville, Florida is, and was at the time of my birth, a pure Negro town — charter, mayor, council, town marshal and all. It was not the first Negro community in America, but it was the first to be incorporated, the first attempt at organized self-government on the part of Negroes in America.",
-      "align": "left",
-      "style": "passage"
-    },
-    {
-      "text": "According to the text, what does Hurston emphasize about Eatonville that distinguishes it from other Black communities?",
-      "align": "left",
-      "style": "question"
-    }
-  ],
-  "choices": [
-    "It was the first Black community in the United States to be incorporated.",
-    "It was the first Black community in the United States, with its own mayor and council.",
-    "It was larger and more politically active than other Black communities of its era.",
-    "It was founded specifically to serve as a model for Black self-governance."
-  ],
-  "answerIndex": 0,
-  "explanation": "<div class='explanation-step'>Hurston says that Eatonville \"was not the first Negro community in America, but it was the first to be incorporated, the first attempt at organized self-government.\" The question asks what distinguishes it from other Black communities, so the answer is the way in which it was first.</div><div class='explanation-step'><strong>A)</strong> This matches the passage, which says Eatonville was the first Black community to be incorporated. Keep A.</div><div class='explanation-step'><strong>B)</strong> Hurston says directly that Eatonville was not the first Black community. It was first only in being incorporated. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The passage says nothing about the size of Eatonville or how politically active it was compared with other communities. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage does not say why Eatonville was founded or describe it as a model for anything. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
-},
-  {
-  "id": "V-L3-038",
-  "type": "mcq",
-  "level": 2,
-  "skill": {
-    "domain": "Information and Ideas",
-    "topic": "Central Ideas and Details",
-    "skill": "Supporting Detail"
-  },
-  "stemSegments": [
-    {
-      "text": "The following text is from Rachel Carson's <em>The Sea Around Us</em>, published in 1951.",
-      "align": "left",
-      "style": "default"
-    },
-    {
-      "text": "Beginnings are apt to be shadowy, and so it is with the beginnings of that great mother of life, the sea. Many people have debated how and when the earth got <em>its ocean,</em> and it is not surprising that their explanations do not always agree. For the plain and inescapable truth is that no one was there to see, and in the absence of eye-witness accounts there is bound to be a certain amount of disagreement. So if I tell here the story of how the young planet Earth acquired - an ocean, it must be a story pieced together from many sources and containing whole chapters the details of which we can only imagine.",
-      "align": "left",
-      "style": "passage"
-    },
-    {
-      "text": "According to the text, why do explanations of how the earth acquired its ocean differ?",
-      "align": "left",
-      "style": "question"
-    }
-  ],
-  "choices": [
-    "Scientists have not agreed on how old the planet itself is.",
-    "No one was present to observe it, so explanations are pieced together from sources.",
-    "Researchers have gathered too little modern data about the ocean to test any explanation.",
-    "Each explanation relies on a different set of ancient written records."
-  ],
-  "answerIndex": 1,
-  "explanation": "<div class='explanation-step'>Carson says that explanations \"do not always agree\" and gives the reason. \"No one was there to see,\" and \"in the absence of eye-witness accounts there is bound to be a certain amount of disagreement.\" She adds that any account must be \"pieced together from many sources.\" The correct choice states this reason.</div><div class='explanation-step'><strong>A)</strong> The passage says nothing about the age of the planet or any disagreement over it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This matches the passage, which says that no one was there to observe the event, so accounts have to be pieced together. Keep B.</div><div class='explanation-step'><strong>C)</strong> The passage does not say that scientists lack modern data. It says that no one witnessed the event. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The passage says accounts are pieced together from many sources, but it does not say that the sources are ancient written records or that each explanation uses a different set. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
-},
-  {
-  "id": "V-L3-039",
-  "type": "mcq",
-  "mode": "practice",
-  "subject": "verbal",
-  "skill": {
-    "domain": "Information and Ideas",
-    "topic": "Central Ideas and Details",
-    "skill": "Detail"
-  },
-  "level": 2,
-  "set": "Verbal Practice",
-  "tags": ["detail", "science", "astronomy"],
-  "stem": "When the Hubble Space Telescope reached orbit in 1990, every image it sent back was blurry. Engineers soon traced the problem to its main mirror, which had been ground into a slightly incorrect shape, an error of only about two micrometers at its edge. Because the telescope was orbiting hundreds of miles above Earth, the mirror could not simply be replaced. Instead, engineers designed a set of small corrective mirrors, which astronauts installed during a 1993 servicing mission. The repair restored the telescope's sharp vision.<br><br>According to the text, why were Hubble's early images blurry?",
-  "choices": [
-    "The telescope's orbit was too high for its instruments to focus on distant objects.",
-    "Its main mirror was slightly misshapen.",
-    "The corrective mirrors that astronauts installed in 1993 were not aligned properly.",
-    "Its main mirror was cracked by the stress of launch."
-  ],
-  "answerIndex": 1,
-  "explanation": "<div class='explanation-step'>The question asks why the early images were blurry, so look for the cause the text gives. The text says engineers traced the problem to the main mirror, which had been ground into a slightly incorrect shape.</div><div class='explanation-step'><strong>A)</strong> The text mentions the telescope's orbit only to explain why the mirror could not be replaced. It never says the orbit affected focusing. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> A mirror ground into a slightly incorrect shape is a mirror that is slightly misshapen, and the text names this as the cause of the blurry images. Keep B.</div><div class='explanation-step'><strong>C)</strong> The corrective mirrors were installed in 1993 to fix the problem, which had already been causing blurry images since 1990. They could not have caused it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> The text says the mirror was ground into the wrong shape, which is a flaw in how it was made, not damage caused by launch. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
-},
-  {
-  "id": "V-L3-040",
-  "type": "mcq",
-  "mode": "practice",
-  "subject": "verbal",
-  "skill": {
-    "domain": "Information and Ideas",
-    "topic": "Central Ideas and Details",
-    "skill": "Detail"
-  },
-  "level": 2,
-  "set": "Verbal Practice",
-  "tags": ["detail", "history", "Voynich manuscript"],
-  "stem": "The Voynich manuscript, a handwritten illustrated codex believed to date from the early fifteenth century, has resisted every attempt at decipherment since the antiquarian Wilfrid Voynich acquired it in 1912. It is written in an unknown script that may represent an unknown language or a cipher, and its illustrations show plants, astronomical diagrams, and human figures engaged in activities no one has been able to explain. Some scholars argue that it is an elaborate hoax containing no meaningful content, while others contend that it encodes genuine information in a system no one has yet cracked. The manuscript is held at Yale University's Beinecke Rare Book and Manuscript Library.<br><br>According to the text, what do scholars disagree about regarding the Voynich manuscript?",
-  "choices": [
-    "What the human figures in its illustrations are doing and why.",
-    "Which language the manuscript's unknown script was originally used to record.",
-    "Whether the plants in its illustrations were drawn from real specimens.",
-    "Whether the book carries genuine information or is a deliberate fabrication."
-  ],
-  "answerIndex": 3,
-  "explanation": "<div class='explanation-step'>The question asks what scholars disagree about, so look for where the text describes opposing views. The text says some scholars call the manuscript a hoax with no meaningful content, while others say it encodes genuine information.</div><div class='explanation-step'><strong>A)</strong> The text says the activities of the figures are unexplained, but it never says scholars disagree about them. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The text says the script is unknown and may represent an unknown language or a cipher, but it does not describe scholars disagreeing over which language it records. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The text mentions the plants, but it does not say whether they were drawn from real specimens or describe any disagreement about them. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This matches the two views in the text. One side calls the book a hoax, which is a deliberate fabrication, and the other says it carries genuine encoded information. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
-},
+  
+
   {
     "id": "V-L3-041",
     "type": "mcq",
