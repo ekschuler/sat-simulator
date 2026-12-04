@@ -313,47 +313,44 @@
   "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested.The answer choices here are different verb tenses (in both conjugation and number), so this question tests <strong>verb tense and agreement</strong>.</div><div class='explanation-step'>The subject after the semi-colon is &ldquo;countries.&rdquo;  The sentence uses the present tense (&ldquo;laws vary&rdquo; and &ldquo;fireworks can&rdquo;).  This means the correct answer is the plural present tense form of the verb.</div><div class='explanation-step'><strong>A)</strong>&ldquo;prohibits&rdquo; is singular and countries is a plural subject, so this is a mismatch in subject-verb agreement.  Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;are prohibiting&rdquo; B is a present participle conjugation and plural. It indicates something that is occurring now for a time-bound period (it will not continue in the future). This passage is about laws that are in effect around the world regarding fireworks, not something that is just happening right now. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;have prohibited&rdquo; is a past tense conjugation; it does not <em>agree</em> with &ldquo;fireworks can.&rdquo;  Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;prohibit&rdquo; is the plural present tense of the verb, and this is what is needed in the blank.  This means <strong>D</strong> is the correct answer.</div>"
 },
 {
-    "id": "V-L1-013",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Supporting a Claim"
-    },
-    "level": 1,
-    "set": "Verbal Practice",
-    "tags": [
-      "rhetorical synthesis",
-      "notes"
-    ],
-    "stemSegments": [
-      {
-        "style": "intro",
-        "align": "left",
-        "text": "While researching a topic, a student has taken the following notes:"
-      },
-      {
-        "style": "notes",
-        "align": "left",
-        "text": "&#8226; Bilingual education programs teach students academic content in two languages simultaneously.\n&#8226; A 2018 study found that students in bilingual programs outperformed peers in monolingual programs on standardized reading tests by an average of 12 percentile points.\n&#8226; Bilingual students show stronger performance on tasks requiring mental flexibility and attention switching.\n&#8226; The cognitive benefits of bilingualism appear to increase over time, with larger advantages observed in students who began bilingual programs before age 6.\n&#8226; Critics argue that bilingual programs slow English acquisition in the short term."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "The student wants to emphasize the benefits of bilingual education. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
-      }
-    ],
-    "choices": [
-      "Bilingual education programs have been shown to benefit students in a variety of ways, including academically and cognitively.",
-      "According to a 2018 study, students in bilingual programs scored 12 percentile points higher on standardized reading tests than students in monolingual programs.",
-      "Students who begin bilingual programs before age 6 appear to gain the greatest cognitive advantages over time.",
-      "Although critics argue that bilingual programs slow English acquisition, research suggests the long-term benefits outweigh this concern."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to present a specific finding.</div><div class='explanation-step'><strong>A)</strong> This is too general and does not cite any specific finding from the notes. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This cites a specific study with a concrete, quantified finding directly from the notes. Keep B.</div><div class='explanation-step'><strong>C)</strong> This presents a detail from the notes but not the most specific finding — it does not include any data. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This addresses the critics&rsquo; concern and makes a comparative claim not directly stated in the notes. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L1-013",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Supporting a Claim"
   },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["rhetorical synthesis", "notes"],
+  "stemSegments": [
+    {
+      "style": "intro",
+      "align": "left",
+      "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+      "style": "notes",
+      "align": "left",
+      "text": "&#8226; Bilingual education programs teach students academic content in two languages simultaneously.\n&#8226; A 2018 study found that students in bilingual programs outperformed peers in monolingual programs on standardized reading tests by an average of 12 percentile points.\n&#8226; Bilingual students show stronger performance on tasks requiring mental flexibility and attention switching.\n&#8226; The cognitive benefits of bilingualism appear to increase over time, with larger advantages observed in students who began bilingual programs before age 6.\n&#8226; Critics argue that bilingual programs slow English acquisition in the short term."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "The student wants to present a specific finding that shows a measurable academic benefit of bilingual education. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+    }
+  ],
+  "choices": [
+    "Bilingual education programs have been shown to benefit students in a variety of ways, including academically and cognitively.",
+    "According to a 2018 study, students in bilingual programs scored 12 percentile points higher on standardized reading tests than students in monolingual programs.",
+    "Students who begin bilingual programs before age 6 appear to gain the greatest cognitive advantages over time.",
+    "Although critics argue that bilingual programs slow English acquisition, research suggests the long-term benefits outweigh this concern."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about bilingual education, with findings on reading scores, mental flexibility, timing and a criticism. The goal is to present a specific finding that shows a measurable academic benefit. That means the answer needs a concrete result about school performance.</div><div class='explanation-step'><strong>A)</strong> This is a general statement with no specific finding. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This gives a specific study and a measurable result on reading tests, which is an academic benefit. Keep B.</div><div class='explanation-step'><strong>C)</strong> This is a benefit from the notes, but it is cognitive, not academic, and it has no measurable result. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This responds to the critics and claims the long-term benefits outweigh the concern, which the notes do not state. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
 {
       "id": "V-L1-014",
       "type": "mcq",
@@ -407,22 +404,19 @@
   "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The answer choices here are different verb forms, so this question tests <strong>Verb Tense and Agreement</strong>.</div><div class='explanation-step'>The sentence with the blank describes something that occurred before the events described in the first sentence (&ldquo;Up until then&rdquo;).  The correct answer must use a past tense form that fits with this time frame.</div><div class='explanation-step'><strong>A)</strong>&ldquo;would be&rdquo; is present conditional. This form expresses something hypothetical or uncertain, but the passage describes a real situation that occurred in the past. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;had been&rdquo; is past perfect. This tense is used for an action that was completed before another event in the past. It correctly matches the phrase &ldquo;Up until then,&rdquo; which signals that his work was regarded that way before a later change. Keep B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;were&rdquo; is past tense but it is plural, while the subject <em>Lam’s work</em> is singular. This creates a subject–verb agreement error. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;is&rdquo; is present tense, but the passage clearly requires past tense. The time marker &ldquo;Up until then&rdquo; makes present tense incorrect. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>."
 },
 {
-      "id": "V-L1-016",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Sequence"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "Temporary projections named pseudopods materialize and vanish on unicellular organisms such as amoeba.  Pseudopods are formed as extensions of the cytoplasm to aid in movement.  <span class='blank'>_______</span> pseudopods are useful in trapping and enveloping prey.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L1-016",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Addition"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "Temporary projections named pseudopods materialize and vanish on unicellular organisms such as amoebas. Pseudopods are formed as extensions of the cytoplasm to aid in movement. <span class='blank'>_______</span> pseudopods are useful in trapping and enveloping prey.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "Additionally,",
     "For example,",
@@ -430,25 +424,22 @@
     "In conclusion,"
   ],
   "answerIndex": 0,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>This passage has three sentences that describe what pseudopods are, how they form, and why they are useful. The third sentence continues the explanation by adding another detail about them.</div><div class='explanation-step'><strong>A)</strong>&ldquo;Additionally,&rdquo; correctly signals that the next sentence adds more information about pseudopods. Keep A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;For example,&rdquo; would introduce a specific instance of pseudopods, but the sentence gives a new detail, not an example. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;Nevertheless,&rdquo; signals contrast, but the third sentence does not contrast with the previous ones. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;In conclusion,&rdquo; indicates a summary or closing idea, which does not fit here. Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about pseudopods, temporary projections on single-celled organisms. The first sentence says what they are, and the second says how they form and that they help with movement. The third sentence gives another use, trapping and enveloping prey. The question asks which transition shows how the third sentence relates to the second.</div><div class='explanation-step'><strong>A)</strong> \"Additionally,\" shows that the third sentence adds another fact about pseudopods. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"For example,\" would introduce a specific instance of the earlier idea, but trapping prey is a new use, not an example of movement. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"Nevertheless,\" signals a contrast, but the third sentence does not go against the earlier ones. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"In conclusion,\" signals a summary or closing idea, but the sentence adds a new detail and ends nothing. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L1-017",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Contrast"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "In the 1960s, Faith Ringgold painted her first series rooted in racial and social justice.  She then continued to explore different artistic media by creating sculptures, masks, and quilts.   <span class='blank'>_______</span>  Ringgold was not finished with taking on new media as she then published several books, including an autobiography and several award-winning children’s books.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L1-017",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Contrast"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "In the 1960s, Faith Ringgold painted her first series rooted in racial and social justice. She then continued to explore different artistic media by creating sculptures, masks, and quilts, and she is remembered chiefly as a visual artist. <span class='blank'>_______</span> Ringgold was not finished with taking on new media as she published several books, including an autobiography and several award-winning children's books.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "As a result,",
     "However,",
@@ -456,25 +447,22 @@
     "Therefore,"
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>This passage is divided into two parts: the first explains that Ringgold explored various artistic media, and the second states that she was not finished expanding into new forms. The transition should therefore signal contrast, similar to &ldquo;but.&rdquo;</div><div class='explanation-step'><strong>A)</strong>&ldquo;As a result&rdquo; suggests a cause-and-effect relationship, but the second part doesn’t result from the first. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;However&rdquo; correctly signals contrast between what she had already done and what she continued to do. Keep B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;For instance&rdquo; introduces an example, but the second sentence is not an example of the first — it’s a new, contrasting point. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;Therefore&rdquo; implies cause and effect, which doesn’t fit the relationship between the two ideas. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>."
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about the artist Faith Ringgold and the different media she worked in. The first two sentences say she painted, made sculptures, masks and quilts, and is remembered chiefly as a visual artist. The third sentence says she also published books. That goes against what the earlier sentences suggest, so the transition should signal a contrast.</div><div class='explanation-step'><strong>A)</strong> \"As a result,\" signals a cause and effect, but writing books was not caused by being remembered as a visual artist. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"However,\" signals a contrast between being known as a visual artist and going on to write books. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"For instance,\" would introduce a specific example of the earlier idea, but books are not an example of visual art. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Therefore,\" signals a conclusion, but writing books does not follow from the earlier sentences. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L1-018",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Contrast"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "Many poets write poetry that follows conventional structures pertaining to meter, rhyme, and line length.  Walt Whitman’s &ldquo;Song of Myself,&rdquo; <span class='blank'>_______</span> is a free verse poem, that has zero rhymes and no fixed meter. It is this type of indifference to conventional structures that has given him the distinction of having originated free verse poetry.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L1-018",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Contrast"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "Many poets write poetry that follows conventional structures pertaining to meter, rhyme, and line length. Walt Whitman's \"Song of Myself,\" <span class='blank'>_______</span> is a free verse poem that has no regular rhyme scheme and no fixed meter. It is this type of indifference to conventional structures that has earned him the title \"father of free verse.\"<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "therefore,",
     "by contrast,",
@@ -482,25 +470,22 @@
     "in other words,"
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The beginning of the passage describes how many poets follow conventional poetic structures. Then the passage shifts with &ldquo;Walt Whitman’s `Song of Myself,' … is a free verse poem,&rdquo; contrasting with the earlier idea. Because the second sentence presents an opposing approach to traditional poetic structure, the correct transition must signal contrast.</div><div class='explanation-step'><strong>A)</strong>&ldquo;therefore,&rdquo; introduces a conclusion or result, not a contrast. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;by contrast,&rdquo; correctly signals opposition between Whitman’s free verse and conventional structured poetry. Keep B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;for example,&rdquo; would work only if what followed were an example of a poet using conventional structure, not rejecting it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;in other words,&rdquo; signals a restatement of the same idea, not a contrast. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>."
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about poetic structure. The first sentence says that many poets follow conventional rules for meter, rhyme and line length. The second sentence says that Whitman's \"Song of Myself\" is free verse, with no regular rhyme and no fixed meter. That is the opposite of the approach described in the first sentence, so the transition should signal a contrast.</div><div class='explanation-step'><strong>A)</strong> \"therefore,\" signals a result, but Whitman's style is not a result of other poets following conventions. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"by contrast,\" signals that Whitman's free verse is the opposite of conventional structure. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"for example,\" would introduce an example of poets who follow conventions, but Whitman is the opposite. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"in other words,\" signals a restatement of the same idea, but the second sentence presents a different approach. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L1-019",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-       "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Contrast"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "Historians Elena Govetti and Akbar Ebeid suggest that while tertiary sources are sometimes overlooked, they can actually offer a more objective lens of a particular event or topic. <span class='blank'>_______</span> Govetti and Ebeid appear to be in the minority in this line of thinking as most historians maintain that tertiary sources are equally subject to the bias of the historical time period from which they come.is a free verse poem, that has zero rhymes and no fixed meter.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L1-019",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Contrast"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "Historians Elena Govetti and Akbar Ebeid suggest that while tertiary sources are sometimes overlooked, they can actually offer a more objective lens on a particular event or topic. <span class='blank'>_______</span> Govetti and Ebeid appear to be in the minority in this line of thinking, as most historians maintain that tertiary sources are equally subject to the bias of the historical time period from which they come.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "However,",
     "Due to this,",
@@ -508,7 +493,7 @@
     "Equally important,"
   ],
   "answerIndex": 0,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The passage introduces a belief that some historians, Govetti and Ebeid, hold about tertiary sources. The next sentence reveals that their view is not widely shared, so the relationship between the two ideas is one of contrast. The correct transition should function like &ldquo;but.&rdquo;</div><div class='explanation-step'><strong>A)</strong>&ldquo;However,&rdquo; correctly signals contrast between the minority view of Govetti and Ebeid and the majority view of other historians. Keep A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;Due to this,&rdquo; indicates a cause-and-effect relationship, which does not fit the contrast between these ideas. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;Decreasingly,&rdquo; means that something is happening less often, which is unrelated to the relationship between the sentences. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;Equally important,&rdquo; introduces an additional point of similar weight, not a contrasting idea. Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about how historians view tertiary sources, which are sources that summarize other sources. The first sentence says two historians believe these sources can be more objective. The second sentence says most historians disagree. Those two ideas are opposed, so the transition should signal a contrast.</div><div class='explanation-step'><strong>A)</strong> \"However,\" signals a contrast between the minority view of Govetti and Ebeid and the majority view of other historians. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"Due to this,\" signals a cause and effect, but the second sentence is not a result of the first. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"Decreasingly,\" means less and less, which does not describe how the two sentences relate. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Equally important,\" adds another point of similar weight, but the second sentence disagrees with the first instead of adding to it. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L1-020",
@@ -557,42 +542,42 @@
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The answer choices are different verb tenses, so this question tests <strong>Verb Tense</strong>.</div><div class='explanation-step'>The phrase &ldquo;by the time the committee released its final report&rdquo; signals that the investigating happened over a period of time that ended before the report was released. When one past action was ongoing and completed before another past action, the past perfect progressive tense (had been + verb-ing) is correct.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Studied&rdquo; is simple past, which describes a completed action but does not show that it preceded another past event. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Have studied&rdquo; is present perfect, which connects a past action to the present. The sentence is entirely in the past. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Had been studying&rdquo; is past perfect progressive, correctly showing that the investigation was ongoing over a period of time that ended before the report was released. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Are studying&rdquo; is present progressive, which breaks the past timeline entirely. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
   },
   {
-      "id": "V-L1-022",
-      "type": "mcq",
-      "skill": {
-        "domain": "Expression of Ideas",
-        "topic": "Rhetorical Synthesis",
-        "skill": "Illustrating a Claim"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["grammar", "possessive pronouns"],
-
-        "stem": "&ldquo;The Lady with the Dog&rdquo; is a story by Anton Chekhov. In the story, Checkhov uses setting to mirror a character’s emotional state.<br><br>Which quotation from &ldquo;The Lady with the Dog&rdquo; most effectively illustrates the claim?",
+  "id": "V-L1-022",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Standard English Conventions",
+    "topic": "Boundaries",
+    "skill": "Nonessential Phrase Punctuation"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["grammar", "boundaries", "nonessential phrase", "appositive"],
+  "stem": "The documentary focuses on Nikola <span class='blank'>_______</span> Serbian-American inventor whose rivalry with Thomas Edison shaped the development of modern electrical systems.<br><br>Which choice completes the text so that it conforms to the conventions of Standard English?",
   "choices": [
-    "&ldquo;The sea was calm, and the town seemed half asleep in the heat of the afternoon.&rdquo;",
-    "&ldquo;The streets were bright and crowded, and the sound of the orchestra drifted through the open windows.&rdquo;",
-    "&ldquo;It was winter in Moscow, and the gray days stretched endlessly; everything felt foreign and oppressive to him.&rdquo;",
-    "&ldquo;He walked quickly, eager to reach the familiar street where she had once walked beside him.&rdquo;"
+    "Tesla, the",
+    "Tesla the",
+    "Tesla; the",
+    "Tesla. The"
   ],
-  "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>For <em>Illustrating Claims</em> questions, where you are asked to find a supporting quotation, the correct answer will directly and completely support or illustrate a claim about the text. In this question, the correct answer needs to show both the speaker's &ldquo;frustration caused by confining domestic expectations&rdquo; and her resulting inability &ldquo;to pursue her ambitions.&rdquo;</div><div class='explanation-step'><strong>A)</strong> This quotation focuses entirely on the physical setting but does not connect it to the character’s emotions or perspective. It illustrates only half of the claim. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This quotation also describes the setting, but does not reveal anything about the character’s internal state. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This quotation links the setting (&ldquo;gray days&rdquo;) to the character's feelings (&ldquo;felt foreign and oppressive&rdquo;).  The bleak environment <em>mirrors</em> the character's despair, demonstrating Checkov's use of setting to mirror the character's emotional state. Keep C.</div><div class='explanation-step'><strong>D)</strong> This quotation focuses on the character's actions and memories, but not the setting.  Although it mentions a &ldquo;familiar street,&rdquo; it does not link the character's emotional state to the physical environment. Eliminate D.</div><br><br>This means <strong>C</strong> is the correct answer."
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'>For <em>Boundaries</em> questions, look at the punctuation around the blank and check whether it matches the way the sentence is built. A phrase that adds extra information is set off from the rest of the sentence, and a semicolon or period can only come between complete sentences.</div><div class='explanation-step'>This sentence is about a documentary on Nikola Tesla. The phrase \"the Serbian-American inventor whose rivalry with Thomas Edison shaped the development of modern electrical systems\" gives extra information about him. The question asks which punctuation should come between \"Tesla\" and \"the.\"</div><div class='explanation-step'>The phrase renames and describes Tesla, so it has to be set off from his name with a comma. It ends the sentence, so it needs no closing mark other than the period.</div><div class='explanation-step'><strong>A)</strong> A comma sets off the extra phrase from Tesla's name. Keep A.</div><div class='explanation-step'><strong>B)</strong> With no punctuation, the description runs straight into the name, and the sentence does not show that the phrase is extra information. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> A semicolon must come between two complete sentences. \"The Serbian-American inventor whose rivalry with Thomas Edison shaped the development of modern electrical systems\" has no verb and is not complete. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> A period would end the sentence after \"Tesla\" and leave the description as a fragment with no verb. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L1-023",
-      "type": "mcq",
-      "skill": {
-       "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Specificity"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "In the 1970s, young Māori activists launched a nationwide initiative to revitalize <em>Te Reo Māori</em>, the Indigenous Māori language that had declined after generations of government policies discouraging its use and banning it from schools. The cornerstone of this movement, <span class='blank'>_______</span> was the <em>Kohanga Reo</em> program—a network of early childhood centers where instruction was conducted entirely in Te Reo Māori and cultural education was emphasized.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L1-023",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Specificity"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "In the 1970s, young Māori activists launched a nationwide initiative to revitalize <em>Te Reo Māori</em>, the Indigenous Māori language that had declined after generations of government policies discouraging its use and banning it from schools. The cornerstone of this movement, <span class='blank'>_______</span> was the <em>Kōhanga Reo</em> program, a network of early childhood centers where instruction was conducted entirely in Te Reo Māori and cultural education was emphasized.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "however,",
     "in particular,",
@@ -600,22 +585,22 @@
     "instead,"
   ],
   "answerIndex": 1,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>In this passage, the first sentence describes a movement to bring a fading Indigenous language back to life. The second sentence more specifically describes the movement. Because the second idea gives specifics to a more general idea expressed in the first sentence, the correct transition should signal <strong>specificity</strong>.</div><div class='explanation-step'><strong>A)</strong>&ldquo;however&rdquo; signals contrast, but the second idea isn’t opposing the first. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;in particular&rdquo; means <em>specifically</em> and correctly links introduces the <em>Kohanga Reo</em> program as a specific detail about the more general initiative to revive the language. Keep B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;as a result&rdquo; shows a cause-and-effect relationship, which doesn't fit since the program was not really a <em>result</em> of the movement, but rather it was a <em>part</em> of it Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;instead&rdquo; signals a contradiction, which doesn't fit because program does not contradict the initiative. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>.</div>"
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about a movement to bring back the Māori language. The first sentence describes the movement in general. The second sentence names one specific program at its center, the <em>Kōhanga Reo</em>, and describes what it did. The second idea gives a detail about the first, so the transition should signal that it is more specific.</div><div class='explanation-step'><strong>A)</strong> \"however,\" signals a contrast, but the program does not oppose the movement. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"in particular,\" means specifically, and it introduces the <em>Kōhanga Reo</em> program as a detail within the larger movement. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"as a result,\" signals a cause and effect, but the program was part of the movement, not an effect of it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"instead,\" signals a replacement or alternative, but the program is part of the movement, not a substitute for it. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L1-024",
-      "type": "mcq",
-      "skill": {
-       "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Contrast"
-      },
-
-      "level": 1,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "The German Bauhaus movement was initially rejected in Germany for its experimental and forward-thinking style. <span class='blank'>_______</span> after many Bauhaus architects emigrated to the United States, the movement was celebrated and flourished for the very qualities that had once led to its repudiation in Germany.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L1-024",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Contrast"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "The German Bauhaus movement was initially rejected in Germany for its experimental and forward-thinking style. <span class='blank'>_______</span> after many Bauhaus architects emigrated to the United States, the movement was celebrated and flourished for the very qualities that had once led to its repudiation in Germany.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "However,",
     "Secondly,",
@@ -623,34 +608,31 @@
     "Therefore,"
   ],
   "answerIndex": 0,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>Here, the first sentence explains that the German Bahaus movement was rejected at first. The next sentence reverses this idea, stating that the movement was later &ldquo;celebrated.&rdquo; Because the passage shifts in direction, the best transition word should signal contrast—something like <em>However</em>.</div><div class='explanation-step'><strong>A)</strong>&ldquo;However,&rdquo; correctly signals contrast, showing that reception of the Bauhaus movement changed from rejection to celebration. Keep A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;Secondly,&rdquo; indicates a parallel or continuing idea, but the third sentence contrasts with the earlier ones. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;For instance,&rdquo; indicates that the second idea is an example of the first, which isn’t the relationship between these ideas. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;Therefore,&rdquo; suggests a cause-and-effect relationship, and this text does not state that the earlier <em>rejection</em> of the movement <em>caused</em> its celebration later.  Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about how the Bauhaus movement was received. The first sentence says it was rejected in Germany. The second sentence says it was celebrated after its architects moved to the United States. The second idea reverses the first, so the transition should signal a contrast.</div><div class='explanation-step'><strong>A)</strong> \"However,\" signals a contrast, showing that the reception changed from rejection to celebration. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"Secondly,\" would add a second point in a list, but the second sentence reverses the first instead of adding to it. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"For instance,\" would introduce an example of the first idea, but celebration is not an example of rejection. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Therefore,\" signals a result, but the rejection in Germany did not cause the later celebration. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
-    "id": "V-L1-025",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Contrast"
-    },
-    "level": 1,
-    "set": "Verbal Practice",
-    "tags": [
-      "logical transition",
-      "contrast"
-    ],
-    "stem": "Early astronomers believed that the universe was static and unchanging, a view that dominated scientific thinking for centuries. <span class='blank'>_______</span> Edwin Hubble&rsquo;s 1929 observations revealed that distant galaxies are moving away from Earth, providing the first evidence that the universe is expanding.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "However,",
-      "Therefore,",
-      "Similarly,",
-      "In addition,"
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The first sentence states that astronomers believed the universe was static. The second sentence introduces Hubble&rsquo;s discovery that the universe is actually expanding. These two ideas are in direct opposition, so the correct transition must signal contrast.</div><div class='explanation-step'><strong>A)</strong> &ldquo;However,&rdquo; correctly signals contrast between the prevailing belief and Hubble&rsquo;s contradicting discovery. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Therefore,&rdquo; signals a conclusion or result, but Hubble&rsquo;s findings did not follow from the belief in a static universe. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Similarly,&rdquo; signals that two ideas are alike, but the two sentences describe opposing views. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;In addition,&rdquo; signals that the second idea adds to the first, but the second sentence contradicts rather than extends the first. Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
+  "id": "V-L1-025",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Cause and Effect"
   },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "cause and effect"],
+  "stem": "In 1929, astronomer Edwin Hubble observed that distant galaxies are moving away from Earth and that the farthest galaxies are moving away the fastest. <span class='blank'>_______</span> many astronomers abandoned the long-held view of a static universe and accepted that the universe is expanding.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "As a result,",
+    "However,",
+    "Similarly,",
+    "For example,"
+  ],
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about how scientists' view of the universe changed. The first sentence describes what Hubble observed about distant galaxies. The second sentence says that many astronomers then gave up the idea that the universe is static. The second idea is an effect of the first, so the transition should signal a result.</div><div class='explanation-step'><strong>A)</strong> \"As a result,\" signals that the second sentence is the effect of the first. Hubble's observation led astronomers to change their view. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"However,\" signals a contrast, but astronomers' change of view follows from the observation and does not oppose it. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"Similarly,\" signals that two ideas are alike, but the second sentence describes a different kind of event, a change in belief. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"For example,\" would introduce an example of the first idea, but astronomers' change of view is not an example of Hubble's observation. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L1-026",
   "type": "mcq",
@@ -675,43 +657,43 @@
   "explanation": "<div class='explanation-step'>For <em>Main Idea</em> questions, the correct answer sums up the whole passage, not just one part of it. Put the passage's point in your own words, then choose the option that matches it.</div><div class='explanation-step'>This passage is about how Chicago dealt with a drainage problem in the 1850s. The city drained poorly, which led to repeated disease outbreaks. The ground had too little slope for sewers, so engineers raised the streets and buildings by several feet to make room for them.</div><div class='explanation-step'><strong>A)</strong> The passage says that disease spread because the ground drained poorly. It does not say that population growth was the main cause. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The jackscrews and the businesses staying open are details of how the work was done, not what the whole passage is about. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This covers both the problem, poor drainage, and the solution, raising the streets and buildings. Keep C.</div><div class='explanation-step'><strong>D)</strong> The passage never says that other cities copied Chicago's sewer system. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
 {
-    "id": "V-L1-027",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Supporting a Claim"
+  "id": "V-L1-027",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Supporting a Claim"
+  },
+  "level": 1,
+  "set": "Verbal Practice",
+  "tags": ["rhetorical synthesis", "notes"],
+  "stemSegments": [
+    {
+      "style": "intro",
+      "align": "left",
+      "text": "While researching a topic, a student has taken the following notes:"
     },
-    "level": 1,
-    "set": "Verbal Practice",
-    "tags": ["rhetorical synthesis", "notes"],
-    "stemSegments": [
-      {
-        "style": "intro",
-        "align": "left",
-        "text": "While researching a topic, a student has taken the following notes:"
-      },
-      {
-        "style": "notes",
-        "align": "left",
-        "text": "&#8226; Urban heat islands occur when cities are significantly warmer than surrounding rural areas.\n&#8226; Dark surfaces such as asphalt and rooftops absorb more heat than natural vegetation.\n&#8226; A 2020 study found that urban areas in the United States are on average 2 to 5 degrees Fahrenheit warmer than nearby rural areas.\n&#8226; Planting trees and installing reflective rooftops can reduce urban heat island effects by up to 3 degrees Fahrenheit.\n&#8226; Heat islands increase energy consumption by raising demand for air conditioning."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "The student wants to argue that urban areas are measurably warmer than surrounding rural areas. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
-      }
-    ],
-    "choices": [
-      "Urban heat islands are a growing concern for city planners, who are exploring a variety of strategies to address rising temperatures.",
-      "According to a 2020 study, urban areas in the United States are on average 2 to 5 degrees Fahrenheit warmer than nearby rural areas.",
-      "Cities can reduce the effects of urban heat islands by planting trees and using reflective rooftops, which may also lower energy costs.",
-      "Dark surfaces like asphalt absorb more heat than vegetation, which is one reason why cities tend to be warmer than rural areas."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to present evidence that urban areas are measurably warmer than surrounding rural areas.</div><div class='explanation-step'><strong>A)</strong> This answer makes a general claim about city planners without presenting any measurable evidence of the temperature difference. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This answer cites a specific study with a concrete, quantified finding that urban areas are 2 to 5 degrees Fahrenheit warmer than rural areas &mdash; directly accomplishing the goal. Keep B.</div><div class='explanation-step'><strong>C)</strong> This answer describes solutions to the heat island effect rather than presenting evidence that the temperature difference exists. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This answer explains a cause of urban heat islands but does not present measurable evidence of the temperature difference itself. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+    {
+      "style": "notes",
+      "align": "left",
+      "text": "&#8226; Urban heat islands occur when cities are significantly warmer than surrounding rural areas.\n&#8226; Dark surfaces such as asphalt and rooftops absorb more heat than natural vegetation.\n&#8226; A 2020 study found that urban areas in the United States are on average 2 to 5 degrees Fahrenheit warmer than nearby rural areas.\n&#8226; Planting trees and installing reflective rooftops can reduce urban heat island effects by up to 3 degrees Fahrenheit.\n&#8226; Heat islands increase energy consumption by raising demand for air conditioning."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "The student wants to argue that urban areas are measurably warmer than surrounding rural areas. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+    }
+  ],
+  "choices": [
+    "Urban heat islands are a growing concern for city planners, who are exploring a variety of strategies to address rising temperatures.",
+    "According to a 2020 study, urban areas in the United States are on average 2 to 5 degrees Fahrenheit warmer than nearby rural areas.",
+    "Cities can reduce the effects of urban heat islands by planting trees and using reflective rooftops, which may also lower energy costs.",
+    "Dark surfaces like asphalt absorb more heat than vegetation, which is one reason why cities tend to be warmer than rural areas."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about urban heat islands, with details on their causes, a measured temperature difference, ways to reduce them and their energy costs. The goal is to argue that urban areas are measurably warmer than rural areas, so the answer needs a measured difference in temperature.</div><div class='explanation-step'><strong>A)</strong> This is a general statement about city planners and does not give any measured temperature difference. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This cites a specific study with a measured result, that urban areas are 2 to 5 degrees Fahrenheit warmer than rural areas. Keep B.</div><div class='explanation-step'><strong>C)</strong> This describes ways to reduce the effects of heat islands and does not show that urban areas are warmer. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This explains a cause of the temperature difference but does not measure it. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L1-028",
@@ -885,29 +867,6 @@
   ],
   "answerIndex": 2,
   "explanation": "<div class='explanation-step'>For <em>Supporting Detail</em> questions, the answer is stated in the passage, so go back and find the sentence that answers the question. The correct answer says the same thing in different words. Wrong answers usually add something the passage never says, change a detail, or answer a different question.</div><div class='explanation-step'>This passage is about how engineers fixed a flaw in the Hubble Space Telescope after it reached orbit in 1990. The question asks what caused the early images to be blurry. The text says engineers traced the problem to the main mirror, which had been ground into a slightly incorrect shape.</div><div class='explanation-step'><strong>A)</strong> The text mentions the telescope's orbit only to explain why the mirror could not be replaced. It never says the orbit affected focusing. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> The text says the mirror was ground into the wrong shape, which is a flaw in how it was made, not damage caused by launch. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> A mirror ground into a slightly incorrect shape is slightly misshapen, and the text names this as the cause of the blurry images. Keep C.</div><div class='explanation-step'><strong>D)</strong> The corrective mirrors were installed in 1993 to fix the problem, which had already been causing blurry images since 1990. They could not have caused it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
-},
-{
-  "id": "V-L1-035",
-  "type": "mcq",
-  "mode": "practice",
-  "subject": "verbal",
-  "skill": {
-    "domain": "Standard English Conventions",
-    "topic": "Boundaries",
-    "skill": "Nonessential Phrase Punctuation"
-  },
-  "level": 1,
-  "set": "Verbal Practice",
-  "tags": ["grammar", "boundaries", "nonessential phrase", "appositive"],
-  "stem": "The documentary focuses on Nikola <span class='blank'>_______</span> Serbian-American inventor whose rivalry with Thomas Edison shaped the development of modern electrical systems.<br><br>Which choice completes the text so that it conforms to the conventions of Standard English?",
-  "choices": [
-    "Tesla, the",
-    "Tesla the",
-    "Tesla; the",
-    "Tesla. The"
-  ],
-  "answerIndex": 0,
-  "explanation": "<div class='explanation-step'>For <em>Boundaries</em> questions, look at the punctuation around the blank and check whether it matches the way the sentence is built. A phrase that adds extra information is set off from the rest of the sentence, and a semicolon or period can only come between complete sentences.</div><div class='explanation-step'>This sentence is about a documentary on Nikola Tesla. The phrase \"the Serbian-American inventor whose rivalry with Thomas Edison shaped the development of modern electrical systems\" gives extra information about him. The question asks which punctuation should come between \"Tesla\" and \"the.\"</div><div class='explanation-step'>The phrase renames and describes Tesla, so it has to be set off from his name with a comma. It ends the sentence, so it needs no closing mark other than the period.</div><div class='explanation-step'><strong>A)</strong> A comma sets off the extra phrase from Tesla's name. Keep A.</div><div class='explanation-step'><strong>B)</strong> With no punctuation, the description runs straight into the name, and the sentence does not show that the phrase is extra information. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> A semicolon must come between two complete sentences. \"The Serbian-American inventor whose rivalry with Thomas Edison shaped the development of modern electrical systems\" has no verb and is not complete. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> A period would end the sentence after \"Tesla\" and leave the description as a fragment with no verb. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
   "id": "V-L2-001",
@@ -1333,48 +1292,42 @@
   "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. Here, the answer choices differ in verb form and tense, so this question tests <strong>Parallel Structure and Verb Agreement}</strong>.</div><div class='explanation-step'>The sentence contains a parallel construction describing what the plastic fragments do. They &ldquo;are added&rdquo; and they &ldquo;<em>something</em> to the arsenic.&rdquo; Since the first verb in the list is plural and present tense (&ldquo;are added&rdquo;), the second verb must also be plural and present tense to maintain parallelism.</div><div class='explanation-step'><strong>A)</strong>&ldquo;binds&rdquo; is singular, which disagrees with the plural subject fragments. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;bind&rdquo; is plural present tense, matching the subject and with correct parallel structure. Keep B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;binding&rdquo; is a participle that modifies a noun or verb, but it leaves the sentence without a main verb. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;bound&rdquo; is a past tense or past participle form, which does not fit the present tense construction of the rest of the sentence. Eliminate D.</div><br><br>This means the correct answer is <strong>B</strong>."
 },
 {
-      "id": "V-L2-016",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Sequence"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "During World War I, Canada suffered large numbers of casualties fighting as allies to England. At the outset of this war, British rule still dictated Canadian foreign policy, and so Canada entered the war before the United States or Mexico. <span class='blank'>_______</span>, Canada, still a loyal British ally, was the first North American country to enter the Second World War.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L2-016",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Similarity"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "During World War I, Canada suffered large numbers of casualties fighting alongside Britain. At the outset of this war, British rule still dictated Canadian foreign policy, and so Canada entered the war before the United States or Mexico. <span class='blank'>_______</span> Canada, still a loyal British ally, was the first North American country to enter the Second World War.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
-    "Furthermore,",
+    "Instead,",
     "However,",
     "Consequently,",
     "Likewise,"
   ],
   "answerIndex": 3,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>Before the blank, the passage describes how Canada joined World War I early because of its alliance with England. After the blank, the passage says that Canada again joined World War II early for the same reason, its ongoing loyalty to Britain. These ideas are parallel, showing a similar situation occurring twice.</div><div class='explanation-step'><strong>A)</strong>&ldquo;Furthermore&rdquo; means in addition, which could work but doesn’t emphasize the similarity between the two events as clearly. Eliminate A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;However&rdquo; introduces a contrast, but the two sentences are parallel, not contrasting. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;Consequently&rdquo; signals cause and effect, which doesn’t fit since Canada’s involvement in WWII was not a direct result of its WWI involvement. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;Likewise&rdquo; means in a similar way, and perfectly connects the two ideas. Canada entered both wars early because of its alliance with England. This means the correct answer is <strong>D</strong>.</div>"
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast, a similarity or an example.</div><div class='explanation-step'>This passage is about Canada's role in the two World Wars. Before the blank, it says Canada entered World War I before the United States or Mexico. After the blank, it says Canada was again the first North American country to enter, this time in World War II. The same thing happened both times, so the transition should show similarity.</div><div class='explanation-step'><strong>A)</strong> \"Instead,\" signals a replacement or alternative, but the second sentence repeats the pattern of the first. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"However,\" signals a contrast, but the two sentences describe similar events. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"Consequently,\" signals a result, but Canada's entry into World War II was not caused by its entry into World War I. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Likewise,\" means in the same way, and it shows that Canada again entered a world war early. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
 },
 {
-      "id": "V-L2-017",
-      "type": "mcq",
-      "mode": "practice",
-      "subject": "verbal",
-
-      "skill": {
-        "domain": "Expression of Ideas",
-        "topic": "Logical Transitions",
-        "skill": "Sequence"
-      },
-
-      "level": 2,
-      "set": "Verbal Practice",
-      "tags": ["logical transition"],
-
-      "stem": "In the Roman Empire, several Roman leaders practiced Mithridatism, a routine in which they consumed small doses of poison to build immunity, in an attempt to avoid death by poisoning. Mithriditism, <span class='blank'>_______</span> was guided by Roman doctors who worked to improve the formulas and by religious leaders who added a religious component to the practice.<br><br>Which choice completes the text with the most logical transition?",
+  "id": "V-L2-017",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Addition"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["logical transition"],
+  "stem": "Mithridatism is the practice of consuming small doses of poison to build immunity, and it is named for Mithridates VI, an ancient king of Pontus who, according to ancient accounts, feared being poisoned. The practice, <span class='blank'>_______</span> inspired a famous antidote called Mithridatium, which physicians in the Roman Empire later worked to improve.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
     "moreover,",
     "for example,",
@@ -1382,7 +1335,7 @@
     "therefore,"
   ],
   "answerIndex": 0,
-  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>Before the blank, the passage describes the practice of &ldquo;Mithridatism&rdquo;, that is, consuming small doses of poison to build immunity. After the blank, the passage explains how this practice was guided by Roman doctors and religious leaders, adding more detail about how Mithridatism was carried out.</div><div class='explanation-step'><strong>A)</strong>&ldquo;moreover,&rdquo; means in addition to, or indicates that the next idea builds on the previous one. This matches the relationship between the two parts of the passage. Keep A.</div><div class='explanation-step'><strong>B)</strong>&ldquo;for example,&rdquo; introduces an illustration or instance, but the second sentence doesn’t give an example of Mithridatism; it describes how the practice worked. Eliminate B.</div><div class='explanation-step'><strong>C)</strong>&ldquo;on the other hand,&rdquo; sets up a contrast, and the two ideas are not contrasting. Eliminate C.</div><div class='explanation-step'><strong>D)</strong>&ldquo;therefore,&rdquo; indicates a cause-and-effect relationship, but the second sentence does not result from the first; it adds further information. Eliminate D.</div><br><br>This means the correct answer is <strong>A</strong>."
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about Mithridatism, the practice of taking small doses of poison to build immunity. The first sentence explains what it is and where its name comes from. The second sentence says it also inspired a famous antidote that physicians later improved. The second idea adds another fact about the practice, so the transition should signal addition.</div><div class='explanation-step'><strong>A)</strong> \"moreover,\" means in addition, and it shows that the antidote is another fact about the practice. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"for example,\" would introduce an instance of the practice, but the antidote is a separate development, not an example of it. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"on the other hand,\" signals a contrast, but the second sentence does not oppose the first. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"therefore,\" signals a result, but the antidote was not a direct result of the practice being named for Mithridates. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
 {
       "id": "V-L2-018",
@@ -1571,28 +1524,28 @@
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The answer choices offer different verb forms, so this question tests <strong>Subject-Verb Agreement</strong>.</div><div class='explanation-step'>To find the true subject, identify the noun the verb must agree with. The sentence begins with &ldquo;The collection,&rdquo; which is the subject. The long phrase &ldquo;of essays on climate policy written by researchers at three separate universities and later compiled into a single volume&rdquo; interrupts the sentence but does not change the subject. &ldquo;Collection&rdquo; is singular, so the verb must also be singular.</div><div class='explanation-step'><strong>A)</strong> &ldquo;have attracted&rdquo; is plural, agreeing with a plural subject. &ldquo;Collection&rdquo; is singular. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;attracts&rdquo; is singular present tense, correctly agreeing with &ldquo;collection.&rdquo; Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;attracting&rdquo; is a participle, not a finite verb — using it creates a sentence fragment with no main verb. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;attract&rdquo; is plural, agreeing with a plural subject. &ldquo;Collection&rdquo; is singular. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
    {
-    "id": "V-L2-025",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Contrast"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["logical transition", "contrast", "history"],
-    "stem": "The discovery of the Rosetta Stone in 1799 was immediately celebrated as a breakthrough that would unlock the mysteries of ancient Egyptian hieroglyphics. <span class='blank'>_______</span> it would take more than two decades of painstaking work by multiple linguists before the script was fully decoded in 1822.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "However,",
-      "Therefore,",
-      "Similarly,",
-      "Indeed,"
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas. To find the correct answer, determine how the ideas connect.</div><div class='explanation-step'>The first sentence describes the Rosetta Stone&rsquo;s discovery as an immediate celebrated breakthrough. The second sentence reveals that decoding the script still took over two decades — a qualification that complicates the first sentence&rsquo;s optimism. The transition must signal contrast or qualification.</div><div class='explanation-step'><strong>A)</strong> &ldquo;However&rdquo; signals a shift or contrast, indicating that despite the excitement of the discovery, progress was slower than expected. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Therefore&rdquo; signals causation — that the second idea resulted from the first. The slow decoding was not caused by the celebration of the discovery. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Similarly&rdquo; signals that the two ideas are parallel or alike. The second sentence contradicts the optimism of the first rather than paralleling it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Indeed&rdquo; signals confirmation or emphasis — it would suggest the second sentence reinforces the first. The second sentence qualifies rather than confirms. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
+  "id": "V-L2-025",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Example"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "example", "history"],
+  "stem": "Rulers in the ancient world sometimes had official decrees carved in more than one script so that different groups of people could read them. <span class='blank'>_______</span> the Rosetta Stone, discovered in 1799, records a decree from 196 BCE in hieroglyphics, Demotic, and ancient Greek.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "However,",
+    "Consequently,",
+    "For example,",
+    "In contrast,"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about how ancient rulers made decrees readable to different groups. The first sentence gives a general practice, carving a decree in more than one script. The second sentence names a specific case, the Rosetta Stone, which has the same decree in three scripts. The second idea is an instance of the first, so the transition should signal an example.</div><div class='explanation-step'><strong>A)</strong> \"However,\" signals a contrast, but the Rosetta Stone fits the practice the first sentence describes. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"Consequently,\" signals a result, but the Rosetta Stone is not an effect of the general practice. It is one case of it. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"For example,\" introduces a specific case of the general practice. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"In contrast,\" signals that the second idea is the opposite of the first, but the Rosetta Stone follows the practice. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L2-026",
   "type": "mcq",
@@ -1808,31 +1761,28 @@
     "explanation": "<div class='explanation-step'>For <em>Textual Evidence</em> questions, first pin down exactly what the claim says. Then choose the option that does what the question asks, whether that is to support the claim, weaken it, or illustrate it, and that speaks to the claim itself, not just its topic.</div><div class='explanation-step'> Here, Dr. Reyes claims that code-switching reflects sophisticated cognitive control and linguistic competence, not confusion or deficiency. The correct answer must provide evidence that code-switching is associated with high cognitive ability.</div><div class='explanation-step'><strong>A)</strong> Executive function is the set of cognitive skills that includes attention control, cognitive flexibility, and working memory — precisely the &ldquo;sophisticated cognitive control&rdquo; Dr. Reyes describes. If frequent code-switchers score higher on these tests, it directly supports her claim. Keep A.</div><div class='explanation-step'><strong>B)</strong> Later speech onset in bilingual children could suggest developmental delay, which would actually support the view that bilingualism causes confusion — the opposite of Reyes&rsquo;s claim. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This describes who code-switches more frequently but does not address whether code-switching reflects competence or deficiency. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Stronger literacy skills in bilingual school environments support bilingual education broadly, but do not specifically address code-switching or the cognitive control claim. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
   },
   {
-    "id": "V-L2-032",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Causation"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "logical transition",
-      "causation"
-    ],
-    "stem": "The construction of the transcontinental railroad in the 1860s required an enormous labor force that American-born workers were unwilling to supply at the wages offered. Railroad companies recruited tens of thousands of workers from China, many of whom had originally emigrated to California during the Gold Rush. <span class='blank'>_______</span> Chinese immigrants came to represent the majority of the Central Pacific Railroad&rsquo;s workforce, completing some of the most dangerous segments of the route through the Sierra Nevada mountains.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "Nonetheless,",
-      "For instance,",
-      "As a result,",
-      "In contrast,"
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas, either between sentences or within a single sentence. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The first two sentences explain that railroad companies needed workers and recruited Chinese immigrants. The third sentence states that Chinese immigrants became the majority of the workforce. This outcome follows directly from the recruitment described in the previous sentences, so the correct transition must signal a cause-and-effect relationship.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Nonetheless,&rdquo; signals that something happened despite an obstacle, but there is no obstacle being overcome in this passage. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;For instance,&rdquo; introduces a specific example of a more general claim, but the third sentence is not an example; it is the outcome of the situation described. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;As a result,&rdquo; correctly signals that Chinese immigrants becoming the majority of the workforce was a direct outcome of the recruitment efforts described. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;In contrast,&rdquo; signals a difference between two ideas, but the third sentence continues and extends the logic of the previous sentences rather than opposing it. Eliminate D.</div><br><br>This means the correct answer is <strong>C</strong>."
+  "id": "V-L2-032",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Causation"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "causation"],
+  "stem": "The construction of the transcontinental railroad in the 1860s required an enormous labor force, and the Central Pacific Railroad found American-born workers too unreliable to meet its needs. The company recruited thousands of Chinese workers, some already living in California after the Gold Rush and many more brought directly from China. <span class='blank'>_______</span> Chinese immigrants came to represent the majority of the Central Pacific Railroad's workforce, completing some of the most dangerous segments of the route through the Sierra Nevada mountains.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "Nonetheless,",
+    "For instance,",
+    "As a result,",
+    "In contrast,"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about who built the transcontinental railroad. The first two sentences say the railroad needed a large labor force and that the company recruited thousands of Chinese workers. The third sentence says Chinese immigrants became the majority of the workforce. That outcome follows from the recruitment, so the transition should signal a result.</div><div class='explanation-step'><strong>A)</strong> \"Nonetheless,\" signals that something happened despite an obstacle, but nothing in the passage works against the recruitment. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"For instance,\" introduces a specific example of a general claim, but the third sentence is an outcome, not an example. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"As a result,\" signals that Chinese workers becoming the majority was a direct outcome of the recruitment. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"In contrast,\" signals a difference, but the third sentence continues the logic of the earlier sentences and does not oppose them. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L2-033",
   "type": "mcq",
@@ -1845,10 +1795,7 @@
   },
   "level": 2,
   "set": "Verbal Practice",
-  "tags": [
-    "rhetorical synthesis",
-    "notes"
-  ],
+  "tags": ["rhetorical synthesis", "notes"],
   "stemSegments": [
     {
       "style": "intro",
@@ -1858,107 +1805,101 @@
     {
       "style": "notes",
       "align": "left",
-      "text": "&#8226; In 2021, ecologist Lena Ortiz studied how streetlights affect insect-eating bats in a coastal town.\n&#8226; She placed acoustic recorders at 30 sites, half beneath LED streetlights and half in unlit areas.\n&#8226; The recorders logged bat calls every night for eight weeks.\n&#8226; Bat activity was 40 percent lower at the lit sites than at the unlit sites."
+      "text": "&#8226; In 2021, ecologist Noor Halvorsen studied how streetlights affect insect-eating bats in a coastal town.\n&#8226; She placed acoustic recorders at 30 sites, half beneath LED streetlights and half in unlit areas.\n&#8226; The recorders logged bat calls every night for eight weeks.\n&#8226; Bat activity was 40 percent lower at the lit sites than at the unlit sites."
     },
     {
       "style": "question",
       "align": "left",
-      "text": "<br><br>The student wants to explain how the study was conducted to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+      "text": "The student wants to explain how the study was conducted to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
     }
   ],
   "choices": [
-    "Ortiz, an ecologist, studied in 2021 how streetlights affect the insect-eating bats of a coastal town.",
-    "Ortiz found that bat activity at sites beneath LED streetlights was 40 percent lower than at unlit sites.",
+    "Halvorsen, an ecologist, studied in 2021 how streetlights affect the insect-eating bats of a coastal town.",
+    "Halvorsen found that bat activity at sites beneath LED streetlights was 40 percent lower than at unlit sites.",
     "Because streetlights reduced bat activity so sharply, coastal towns should consider turning them off at night.",
-    "Ortiz recorded bat calls nightly for eight weeks at 30 sites, half beneath streetlights and half in unlit areas."
+    "Halvorsen recorded bat calls nightly for eight weeks at 30 sites, half beneath streetlights and half in unlit areas."
   ],
   "answerIndex": 3,
-  "explanation": "<div class='explanation-step'>The goal is to explain how the study was conducted, so the correct answer must describe the study's method, meaning what the researcher did and how she collected data. Results and conclusions do not meet this goal.</div><div class='explanation-step'><strong>A)</strong> This choice introduces the topic and the researcher, but it never says what she did to gather data. It tells the audience what the study was about, not how it was carried out. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This choice reports the result of the study. A result tells the audience what was found, not how the researcher found it. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This choice gives a recommendation, which goes beyond the notes and does not describe the method. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This choice describes the recorders, the number and type of sites, and the length of the study. That is the method. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about a study of how streetlights affect bats, with details on the researcher, the method and the result. The goal is to explain how the study was conducted, so the correct answer must describe the method, meaning what the researcher did and how she collected data. Results and conclusions do not meet this goal.</div><div class='explanation-step'><strong>A)</strong> This introduces the topic and the researcher, but it never says what she did to gather data. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This reports the result of the study. A result tells the audience what was found, not how it was found. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This gives a recommendation, which goes beyond the notes and does not describe the method. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This describes the number and type of sites and the length of the study. That is the method. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L2-034",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Supporting a Claim"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "rhetorical synthesis",
-      "notes"
-    ],
-    "stemSegments": [
-      {
-        "style": "intro",
-        "align": "left",
-        "text": "While researching a topic, a student has taken the following notes:"
-      },
-      {
-        "style": "notes",
-        "align": "left",
-        "text": "&#8226; A 2021 report by the American Library Association estimated that public libraries generate $5 in economic value for every $1 of public funding they receive.\n&#8226; Libraries provide free access to job search tools, resume assistance, and professional development resources.\n&#8226; In 2020, over 4 million library cardholders used digital job search services offered through their local library system.\n&#8226; Libraries also serve as community anchors, hosting small business workshops and financial literacy programs."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "The student wants to demonstrate the economic impact of public libraries. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
-      }
-    ],
-    "choices": [
-      "Public libraries offer a wide range of services to community members, including access to books, digital resources, and professional development programs.",
-      "Libraries have long played an important role in American civic life, providing resources that benefit individuals and communities alike.",
-      "According to the American Library Association, public libraries return approximately $5 in economic value for every $1 of public funding, making them one of the most cost-effective public investments available.",
-      "More than 4 million people used library job search services in 2020, and libraries also host small business and financial literacy programs."
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to present a claim supported by evidence.</div><div class='explanation-step'><strong>A)</strong> This choice describes library services generally without making a specific economic claim or citing any data. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This choice is vague and does not use any specific data from the notes. It makes a general statement about libraries rather than a supported economic claim. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This choice cites the specific $5 return per $1 invested figure from the ALA report and frames it as a clear economic claim. It is specific, evidence-based, and directly accomplishes the goal. Keep C.</div><div class='explanation-step'><strong>D)</strong> This choice combines two details from the notes but does not frame them as a coherent claim about economic impact. It reads as a list of facts rather than a supported argument. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-034",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Supporting a Claim"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["rhetorical synthesis", "notes"],
+  "stemSegments": [
+    {
+      "style": "intro",
+      "align": "left",
+      "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+      "style": "notes",
+      "align": "left",
+      "text": "&#8226; A 2021 report by the Harlow Institute for Library Studies estimated that public libraries generate $5 in economic value for every $1 of public funding they receive.\n&#8226; Libraries provide free access to job search tools, resume assistance, and professional development resources.\n&#8226; In 2020, over 4 million library cardholders used digital job search services offered through their local library system.\n&#8226; Libraries also serve as community anchors, hosting small business workshops and financial literacy programs."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "The student wants to quantify the economic return on public funding for libraries. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+    }
+  ],
+  "choices": [
+    "Public libraries offer a wide range of services to community members, including access to books, digital resources, and professional development programs.",
+    "Libraries have long played an important role in American civic life, providing resources that benefit individuals and communities alike.",
+    "A 2021 report by the Harlow Institute for Library Studies estimated that public libraries generate $5 in economic value for every $1 of public funding they receive.",
+    "More than 4 million people used library job search services in 2020, and libraries also host small business and financial literacy programs."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about the value of public libraries, with a funding estimate, free services, job search use and community programs. The goal is to quantify the economic return on public funding, so the answer needs a figure that compares what libraries return with what they receive.</div><div class='explanation-step'><strong>A)</strong> This describes library services in general and gives no figure. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This is a vague statement about civic life and uses no data from the notes. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This gives the estimate of $5 in value for every $1 of public funding, which quantifies the return on public funding. Keep C.</div><div class='explanation-step'><strong>D)</strong> This gives the number of people who used job search services and lists programs, but neither one measures the return on public funding. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
-    "id": "V-L2-035",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Illustrating with an Example"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "rhetorical synthesis",
-      "notes"
-    ],
-    "stemSegments": [
-      {
-        "style": "intro",
-        "align": "left",
-        "text": "While researching a topic, a student has taken the following notes:"
-      },
-      {
-        "style": "notes",
-        "align": "left",
-        "text": "&#8226; Adaptive reuse refers to repurposing an existing building for a new use rather than demolishing and replacing it.\n&#8226; The High Line in New York City was converted from an abandoned elevated freight rail line into a public park, opening in 2009.\n&#8226; The conversion attracted over $2 billion in private investment to the surrounding neighborhood within a decade.\n&#8226; Preservation advocates argue that adaptive reuse projects maintain neighborhood character while generating economic activity.\n&#8226; Similar projects have been completed in Chicago (The 606 trail) and Philadelphia (Reading Viaduct)."
-      },
-{
-        "style": "question",
-        "align": "left",
-        "text": "The student wants to present evidence that adaptive reuse projects can generate significant economic activity. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
-      }
-    ],
-    "choices": [
-      "Adaptive reuse has become increasingly popular in American cities, with preservation advocates noting its economic and cultural benefits.",
-      "The High Line in New York City exemplifies how adaptive reuse can transform neglected infrastructure: the conversion of an abandoned freight rail line into a public park attracted over $2 billion in private investment to the surrounding neighborhood.",
-      "Cities such as New York, Chicago, and Philadelphia have all completed adaptive reuse projects, suggesting that the approach is gaining broad acceptance among urban planners.",
-      "Preservation advocates argue that repurposing existing buildings rather than demolishing them helps maintain neighborhood character while also stimulating economic growth."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to present evidence that adaptive reuse projects can generate significant economic activity.</div><div class='explanation-step'><strong>A)</strong> This makes a general claim about adaptive reuse being popular without providing specific evidence of economic activity. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This cites a specific project and a concrete data point — the High Line conversion attracted over $2 billion in private investment — directly supporting the claim that adaptive reuse can generate significant economic activity. Keep B.</div><div class='explanation-step'><strong>C)</strong> This mentions multiple cities but provides no economic data or evidence of financial impact. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This restates preservation advocates&rsquo; general argument about economic growth without citing any specific evidence from the notes. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L2-035",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Illustrating with an Example"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["rhetorical synthesis", "notes"],
+  "stemSegments": [
+    {
+      "style": "intro",
+      "align": "left",
+      "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+      "style": "notes",
+      "align": "left",
+      "text": "&#8226; Adaptive reuse refers to repurposing an existing building or structure for a new use rather than demolishing and replacing it.\n&#8226; The High Line in New York City was converted from an abandoned elevated freight rail line into a public park, opening in 2009.\n&#8226; The conversion attracted over $2 billion in private investment to the surrounding neighborhood within a decade.\n&#8226; Preservation advocates argue that adaptive reuse projects maintain neighborhood character while generating economic activity.\n&#8226; Similar projects have been developed in Chicago (The 606 trail) and Philadelphia (Reading Viaduct)."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "The student wants to present evidence that adaptive reuse projects can generate significant economic activity. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+    }
+  ],
+  "choices": [
+    "Adaptive reuse has become increasingly popular in American cities, with preservation advocates noting its economic and cultural benefits.",
+    "The conversion of New York City's abandoned High Line freight rail line into a public park attracted over $2 billion in private investment to the surrounding neighborhood within a decade.",
+    "Cities such as New York, Chicago, and Philadelphia have all developed adaptive reuse projects, suggesting that the approach is gaining broad acceptance among urban planners.",
+    "Preservation advocates argue that repurposing existing buildings rather than demolishing them helps maintain neighborhood character while also stimulating economic growth."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about adaptive reuse, which means giving an old structure a new use, with the High Line as the main example. The goal is to present evidence that these projects can generate significant economic activity, so the answer needs a specific result about money or growth.</div><div class='explanation-step'><strong>A)</strong> This says adaptive reuse is popular and has benefits, but it gives no specific evidence of economic activity. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This gives a specific project and a measured result, over $2 billion in private investment, which is evidence of significant economic activity. Keep B.</div><div class='explanation-step'><strong>C)</strong> This lists cities with projects but gives no information about economic activity. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This repeats what advocates argue about economic growth but gives no evidence for it. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L2-036",
   "type": "mcq",
@@ -2174,43 +2115,43 @@
   "explanation": "<div class='explanation-step'>For <em>Textual Evidence</em> questions, first pin down exactly what the claim says. Then choose the option that does what the question asks, whether that is to support the claim, weaken it, or illustrate it, and that speaks to the claim itself, not just its topic.</div><div class='explanation-step'> Here, the critic's argument is that Yourcenar's historical novels, especially <em>Memoirs of Hadrian</em>, show exceptional research and psychological insight. The correct quotation must speak to the quality of those novels, not to Yourcenar's career or reputation in general.</div><div class='explanation-step'><strong>A)</strong> This is about Yourcenar's election, which is a milestone for her career but says nothing about the quality of her novels. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Staying close to the historical record supports the claim about research, and making the emperor's inner life convincing supports the claim about psychological insight. Keep B.</div><div class='explanation-step'><strong>C)</strong> This is about the range of Yourcenar's writing, not the depth of her historical novels. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This is about how the Acad&eacute;mie treated certain writers, not about the quality of Yourcenar's work. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
 {
-    "id": "V-L2-045",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Illustrating with an Example"
+  "id": "V-L2-045",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Illustrating with an Example"
+  },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["rhetorical synthesis", "notes"],
+  "stemSegments": [
+    {
+      "style": "intro",
+      "align": "left",
+      "text": "While researching a topic, a student has taken the following notes:"
     },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": ["rhetorical synthesis", "notes"],
-    "stemSegments": [
-      {
-        "style": "intro",
-        "align": "left",
-        "text": "While researching a topic, a student has taken the following notes:"
-      },
-      {
-        "style": "notes",
-        "align": "left",
-        "text": "&#8226; Many migratory birds use the position of the sun as a primary navigational cue during the day.\n&#8226; At night, some species orient using star patterns, particularly the position of the North Star.\n&#8226; Birds also detect Earth&rsquo;s magnetic field using magnetite crystals found in their beaks and inner ears.\n&#8226; Studies show that birds deprived of magnetic field access in overcast conditions show significantly impaired navigation.\n&#8226; Some species also rely on landmarks, wind patterns, and olfactory cues."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "The student wants to illustrate that birds use multiple cues to orient themselves during migration.Which choice most effectively uses relevant information from the notes to accomplish this goal?"
-      }
-    ],
-    "choices": [
-      "Depending on whether it is day or night, a migratory bird may rely on the position of the sun, the arrangement of stars, or the magnetic field generated by Earth to find its way.",
-      "Studies have shown that when migratory birds lose access to magnetic field information during overcast conditions, their ability to navigate is significantly reduced.",
-      "Migratory birds have developed a sophisticated biological system for navigation, including magnetite crystals in their beaks and inner ears that allow them to detect Earth&rsquo;s magnetic field.",
-      "Scientists studying migratory birds have identified several navigational challenges these species face, including changes in overcast conditions and disruptions to magnetic field access."
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to illustrate that birds use multiple navigational cues.</div><div class='explanation-step'><strong>A)</strong> This names three specific cues from the notes &mdash; the sun, star patterns, and Earth&rsquo;s magnetic field &mdash; and shows that birds switch between them depending on conditions. This directly illustrates the use of multiple cues. Keep A.</div><div class='explanation-step'><strong>B)</strong> This is a strong trap: it uses specific data from the notes, but it focuses on what happens when one cue is removed rather than illustrating that multiple cues exist. It supports a different claim about the importance of magnetic navigation. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This describes the biological mechanism behind one cue in detail but does not illustrate the use of multiple cues. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This refers to navigational challenges rather than navigational cues, and it does not illustrate the use of multiple systems. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
+    {
+      "style": "notes",
+      "align": "left",
+      "text": "&#8226; Many migratory birds use the position of the sun as a primary navigational cue during the day.\n&#8226; At night, some species orient using star patterns, particularly the position of the North Star.\n&#8226; Birds also sense Earth's magnetic field, likely through light-sensitive proteins in their eyes.\n&#8226; Studies show that when overcast skies block the sun and stars, birds with disrupted magnetic sensing navigate significantly worse.\n&#8226; Some species also rely on landmarks, wind patterns, and olfactory cues."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "The student wants to illustrate that birds use multiple cues to orient themselves during migration. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+    }
+  ],
+  "choices": [
+    "Depending on whether it is day or night, a migratory bird may rely on the position of the sun, the arrangement of stars, or the magnetic field generated by Earth to find its way.",
+    "Studies have shown that when migratory birds lose access to magnetic field information during overcast conditions, their ability to navigate is significantly reduced.",
+    "Migratory birds have developed a sophisticated biological system for navigation, including light-sensitive proteins in their eyes that may help them detect Earth's magnetic field.",
+    "Scientists studying migratory birds have identified several navigational challenges these species face, including changes in overcast conditions and disruptions to magnetic field access."
+  ],
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about how migratory birds find their way, with details on the sun, the stars, the magnetic field and a study on overcast skies. The goal is to illustrate that birds use multiple cues, so the answer needs to name more than one cue and show that birds use them.</div><div class='explanation-step'><strong>A)</strong> This names three cues from the notes, the sun, the stars and Earth's magnetic field, and shows that a bird may rely on different ones. That illustrates multiple cues. Keep A.</div><div class='explanation-step'><strong>B)</strong> This uses a study from the notes, but it is about what happens when one cue, the magnetic field, is lost. It does not show that birds use several cues. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This describes how birds may detect one cue, the magnetic field. It does not mention any other cue. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This is about challenges birds face, not the cues they use, so it does not illustrate multiple cues. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
   {
   "id": "V-L2-046",
@@ -2463,47 +2404,44 @@
     "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. The blank follows a long introductory phrase, so this question tests <strong>Comma Usage</strong> with introductory elements.</div><div class='explanation-step'>The opening phrase \"Frustrated by years of failed diplomatic negotiations over fishing rights in the disputed coastal waters\" is an introductory participial phrase modifying \"the two nations.\" An introductory phrase must be followed by a comma before the main clause.</div><div class='explanation-step'><strong>A)</strong> A semicolon must be preceded by an independent clause, but the introductory phrase is not an independent clause. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> A comma correctly separates the introductory participial phrase from the main clause. Keep B.</div><div class='explanation-step'><strong>C)</strong> A colon must also be preceded by an independent clause. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"And\" attempts to join two elements as if they are parallel, but the introductory phrase is not parallel to the main clause. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
   },
   {
-    "id": "V-L2-053",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Supporting a Claim"
-    },
-    "level": 2,
-    "set": "Verbal Practice",
-    "tags": [
-      "rhetorical synthesis",
-      "notes"
-    ],
-    "stemSegments": [
-      {
-        "style": "intro",
-        "align": "left",
-        "text": "While researching a topic, a student has taken the following notes:"
-      },
-      {
-        "style": "notes",
-        "align": "left",
-        "text": "&#8226; The monarch butterfly population in North America has declined by more than 80% over the past two decades.\n&#8226; Milkweed, the only plant monarch caterpillars can eat, has been eliminated from approximately 165 million acres of monarch habitat due to herbicide use and land development.\n&#8226; Climate change has disrupted the timing of monarch migration, causing mismatches between butterfly arrival and milkweed availability.\n&#8226; Illegal logging in the monarch&rsquo;s Mexican wintering grounds destroyed roughly 45% of the forest area the butterflies depend on between 2018 and 2022.\n&#8226; Conservation programs planting milkweed along roadsides and in gardens have shown early success in some regions."
-      },
-      {
-        "style": "question",
-        "align": "left",
-        "text": "The student wants to present evidence that habitat loss is a significant factor in the population decline. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
-      }
-    ],
-    "choices": [
-      "The monarch butterfly population has declined dramatically over the past two decades, raising concerns among conservationists and scientists.",
-      "Climate change has disrupted monarch migration patterns, suggesting that environmental factors beyond habitat loss may also be driving the decline.",
-      "Herbicide use and land development have eliminated milkweed from approximately 165 million acres of monarch habitat, removing the only food source available to monarch caterpillars.",
-      "Conservation programs that plant milkweed in roadsides and gardens have shown early success, though the overall monarch population continues to decline."
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the correct answer uses specific information from the notes to accomplish the stated goal. Here, the goal is to present evidence that habitat loss is a significant factor in the decline.</div><div class='explanation-step'><strong>A)</strong> This states that the population has declined but does not provide evidence about habitat loss specifically. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This focuses on climate change, not habitat loss, and actually introduces an alternative explanation rather than supporting the stated goal. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This cites a specific, quantified example of habitat loss (165 million acres of milkweed eliminated) and explains why it matters (milkweed is the only food source for caterpillars). It directly supports the claim that habitat loss is a significant factor. Keep C.</div><div class='explanation-step'><strong>D)</strong> This focuses on conservation efforts and acknowledges continued decline but does not present evidence about habitat loss as a cause. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L2-053",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Supporting a Claim"
   },
+  "level": 2,
+  "set": "Verbal Practice",
+  "tags": ["rhetorical synthesis", "notes"],
+  "stemSegments": [
+    {
+      "style": "intro",
+      "align": "left",
+      "text": "While researching a topic, a student has taken the following notes:"
+    },
+    {
+      "style": "notes",
+      "align": "left",
+      "text": "&#8226; The eastern monarch butterfly population in North America has declined by roughly 80 percent over the past two decades.\n&#8226; Milkweed, the only plant monarch caterpillars can eat, has been eliminated from approximately 165 million acres of monarch habitat due to herbicide use and land development.\n&#8226; Climate change has disrupted the timing of monarch migration, causing mismatches between butterfly arrival and milkweed availability.\n&#8226; Illegal logging in the monarch's Mexican wintering grounds has destroyed forest area the butterflies depend on.\n&#8226; Conservation programs planting milkweed along roadsides and in gardens have shown early success in some regions."
+    },
+    {
+      "style": "question",
+      "align": "left",
+      "text": "The student wants to present evidence that habitat loss is a significant factor in the population decline. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+    }
+  ],
+  "choices": [
+    "The monarch butterfly population has declined dramatically over the past two decades, raising concerns among conservationists and scientists.",
+    "Climate change has disrupted monarch migration patterns, suggesting that environmental factors beyond habitat loss may also be driving the decline.",
+    "Herbicide use and land development have eliminated milkweed from approximately 165 million acres of monarch habitat, removing the only food source available to monarch caterpillars.",
+    "Conservation programs that plant milkweed in roadsides and gardens have shown early success, though the overall monarch population continues to decline."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about the decline of monarch butterflies, with details on lost milkweed, climate change, logging and conservation efforts. The goal is to present evidence that habitat loss is a significant factor, so the answer needs a specific fact about habitat that has been lost.</div><div class='explanation-step'><strong>A)</strong> This says the population has declined but gives no evidence about habitat loss. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This is about climate change and suggests causes other than habitat loss, so it goes against the goal. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This gives a specific amount of lost milkweed habitat, 165 million acres, and explains why it matters, because milkweed is the only food for the caterpillars. Keep C.</div><div class='explanation-step'><strong>D)</strong> This is about conservation efforts and the continued decline, not evidence that habitat loss caused it. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
 {
   "id": "V-L2-054",
   "type": "mcq",
@@ -3640,10 +3578,10 @@
     {
       "text": "While researching a topic, a student has taken the following notes:",
       "align": "left",
-      "style": "default"
+      "style": "intro"
     },
     {
-      "text": "&#8226; The Inca Empire built over 40,000 kilometers of roads across South America.\n&#8226; These roads were constructed without wheeled vehicles or horses, and goods were carried by llamas and human porters.\n&#8226; The road system included rope suspension bridges, some spanning over 60 meters.\n&#8226; Chasqui runners used the roads to relay messages across the empire within days.\n&#8226; Spanish conquistadors used the same road network to facilitate their conquest of the Inca Empire in the 1530s.",
+      "text": "&#8226; The Inca Empire built approximately 40,000 kilometers of roads across South America.\n&#8226; These roads were constructed without wheeled vehicles or horses, and goods were carried by llamas and human porters.\n&#8226; The road system included rope suspension bridges, some spanning dozens of meters.\n&#8226; Chasqui runners used the roads to relay messages across the empire within days.\n&#8226; Spanish conquistadors used the same road network to facilitate their conquest of the Inca Empire in the 1530s.",
       "align": "left",
       "style": "notes"
     },
@@ -3655,12 +3593,12 @@
   ],
   "choices": [
     "Spanish conquistadors used the Inca road network to facilitate their conquest of the empire in the 1530s.",
-    "The Inca built over 40,000 kilometers of roads and rope suspension bridges using llamas and human porters.",
+    "The Inca built approximately 40,000 kilometers of roads and rope suspension bridges without wheeled vehicles or horses.",
     "The roads that let chasqui runners relay messages across the Inca Empire within days also helped Spanish conquistadors conquer it in the 1530s.",
-    "The Inca built over 40,000 kilometers of roads across South America, and the Spanish conquered the empire in the 1530s."
+    "The Inca built approximately 40,000 kilometers of roads across South America, and the Spanish conquered the empire in the 1530s."
   ],
   "answerIndex": 2,
-  "explanation": "<div class='explanation-step'>The goal is to show that a strength of the road network, its ability to move people and messages quickly, also helped the conquerors. The correct answer must connect a benefit of the roads to the Inca with their later use by the Spanish.</div><div class='explanation-step'><strong>A)</strong> This choice mentions the Spanish use of the roads, but it does not name any strength of the network for the Inca. It covers only half of the goal. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This choice describes how the roads were built and what they included, but it never mentions the Spanish. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This choice names a strength of the network, fast communication across the empire, and says the same roads helped the Spanish conquer it. This accomplishes the goal. Keep C.</div><div class='explanation-step'><strong>D)</strong> This choice mentions both the roads and the conquest, but it presents them as two unrelated facts. It does not show that the roads helped the conquerors. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. A choice that covers only part of the goal is wrong.</div><div class='explanation-step'>The notes are about the Inca road system, with details on its length, how it was built, how messages traveled and how the Spanish used it. The goal has two parts. The answer must name a strength of the road network for the Inca, and it must show that the same roads helped the conquerors.</div><div class='explanation-step'><strong>A)</strong> This says the Spanish used the roads, but it does not name any strength of the network for the Inca. It covers only half of the goal. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This describes how the roads were built and what they included, but it never mentions the Spanish. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This names a strength of the network, fast communication across the empire, and says the same roads helped the Spanish conquer it. Keep C.</div><div class='explanation-step'><strong>D)</strong> This mentions both the roads and the conquest but presents them as two unrelated facts. It does not show that the roads helped the conquerors. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
   "id": "V-L3-023",
@@ -3760,61 +3698,61 @@
   "subject": "verbal",
   "skill": {
     "domain": "Expression of Ideas",
-    "topic": "Transitions",
-    "skill": "Logical Transitions"
+    "topic": "Logical Transitions",
+    "skill": "Concession"
   },
   "level": 3,
   "set": "Verbal Practice",
-  "tags": ["logical transition", "qualification", "economics"],
+  "tags": ["logical transition", "concession", "economics"],
   "stem": "Proponents of universal basic income argue that it would reduce poverty and give workers greater bargaining power by providing a financial safety net independent of employment. <span class='blank'>_______</span> economists who study labor markets caution that a poorly designed program could reduce workforce participation rates, slowing economic growth enough to offset these benefits.<br><br>Which choice completes the text with the most logical transition?",
   "choices": [
-    "Even so,",
     "Therefore,",
     "Similarly,",
-    "For example,"
+    "For example,",
+    "Even so,"
   ],
-  "answerIndex": 0,
-  "explanation": "<div class='explanation-step'>The blank connects two sentences, so compare what each one says about universal basic income. The first sentence lists its benefits, saying it \"would reduce poverty\" and \"give workers greater bargaining power.\" The second sentence says a poorly designed program could slow economic growth \"enough to offset these benefits.\" The words \"offset these benefits\" show that the second sentence works against the first, so the transition must signal contrast.</div><div class='explanation-step'><strong>A)</strong> \"even so\" signals that the second idea holds despite the first. The economists' warning about offsetting the benefits stands even if the benefits are real. Keep A.</div><div class='explanation-step'><strong>B)</strong> \"therefore\" would mean the economists' warning follows from the benefits. The text says the harm would offset the benefits, not result from them. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"similarly\" would mean the second sentence is alike in direction to the first. The first sentence describes benefits and the second describes something that cancels them, so they point in opposite directions. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"for example\" would mean the economists' concern is one case of the benefits described. Slower economic growth is not an example of reducing poverty or giving workers bargaining power. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
+  "answerIndex": 3,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about universal basic income. The first sentence lists its benefits, saying it \"would reduce poverty\" and \"give workers greater bargaining power.\" The second sentence says a poorly designed program could slow economic growth \"enough to offset these benefits.\" The words \"offset these benefits\" show that the second sentence works against the first, so the transition must signal that the warning holds even after the benefits are accepted.</div><div class='explanation-step'><strong>A)</strong> \"Therefore,\" would mean the economists' warning follows from the benefits. The text says the harm would offset the benefits, not result from them. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"Similarly,\" would mean the second sentence is alike in direction to the first. The first sentence describes benefits and the second describes something that cancels them, so they point in opposite directions. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"For example,\" would mean the economists' concern is one case of the benefits described. Slower economic growth is not an example of reducing poverty or giving workers bargaining power. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Even so,\" signals that the second idea holds despite the first. The economists' warning about offsetting the benefits stands even if the benefits are real. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-027",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Using Notes"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["student research", "rhetorical synthesis", "philosophy", "ethics"],
-    "stemSegments": [
-      {
-        "text": "While researching a topic, a student has taken the following notes:",
-        "align": "left",
-        "style": "default"
-      },
-      {
-        "text": "• Philosopher Peter Singer argues that if we can prevent something bad from happening without sacrificing anything of comparable moral importance, we are obligated to do so.\n• Singer applies this principle to global poverty, arguing that wealthy individuals are morally obligated to donate significantly to effective charities.\n• Critics argue that Singer&rsquo;s principle, taken to its logical conclusion, would require giving until further giving would harm the giver as much as it helps others.\n• Singer acknowledges this conclusion but argues that most people give far less than they could without significant sacrifice.\n• Philosopher Susan Wolf argues that Singer&rsquo;s view leaves no room for the personal projects and relationships that give life meaning.",
-        "align": "left",
-        "style": "notes"
-      },
-      {
-        "text": "The student wants to present the strongest objection to Singer&rsquo;s argument. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-        "align": "left",
-        "style": "question"
-      }
-    ],
-    "choices": [
-      "Peter Singer argues that wealthy individuals are morally obligated to donate significantly to effective charities in order to reduce global poverty.",
-      "Susan Wolf argues that Singer&rsquo;s view is problematic because it leaves no room for the personal projects and relationships that make a meaningful life possible.",
-      "Singer acknowledges that his principle could require giving until it harms the giver, but argues that most people currently give far less than they could without significant sacrifice.",
-      "Critics note that Singer&rsquo;s principle, taken to its logical conclusion, would require individuals to give until further giving would harm themselves as much as it helps others."
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, the goal determines the correct answer. The student wants to present the <em>strongest objection</em> to Singer&rsquo;s argument — the answer must challenge Singer&rsquo;s framework most fundamentally, not just note a complication.</div><div class='explanation-step'><strong>A)</strong> This describes Singer&rsquo;s own position, not an objection to it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Wolf&rsquo;s objection challenges the foundation of Singer&rsquo;s framework — if his view makes a meaningful life impossible, the entire ethical system is called into question. This is the most fundamental challenge. Keep B.</div><div class='explanation-step'><strong>C)</strong> This presents Singer&rsquo;s own response to a criticism, not the objection itself. Presenting his rebuttal does not accomplish the goal of stating an objection. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This is also a strong objection, but it focuses on the logical extreme of Singer&rsquo;s principle rather than challenging the framework itself. Wolf&rsquo;s objection is broader and more fundamental — it questions what kind of life Singer&rsquo;s view permits, not just how far the principle extends. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-027",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Using Notes"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["student research", "rhetorical synthesis", "philosophy", "ethics"],
+  "stemSegments": [
+    {
+      "text": "While researching a topic, a student has taken the following notes:",
+      "align": "left",
+      "style": "intro"
+    },
+    {
+      "text": "&#8226; Philosopher Peter Singer argues that if we can prevent something bad from happening without sacrificing anything of comparable moral importance, we are obligated to do so.\n&#8226; Singer applies this principle to global poverty, arguing that wealthy individuals are morally obligated to donate significantly to effective charities.\n&#8226; Critics argue that Singer's principle, taken to its logical conclusion, would require giving until further giving would harm the giver as much as it helps others.\n&#8226; Singer acknowledges this conclusion but argues that most people give far less than they could without significant sacrifice.\n&#8226; Philosopher Susan Wolf argues that Singer's view leaves no room for the personal projects and relationships that give life meaning.",
+      "align": "left",
+      "style": "notes"
+    },
+    {
+      "text": "The student wants to present an objection to Singer's argument made by a specific philosopher. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "Peter Singer argues that wealthy individuals are morally obligated to donate significantly to effective charities in order to reduce global poverty.",
+    "Susan Wolf argues that Singer's view is problematic because it leaves no room for the personal projects and relationships that make a meaningful life possible.",
+    "Singer acknowledges that his principle could require giving until it harms the giver, but argues that most people currently give far less than they could without significant sacrifice.",
+    "Critics note that Singer's principle, taken to its logical conclusion, would require individuals to give until further giving would harm themselves as much as it helps others."
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. A choice that is true but does not match the goal is wrong.</div><div class='explanation-step'>The notes are about Peter Singer's argument that wealthy people must give to charity, with a criticism, his reply and a second criticism. The goal is to present an objection to Singer's argument that comes from a specific philosopher, so the answer must be an objection and it must name who made it.</div><div class='explanation-step'><strong>A)</strong> This describes Singer's own position, not an objection to it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This gives an objection to Singer's view and names the philosopher who made it, Susan Wolf. Keep B.</div><div class='explanation-step'><strong>C)</strong> This is Singer's reply to a criticism, not an objection to his argument. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This is an objection, but it comes from unnamed critics, not a specific philosopher. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L3-028",
   "type": "mcq",
@@ -4090,27 +4028,27 @@
   "explanation": "<div class='explanation-step'>The senator had a history of \"combative\" behavior, but this address \"never named a single opponent\" and focused on priorities \"that both parties shared.\" Observers were surprised, so the speech was the opposite of his usual approach. The blank needs a word meaning <em>aimed at easing conflict</em>.</div><div class='explanation-step'><strong>A)</strong> \"evasive\" means avoiding a direct answer. The senator did not name opponents, but he spoke directly about shared priorities, so he was not dodging anything. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"dogmatic\" means rigidly insisting on one's own views. This is the opposite of an address that emphasized common ground. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"conciliatory\" means intended to reduce hostility and win goodwill, which fits a speech that avoided attacks and highlighted shared goals. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"ingratiating\" means trying to win favor through flattery. Nothing in the passage suggests that the senator flattered anyone, only that he stopped attacking. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-037",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Concession"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["logical transition", "concession"],
-    "stem": "Several members of the committee had expressed reservations about the projected revenue figures during earlier discussions. <span class='blank'>_______</span> the committee approved the revised budget proposal by a majority vote.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "Nevertheless,",
-      "However,",
-      "Consequently,",
-      "Similarly,"
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas. To find the correct answer, find how the ideas connect.</div><div class='explanation-step'>The first sentence describes reservations that stood as an obstacle to approval. The second sentence says the committee approved the proposal anyway — not simply in contrast to the first idea, but specifically in spite of it. The correct transition must signal that the approval happened despite an obstacle, not merely that it differed from what came before.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Nevertheless,&rdquo; signals that something happened despite an obstacle or complication, which precisely captures the committee approving the proposal in spite of the reservations expressed. Keep A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;However,&rdquo; signals a general contrast between two ideas but does not carry the specific sense of overcoming an obstacle. The relationship here is not simply that the two sentences differ — the approval happened <em>despite</em> the reservations, which requires a stronger concessive signal. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Consequently,&rdquo; signals that the second idea follows as a result of the first. Approving a proposal is not a logical consequence of having reservations about it. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;Similarly,&rdquo; signals that two ideas are alike, but the second sentence contrasts with rather than mirrors the first. Eliminate D.</div><br><br>The correct answer is <strong>A</strong>."
+  "id": "V-L3-037",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Concession"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "concession"],
+  "stem": "During earlier discussions, several members of the committee questioned whether the projected revenue figures accounted for the expected decline in regional tax receipts, and two of them said that they could not support any proposal built on those estimates. <span class='blank'>_______</span> the committee approved the revised budget proposal by a majority vote.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "Accordingly,",
+    "Nevertheless,",
+    "In fact,",
+    "Likewise,"
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about a committee deciding on a budget. The first sentence says several members doubted the revenue figures and two said they could not support a proposal built on them. The second sentence says the committee approved the proposal by a majority vote. The approval happened in spite of those objections, so the transition should signal that something happened despite an obstacle.</div><div class='explanation-step'><strong>A)</strong> \"Accordingly,\" signals a result, but the approval does not follow from the doubts. It goes against them. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"Nevertheless,\" signals that something happened despite the obstacle, which fits the committee approving the budget in spite of the objections. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"In fact,\" would strengthen or confirm the first sentence, but the approval does not support the objections. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Likewise,\" signals that two ideas are alike, but the second sentence goes against the first. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
   {
   "id": "V-L3-038",
@@ -4225,97 +4163,105 @@
   "explanation": "<div class='explanation-step'>For <em>Textual Evidence</em> questions, first pin down exactly what the claim says. Then choose the option that does what the question asks, whether that is to support the claim, weaken it, or illustrate it, and that speaks to the claim itself, not just its topic.</div><div class='explanation-step'>Here, Reinholt claims that moderate increases do not cause significant job losses, and he relies on border-county comparisons as his main evidence. The correct answer must weaken either his conclusion or the evidence behind it.</div><div class='explanation-step'><strong>A)</strong> If the counties differ in industry mix and economic conditions, then differences in employment between them may not result from the minimum wage at all. This weakens the evidence his claim rests on. Keep A.</div><div class='explanation-step'><strong>B)</strong> An average loss of fewer than half of one percent of jobs is very small, which supports Reinholt's claim that job losses are overstated. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> Increases of more than 30 percent are well outside the 10 to 15 percent range in his claim, so job losses at that level say nothing about moderate increases. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> Higher menu prices concern prices, not employment. They do not show that jobs were lost, so they do not undermine his claim. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-043",
-    "type": "mcq",
-    "level": 3,
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Using Notes"
-    },
-    "stemSegments": [
-      {
-        "text": "While researching a topic, a student has taken the following notes:",
-        "align": "left",
-        "style": "default"
-      },
-      {
-        "text": "• Fingerprint evidence has been used in criminal courts since the early twentieth century and was long considered among the most reliable forms of forensic identification.\n• In 2009, the National Academy of Sciences released a landmark report concluding that fingerprint analysis lacks a standardized methodology and that examiners&rsquo; conclusions are often subjective.\n• The report found no peer-reviewed scientific studies establishing the rate at which fingerprint examiners make errors.\n• Several wrongful convictions have been linked in part to fingerprint misidentification, including the 2004 case of Brandon Mayfield, who was falsely identified by FBI examiners in connection with the Madrid train bombings.\n• Some courts have begun requiring fingerprint examiners to disclose their error rates and the methodology used to reach conclusions.",
-        "align": "left",
-        "style": "notes"
-      },
-      {
-        "text": "The student wants to explain why courts have begun scrutinizing fingerprint evidence more carefully in recent years. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-        "align": "left",
-        "style": "question"
-      }
-    ],
-    "choices": [
-      "Fingerprint evidence has been used in criminal courts since the early twentieth century, when it was considered one of the most reliable forms of forensic identification available.",
-      "Several wrongful convictions, including the false identification of Brandon Mayfield in 2004, have demonstrated that fingerprint misidentification can have serious consequences for defendants.",
-      "A 2009 National Academy of Sciences report found that fingerprint analysis lacks standardized methodology, that examiners&rsquo; conclusions are often subjective, and that no studies had established examiner error rates — findings that directly challenged the scientific foundation of fingerprint evidence.",
-      "Some courts now require fingerprint examiners to disclose their error rates and explain the methodology used to reach their conclusions before presenting evidence."
-    ],
-    "answerIndex": 2,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions at level 3, the goal is to explain why courts have begun scrutinizing fingerprint evidence more carefully. The correct answer must identify what prompted this increased scrutiny.</div><div class='explanation-step'><strong>A)</strong> Describes the historical status of fingerprint evidence — before courts began scrutinizing it more carefully, not the reason for the change. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Wrongful convictions demonstrate consequences but don&rsquo;t explain the mechanism by which scientific credibility was challenged — they are an effect, not the primary cause of increased scrutiny. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The 2009 NAS report is the direct cause — it challenged the scientific foundation of fingerprint evidence by identifying lack of standardization, subjectivity, and unknown error rates, giving courts a formal basis for increased scrutiny. Keep C.</div><div class='explanation-step'><strong>D)</strong> Describes a current practice — the result of increased scrutiny, not the explanation for why it began. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L3-043",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Using Notes"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["student research", "rhetorical synthesis", "law", "forensics"],
+  "stemSegments": [
+    {
+      "text": "While researching a topic, a student has taken the following notes:",
+      "align": "left",
+      "style": "intro"
+    },
+    {
+      "text": "&#8226; Fingerprint evidence has been used in criminal courts since the early twentieth century and was long considered among the most reliable forms of forensic identification.\n&#8226; In 2009, the Calder Institute for Forensic Science released a landmark report concluding that fingerprint analysis lacks a standardized methodology and that examiners' conclusions are often subjective.\n&#8226; The report found no peer-reviewed scientific studies establishing the rate at which fingerprint examiners make errors.\n&#8226; Several people have been wrongly arrested or convicted in part because of fingerprint misidentification, including a software engineer named Daniel Roark, who was falsely identified by examiners in 2004 in connection with a bank robbery.\n&#8226; Some courts have begun requiring fingerprint examiners to disclose their error rates and the methodology used to reach conclusions.",
+      "align": "left",
+      "style": "notes"
+    },
+    {
+      "text": "The student wants to summarize the scientific criticisms that have raised doubts about fingerprint analysis. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "Fingerprint evidence has been used in criminal courts since the early twentieth century, when it was considered one of the most reliable forms of forensic identification available.",
+    "Several wrongful arrests and convictions, including the false identification of Daniel Roark in 2004, have shown that fingerprint misidentification can have serious consequences.",
+    "A 2009 report from the Calder Institute for Forensic Science concluded that fingerprint analysis lacks a standardized methodology, that examiners' conclusions are often subjective, and that no studies had established examiner error rates.",
+    "Some courts now require fingerprint examiners to disclose their error rates and explain the methodology used to reach their conclusions before presenting evidence."
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about fingerprint evidence in courts, with its history, a 2009 scientific report, a case of misidentification and new court requirements. The goal is to summarize the scientific criticisms that have raised doubts about fingerprint analysis, so the answer must describe what scientists found wrong with it.</div><div class='explanation-step'><strong>A)</strong> This describes how fingerprint evidence was once viewed, before the doubts arose, and not the criticisms. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> This describes cases where fingerprints were misidentified, which are examples of the consequences, not scientific findings about the method. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This summarizes the report's findings: no standard method, subjective conclusions and no established error rates. Keep C.</div><div class='explanation-step'><strong>D)</strong> This describes a court requirement that came after the doubts, so it is a response and not a criticism. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
-    "id": "V-L3-044",
-    "type": "mcq",
-    "level": 3,
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Rhetorical Synthesis",
-      "skill": "Using Notes"
-    },
-    "stemSegments": [
-      {
-        "text": "While researching a topic, a student has taken the following notes:",
-        "align": "left",
-        "style": "default"
-      },
-      {
-        "text": "• Diel vertical migration is the daily movement of marine organisms from deep water to the surface at night and back again before dawn.\n• It is considered the largest daily animal migration on Earth by biomass.\n• Some species travel distances of 200 to 1,000 meters vertically within a single 24-hour cycle.\n• Organisms migrate upward at night to feed on surface plankton in darkness, reducing their own predation risk, then descend to colder, darker water during the day.\n• Estimates suggest that organisms performing diel vertical migration collectively transport tens of millions of tons of carbon from surface waters to the deep ocean each year, a process known as the biological pump.",
-        "align": "left",
-        "style": "notes"
-      },
-      {
-        "text": "The student wants to convey the scale of diel vertical migration. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-        "align": "left",
-        "style": "question"
-      }
-    ],
-    "choices": [
-      "Diel vertical migration is considered the largest daily animal migration on Earth by biomass, with some species traveling up to 1,000 meters vertically within a single day.",
-      "Diel vertical migration involves marine organisms traveling between deep water and the ocean surface each night to feed on plankton while avoiding predators.",
-      "Through diel vertical migration, marine organisms collectively transport tens of millions of tons of carbon from the surface to the deep ocean annually, a process known as the biological pump.",
-      "Diel vertical migration occurs daily across the world&rsquo;s oceans, making it a phenomenon of global ecological significance that affects both surface and deep-water ecosystems."
-    ],
-    "answerIndex": 0,
-    "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions at level 3, the goal is to convey scale using the most specific and striking evidence. The correct answer must combine quantitative specificity with the most impressive scale indicators.</div><div class='explanation-step'><strong>A)</strong> Describes the mechanism (feeding at night, avoiding predators) — relevant but conveys behavior, not scale. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Combines the superlative claim (largest daily animal migration on Earth by biomass) with the most striking specific measurement (up to 1,000 meters per day) — the most effective combination for conveying scale. Keep B.</div><div class='explanation-step'><strong>C)</strong> The carbon transport statistic (tens of millions of tons) is impressive and specific, but it describes an indirect effect of the migration rather than the scale of the migration itself. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> States global significance vaguely without any specific quantitative evidence. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+  "id": "V-L3-044",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Rhetorical Synthesis",
+    "skill": "Using Notes"
   },
-{
-    "id": "V-L3-045",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Concession"
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["student research", "rhetorical synthesis", "science", "marine biology"],
+  "stemSegments": [
+    {
+      "text": "While researching a topic, a student has taken the following notes:",
+      "align": "left",
+      "style": "intro"
     },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": ["logical transition", "concession"],
-    "stem": "Scientists studying rewilding programs caution that positive results in controlled settings do not always translate to success in more complex environments. <span class='blank'>_______</span> the reintroduction of wolves to Yellowstone National Park in 1995 produced measurable improvements in riverbank vegetation and stream stability, the long-term effects of rewilding in more densely populated regions remain poorly understood and difficult to predict.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "Because",
-      "Although",
-      "Therefore,",
-      "In addition,"
-    ],
-    "answerIndex": 1,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas. To find the correct answer, find how the ideas connect; the second idea is usually a cause, result, contrast, or example of the first.</div><div class='explanation-step'>The first sentence introduces a caution: positive results don&rsquo;t always transfer to complex environments. The second sentence then concedes a genuine success (Yellowstone) while reinforcing the caution (long-term effects elsewhere remain uncertain). The correct transition must introduce the conceded success while signaling that the main point — ongoing uncertainty — still holds.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Because&rdquo; would signal that the Yellowstone results caused the uncertainty, but the sentence is not a causal chain — it is acknowledging a success while noting a separate concern. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Although&rdquo; correctly introduces a concession, acknowledging that Yellowstone produced positive results while signaling that this does not resolve the broader concern raised in the first sentence. Keep B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Therefore,&rdquo; signals a conclusion that follows logically from what came before, but the sentence introduces a limitation rather than a conclusion. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;In addition,&rdquo; signals that two ideas are additive, but the second clause limits rather than extends the first. Eliminate D.</div><br><br>The correct answer is <strong>B</strong>."
+    {
+      "text": "&#8226; Diel vertical migration is the daily movement of marine organisms from deep water to the surface at night and back again before dawn.\n&#8226; It is considered the largest daily animal migration on Earth by biomass.\n&#8226; Some species travel distances of 200 to 1,000 meters vertically within a single 24-hour cycle.\n&#8226; Organisms migrate upward at night to feed on surface plankton in darkness, reducing their own predation risk, then descend to colder, darker water during the day.\n&#8226; Estimates suggest that organisms performing diel vertical migration collectively transport tens of millions of tons of carbon from surface waters to the deep ocean each year, as part of the biological pump.",
+      "align": "left",
+      "style": "notes"
+    },
+    {
+      "text": "The student wants to convey how large the migration itself is. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "align": "left",
+      "style": "question"
+    }
+  ],
+  "choices": [
+    "Diel vertical migration is considered the largest daily animal migration on Earth by biomass, with some species traveling up to 1,000 meters vertically within a single day.",
+    "Diel vertical migration involves marine organisms traveling between deep water and the ocean surface each night to feed on plankton while avoiding predators.",
+    "Through diel vertical migration, marine organisms collectively transport tens of millions of tons of carbon from the surface to the deep ocean annually, as part of the biological pump.",
+    "Diel vertical migration occurs daily across the world's oceans, making it a phenomenon of global ecological significance that affects both surface and deep-water ecosystems."
+  ],
+  "answerIndex": 0,
+  "explanation": "<div class='explanation-step'>For <em>Rhetorical Synthesis</em> questions, start with the goal in the question, then choose the sentence that uses the notes to meet exactly that goal. Details that are true but do not match the goal are wrong.</div><div class='explanation-step'>The notes are about diel vertical migration, the daily movement of marine life between deep water and the surface. They cover how big it is, how far animals travel, why they do it and its effect on carbon. The goal is to convey how large the migration itself is, so the answer needs facts about its size.</div><div class='explanation-step'><strong>A)</strong> This combines the claim that it is the largest daily animal migration on Earth by biomass with a specific distance, up to 1,000 meters. Both facts convey the size of the migration. Keep A.</div><div class='explanation-step'><strong>B)</strong> This describes why and how the animals move, which is behavior and not size. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> The carbon figure is large and specific, but it describes an effect of the migration, not how large the migration itself is. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> This claims global significance in general terms and gives no specific facts about size. Eliminate D.</div><div class='explanation-step'>This means <strong>A</strong> is the correct answer.</div>"
+},
+{
+  "id": "V-L3-045",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Concession"
+  },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "concession"],
+  "stem": "Proponents of rewilding argue that restoring top predators to an ecosystem can set off a chain of benefits for plants, rivers, and smaller animals. The reintroduction of wolves to Yellowstone National Park in 1995 is often cited as the model case, with researchers reporting improved riverbank vegetation in the years that followed. <span class='blank'>_______</span> some ecologists who have studied the park more closely note that drought and elk hunting outside the park also changed during those years, which makes it hard to credit the wolves alone.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "In fact,",
+    "Even so,",
+    "Likewise,",
+    "Therefore,"
+  ],
+  "answerIndex": 1,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about the claim that bringing back top predators helps whole ecosystems. The first sentence gives the argument, and the second gives the best-known example, wolves in Yellowstone. The third sentence says other factors also changed, so the wolves may not deserve all the credit. It accepts the example but weakens what it proves, so the transition should signal that the point still holds in spite of the example.</div><div class='explanation-step'><strong>A)</strong> \"In fact,\" would strengthen the example, but the third sentence weakens it by pointing to other causes. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"Even so,\" accepts the reported improvements and then adds a limit on what they prove. Keep B.</div><div class='explanation-step'><strong>C)</strong> \"Likewise,\" signals that the sentence gives another similar example, but it questions the first example. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"Therefore,\" signals a result, but the doubts about the wolves do not follow from the reported improvements. They go against them. Eliminate D.</div><div class='explanation-step'>This means <strong>B</strong> is the correct answer.</div>"
 },
   {
   "id": "V-L3-046",
@@ -4573,31 +4519,28 @@
   "explanation": "<div class='explanation-step'>Text 1 claims that pilot studies show recipients use cash transfers responsibly. To predict the response of Text 2, find the part of Text 2 that discusses those studies.</div><div class='explanation-step'>Text 2 calls the pilot studies \"methodologically limited\" and says they involve \"small, self-selected populations observed over short time horizons.\" It adds that a program that works for \"a few hundred participants\" may produce \"very different behavioral responses\" across \"an entire economy.\" The author does not dispute what the studies found. The author disputes whether the results would carry over to a permanent, universal program.</div><div class='explanation-step'><strong>A)</strong> Text 2 never says recipients spent their money irresponsibly. Its objection is about the design and scale of the studies. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> Text 2 does not accept that the studies prove UBI works, and it says nothing about the administrative cost of welfare programs. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> This matches Text 2, which questions whether findings from small, short studies would hold for a permanent program across an entire economy. Keep C.</div><div class='explanation-step'><strong>D)</strong> Text 2 criticizes the size, selection and length of the studies. It never mentions how many countries were included. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
 },
   {
-    "id": "V-L3-055",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Concession"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": [
-      "logical transition",
-      "concession"
-    ],
-    "stem": "Scholars have documented that the printing press accelerated the spread of scientific ideas across Europe in the sixteenth century by making texts far cheaper and more widely available than handwritten manuscripts. <span class='blank'>_______</span> the press also enabled the rapid dissemination of misinformation, astrology, and sensationalist pamphlets, complicating any straightforward account of its role in advancing rational inquiry.<br><br>Which choice completes the text with the most logical transition?",
-    "choices": [
-      "Therefore,",
-      "Similarly,",
-      "Nevertheless,",
-      "At the same time,"
-    ],
-    "answerIndex": 3,
-    "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas. To find the correct answer, find how the ideas connect.</div><div class='explanation-step'>The first sentence presents a positive effect of the printing press (spreading scientific ideas). The second sentence adds a complicating factor (spreading misinformation) that exists alongside the positive effect, not instead of it. The relationship is additive and qualifying, not a simple contrast or result.</div><div class='explanation-step'><strong>A)</strong> &ldquo;Therefore&rdquo; signals a conclusion that follows from the first sentence, but the second sentence does not follow logically from the first &mdash; it adds a complicating parallel point. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;Similarly&rdquo; signals that the two ideas are alike, but spreading misinformation is not similar to spreading scientific ideas &mdash; it complicates the picture. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Nevertheless&rdquo; signals that something happened despite an obstacle, implying the second idea overcomes the first. But the second sentence does not overcome the first &mdash; both effects coexisted. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;At the same time&rdquo; signals that two things occurred simultaneously and that the second complicates or qualifies the first without negating it. This correctly captures the relationship. Keep D.</div><br><br>The correct answer is <strong>D</strong>."
+  "id": "V-L3-055",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Concession"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "concession"],
+  "stem": "Scholars have documented that the printing press accelerated the spread of scientific ideas across Europe in the sixteenth century by making texts far cheaper and more widely available than handwritten manuscripts. <span class='blank'>_______</span> the press also enabled the rapid dissemination of misinformation, astrology, and sensationalist pamphlets, complicating any straightforward account of its role in advancing rational inquiry.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "Therefore,",
+    "Similarly,",
+    "Instead,",
+    "At the same time,"
+  ],
+  "answerIndex": 3,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast or an example.</div><div class='explanation-step'>This passage is about the effects of the printing press. The first sentence says it spread scientific ideas more widely. The second sentence says it also spread misinformation and sensational material. Both effects happened together, and the second one complicates the first without cancelling it. The transition should show that two things were true at once.</div><div class='explanation-step'><strong>A)</strong> \"Therefore,\" signals a result, but spreading misinformation does not follow from spreading scientific ideas. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"Similarly,\" signals that two ideas are alike, but spreading misinformation is not similar to spreading scientific ideas. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"Instead,\" signals a replacement, but the press did not stop spreading scientific ideas. It spread misinformation too. Eliminate C.</div><div class='explanation-step'><strong>D)</strong> \"At the same time,\" shows that both effects happened together, with the second complicating the first. Keep D.</div><div class='explanation-step'>This means <strong>D</strong> is the correct answer.</div>"
+},
   {
   "id": "V-L3-056",
   "type": "mcq",
@@ -4645,31 +4588,28 @@
 "explanation": "<div class='explanation-step'>For <em>Standard English Conventions</em> questions, use clues from the passage and the answer choices to determine which grammatical rule is being tested. Both clauses are independent, so this question tests <strong>Sentence Boundaries</strong>.</div><div class='explanation-step'>The first clause makes a general claim about the geologist&rsquo;s findings. The second clause specifies what the overturned assumption was. Both are independent clauses and must be joined with punctuation strong enough to connect them without creating a run-on.</div><div class='explanation-step'><strong>A)</strong> &ldquo;And&rdquo; signals addition, but the second clause specifies the assumption rather than adding a new idea. Less precise here. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;So&rdquo; signals causation or result, but the second clause is not a consequence of the first — it explains what the assumption was. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> A semicolon correctly joins two independent clauses. Keep C.</div><div class='explanation-step'><strong>D)</strong> A comma alone between two independent clauses creates a comma splice. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
 },
   {
-    "id": "V-L3-058",
-    "type": "mcq",
-    "mode": "practice",
-    "subject": "verbal",
-    "skill": {
-      "domain": "Expression of Ideas",
-      "topic": "Logical Transitions",
-      "skill": "Addition"
-    },
-    "level": 3,
-    "set": "Verbal Practice",
-    "tags": [
-      "logical transition",
-      "addition"
-    ],
-    "stem": "Scholars have long noted that medieval European monasteries served as centers of intellectual life, preserving classical texts and producing illuminated manuscripts that would otherwise have been lost. <span class='blank'>_______</span> they also functioned as the primary providers of healthcare in many regions, operating infirmaries that treated the sick and maintaining extensive gardens of medicinal herbs whose cultivation represented a sophisticated body of botanical knowledge.<br><br>Which choice completes the text with the most logical transition?",
-"choices": [
-  "However,",
-  "As a result,",
-  "Furthermore,",
-  "In contrast,"
-],
-"answerIndex": 2,
-"explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to select the best transition word or phrase to show the relationship between two ideas. At level 3, the wrong answers are designed to seem plausible.</div><div class='explanation-step'>The first sentence describes monasteries as intellectual centers. The second sentence adds a separate, additional role: healthcare providers. The transition must signal addition — that a second function exists alongside the first.</div><div class='explanation-step'><strong>A)</strong> &ldquo;However,&rdquo; signals contrast, but the second sentence is not opposing the first &mdash; it is adding to it. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> &ldquo;As a result,&rdquo; signals causation, implying the healthcare role resulted from the scholarly role. The passage does not suggest this causal relationship. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> &ldquo;Furthermore,&rdquo; correctly signals that the second sentence adds another function to what was already described. Keep C.</div><div class='explanation-step'><strong>D)</strong> &ldquo;In contrast,&rdquo; signals opposition, but the healthcare role is not being contrasted with the scholarly role. Eliminate D.</div><br><br>The correct answer is <strong>C</strong>."
+  "id": "V-L3-058",
+  "type": "mcq",
+  "mode": "practice",
+  "subject": "verbal",
+  "skill": {
+    "domain": "Expression of Ideas",
+    "topic": "Logical Transitions",
+    "skill": "Emphasis"
   },
+  "level": 3,
+  "set": "Verbal Practice",
+  "tags": ["logical transition", "emphasis"],
+  "stem": "Medieval European monasteries are widely credited with preserving classical learning through the long period of political upheaval that followed the fall of the Western Roman Empire. <span class='blank'>_______</span> monastic scriptoria were so central to this effort that the earliest surviving copies of many classical Latin works were made by monks.<br><br>Which choice completes the text with the most logical transition?",
+  "choices": [
+    "However,",
+    "For example,",
+    "In fact,",
+    "Similarly,"
+  ],
+  "answerIndex": 2,
+  "explanation": "<div class='explanation-step'><em>Logical Transition</em> questions ask you to choose the word or phrase that best shows how two ideas connect. Decide how the second idea relates to the first. It is usually an addition, a cause, a result, a contrast, an example or a stronger restatement.</div><div class='explanation-step'>This passage is about the role of medieval monasteries in saving classical writing. The first sentence says they are widely credited with preserving learning. The second sentence goes further and says the writing rooms were so central that the earliest surviving copies of many works were made by monks. The second idea makes a stronger claim than the first, so the transition should signal emphasis.</div><div class='explanation-step'><strong>A)</strong> \"However,\" signals a contrast, but the second sentence supports the first. Eliminate A.</div><div class='explanation-step'><strong>B)</strong> \"For example,\" would introduce one instance of the first idea, but \"so central that\" raises the claim instead of giving a single case. Eliminate B.</div><div class='explanation-step'><strong>C)</strong> \"In fact,\" signals that the second sentence strengthens the first with a stronger claim. Keep C.</div><div class='explanation-step'><strong>D)</strong> \"Similarly,\" signals that the second idea is alike in kind, but the second sentence makes a stronger claim about the same thing. Eliminate D.</div><div class='explanation-step'>This means <strong>C</strong> is the correct answer.</div>"
+},
   {
     "id": "V-L3-059",
     "type": "mcq",
