@@ -120,6 +120,8 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
+- On the Mac, keep the project in `~/Developer/2xsat-app`, **not** on the Desktop: macOS privacy
+  protection stops Xcode reading Desktop files ("I/O error" / "cannot be accessed").
 - `ios/` is the Xcode project. Open it with `npx cap open ios`.
 - After changing any website file: `npm run ios` (copy → sync → open Xcode), then press ▶ in Xcode.
 - `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so
