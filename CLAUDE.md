@@ -1,0 +1,109 @@
+# CLAUDE.md — 2xSAT
+
+Plain-language guide to how this project works today, for the owner and for Claude.
+
+## What it is
+
+2xSAT is an SAT practice website. Every question was written by the owner.
+Students can:
+
+- try a short **free demo** (no account needed),
+- sign up, then pay **$9.99/month** (Stripe) to unlock:
+  - **Full practice tests** that work like the real digital SAT (Bluebook-style):
+    Reading & Writing Module 1 → Module 2 (Easy or Hard) → Math Module 1 → Module 2 (Easy or Hard), timed.
+  - **Practice banks** (Math ~337 questions, Reading & Writing ~167) filtered by domain, topic and difficulty.
+  - **History and review**: past sessions, past tests, missed questions, cumulative summary.
+
+## Tech stack (no build step)
+
+- Plain **HTML / CSS / JavaScript**. No framework, no `package.json`, no bundler.
+  What's in the repo is exactly what gets served.
+- Hosted on **Vercel** (Vercel Analytics script in `simulator.html`). There is no `vercel.json`,
+  so Vercel just serves the files as a static site.
+- **Supabase** for login (email + password) and the database.
+  Loaded from a CDN: `https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2`.
+- **MathJax 3** (CDN) draws math written in LaTeX (`\( ... \)` and `$$ ... $$`).
+- **Desmos** calculator, embedded as an iframe.
+- **Sentry** (CDN script) for error reporting on several pages.
+- **Stripe** for payments, but *only through Supabase Edge Functions* (see below). No Stripe code is in this repo.
+
+## The pages
+
+| File | What it does |
+|---|---|
+| `index.html` | Marketing / landing page. "Try demo" and "Unlock" buttons, pricing ($9.99/mo). |
+| `checkout.html` | Sign up / log in page (despite its name, it does not take payment itself). |
+| `dashboard.html` (+ `dashboard-auth.js`) | Home after login. If paid: start/resume/retake Test 1 and Test 2, start/resume practice, review, history links, "Manage subscription". If not paid: "Upgrade to Unlock" buttons. |
+| `simulator.html` (+ `app.js`) | The test/practice engine itself. Everything happens here, controlled by the URL (see below). |
+| `history.html`, `practice-history.html`, `test-history.html` | Lists of past practice sessions and tests. |
+| `reset-password.html` | Where the "forgot password" email link lands. |
+| `terms.html`, `privacy.html` | Legal pages (both mention Stripe). |
+| `index-old.html`, `questions.json`, `Project File` | Old/leftover files. `Project File` is an older design note. |
+
+### How `simulator.html` decides what to show
+
+It reads the URL. Examples:
+
+- `simulator.html?mode=practice&demo=1` → free demo (`demo.json`, 8 questions)
+- `simulator.html?mode=practice&subject=math` → math practice bank (`practice.json`)
+- `simulator.html?mode=practice&subject=verbal` → R&W practice bank (`verbal-practice.json`)
+- `simulator.html?mode=test&subject=full&testVersion=T1` → full practice test 1
+- extra flags: `resume=1`, `fresh=1`, `review=...`, `sessionId=...`, `attemptId=...`
+
+`app.js` (~3,800 lines) holds all of the engine: timer, flagging, answer pills, grid-in
+validation, Module 2 Easy/Hard routing, scoring, review screens, saving progress to Supabase.
+
+## Question files
+
+All questions are JSON files in the repo root; images are in `assets/`.
+
+- Full tests: `MathT1-Mod1.json`, `MathT1-Mod2E.json`, `MathT1-Mod2H.json`, and the same for
+  `T2`, `T3`, and for `Verbal…`. (Test 3 files exist, but the dashboard only shows Test 1 and Test 2 buttons.)
+- Practice banks: `practice.json` (math), `verbal-practice.json` (reading & writing).
+- Demo: `demo.json`.
+
+Question format (short version): `type` is `"mcq"` (with `choices` and `answerIndex`) or
+`"gridin"` (with `answer`, `answersAccepted`, `validation`). Math in LaTeX, images by filename in `assets/`.
+
+## Supabase
+
+`supabase-config.js` creates `window.supabaseClient` with the project URL and the
+**publishable (anon) key**. That key is *meant* to be public — it's safe in the browser
+**only because Row Level Security (RLS) limits what each user can see**. Never put the
+**service_role / secret** key, a Stripe secret key, or any other secret in this repo.
+
+Tables the website uses (their SQL and RLS policies live in the Supabase dashboard, not in this repo):
+
+| Table | Used for | Key columns seen in the code |
+|---|---|---|
+| `profiles` | One row per user; whether they've paid | `id` (= user id), `access_status` (`"paid"` or not) |
+| `practice_sessions` | Practice progress and snapshots | `user_id`, `set_id`, `subject`, `status` (`in_progress` / `completed` / `abandoned`), answers |
+| `test_sessions` | Each test module attempt | `user_id`, `attempt_id`, `test_id`, `module_file`, `status`, `answers` |
+
+## How payment works today (Stripe)
+
+1. A logged-in user clicks "Unlock" / "Upgrade". The page calls the Supabase Edge Function
+   **`quick-processor`**, which returns a Stripe Checkout URL, and the browser goes there.
+2. After paying, Stripe sends the user back (the dashboard understands `?paid=1`).
+3. Something on the server (very likely a Stripe **webhook** Edge Function) sets
+   `profiles.access_status = 'paid'`. When the subscription ends it should set it back.
+4. "Manage subscription" calls the Edge Function **`customer-portal`**, which returns a
+   Stripe Customer Portal link.
+
+The Edge Functions' code is **not in this repo** — it lives only in Supabase.
+
+## Known gaps worth knowing about
+
+- **Access is only checked in the browser.** The question JSON files are public on Vercel,
+  so anyone who knows a file name can download it. `?paid=1` on the dashboard also flips the
+  buttons to "paid" for that page view (the simulator re-checks the database, so it can't be used to start a test).
+- Supabase SQL, RLS policies and Edge Functions aren't version-controlled here.
+- `index.html` loads `auth.js` and the Supabase library twice.
+- The Supabase library URL uses `@2` (not an exact version), so updates can change behavior without warning.
+
+## Working rules for this project
+
+- Owner is a beginner: explain before building, one step at a time, with exact test steps.
+- Commit after each working step.
+- Never commit secret keys (service_role key, Stripe secret key, RevenueCat secret key, Apple keys / `.p8` files).
+- Keep Row Level Security ON for every table; each user may only read/write their own rows.
