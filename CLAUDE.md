@@ -89,19 +89,23 @@ RLS is ON for every table, and Supabase's `rls_auto_enable` helper switches it o
 1. A logged-in user clicks "Unlock" / "Upgrade". The page calls the Supabase Edge Function
    **`quick-processor`**, which returns a Stripe Checkout URL, and the browser goes there.
 2. After paying, Stripe sends the user back (the dashboard understands `?paid=1`).
-3. Something on the server (very likely a Stripe **webhook** Edge Function) sets
-   `profiles.access_status = 'paid'`. When the subscription ends it should set it back.
+3. Stripe calls the Edge Function **`stripe-webhook`**. It checks the message really came from
+   Stripe, then sets `profiles.access_status = 'paid'` and saves `stripe_customer_id`.
+   **Gap:** it only handles `checkout.session.completed`. Cancellations and failed payments
+   are ignored, so a user who cancels stays `paid`.
 4. "Manage subscription" calls the Edge Function **`customer-portal`**, which returns a
    Stripe Customer Portal link.
 
-The Edge Functions' code is **not in this repo** — it lives only in Supabase.
+Copies of the deployed Edge Functions are in `supabase/functions/` (copied by hand from the
+Supabase dashboard; `quick-processor` still to be added). Their keys come from Supabase
+secrets via `Deno.env.get(...)` — never write a key into the code.
 
 ## Known gaps worth knowing about
 
 - **Access is only checked in the browser.** The question JSON files are public on Vercel,
   so anyone who knows a file name can download it. `?paid=1` on the dashboard also flips the
   buttons to "paid" for that page view (the simulator re-checks the database, so it can't be used to start a test).
-- Edge Functions aren't version-controlled here yet.
+- Edge Functions are copied into the repo by hand; the dashboard version is what actually runs.
 - `index.html` loads `auth.js` and the Supabase library twice.
 - The Supabase library URL uses `@2` (not an exact version), so updates can change behavior without warning.
 
