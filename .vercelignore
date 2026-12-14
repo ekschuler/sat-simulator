@@ -1,0 +1,7 @@
+# Files in the repo that should NOT be published on the website.
+CLAUDE.md
+README.md
+Project File
+supabase
+.DS_Store
+**/.DS_Store
