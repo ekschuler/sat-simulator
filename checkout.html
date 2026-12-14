@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+<script src="app-mode.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Get Started — 2xSAT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -237,7 +238,7 @@
   <!-- NAV -->
   <nav class="nav">
     <a class="nav-brand" href="index.html">2x<span>SAT</span></a>
-    <a class="nav-link" href="index.html">← Back</a>
+    <a class="nav-link web-only" href="index.html">← Back</a>
   </nav>
 
   <!-- MAIN -->
@@ -270,7 +271,8 @@
 
       </div>
 
-      <a class="back-link" href="index.html">← Back to 2xSAT</a>
+      <a class="back-link web-only" href="index.html">← Back to 2xSAT</a>
+      <a class="back-link app-only" href="simulator.html?mode=practice&demo=1">Try 8 free questions →</a>
     </div>
   </div>
 
@@ -345,7 +347,7 @@
           return;
         }
         const { error } = await window.supabaseClient.auth.resetPasswordForEmail(email, {
-          redirectTo: window.location.origin + '/reset-password.html'
+          redirectTo: (window.IS_APP ? window.SITE_URL : window.location.origin) + '/reset-password.html'
         });
         if (error) {
           statusEl.textContent = 'Error: ' + error.message;

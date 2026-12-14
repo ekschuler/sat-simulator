@@ -124,6 +124,13 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   protection stops Xcode reading Desktop files ("I/O error" / "cannot be accessed").
 - `ios/` is the Xcode project. Open it with `npx cap open ios`.
 - After changing any website file: `npm run ios` (copy → sync → open Xcode), then press ▶ in Xcode.
+- `app-mode.js` loads first on every page and sets `window.IS_APP` (true inside the iPhone app).
+  Mark elements `class="web-only"` (hidden in the app, e.g. Stripe) or `class="app-only"`
+  (hidden on the website). In the app: logged-out users start at `checkout.html` (log in /
+  sign up) instead of the marketing page; Stripe buttons say "Full access coming soon";
+  password-reset emails link to `https://www.2xmath.com/reset-password.html`;
+  Vercel Analytics is skipped. `capacitor.config.json` uses `"contentInset": "always"` to keep
+  content clear of the notch and home bar.
 - `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so
   the website is still served as plain static files with no build step.
 

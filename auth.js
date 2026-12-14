@@ -118,7 +118,7 @@ async function forgotPassword() {
   }
 
   const { error } = await window.supabaseClient.auth.resetPasswordForEmail(email, {
-    redirectTo: window.location.origin + "/reset-password.html"
+    redirectTo: (window.IS_APP ? window.SITE_URL : window.location.origin) + "/reset-password.html"
   });
 
   if (error) {

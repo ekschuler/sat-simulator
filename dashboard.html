@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+<script src="app-mode.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dashboard | SAT Math Practice</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -159,7 +161,7 @@
     <div class="navInner">
       <div class="navBrand">SAT Practice</div>
      <div class="navLinks">
-  <a href="#" id="manageSubBtn" style="display:none;">Manage Subscription</a>
+  <a href="#" id="manageSubBtn" class="web-only" style="display:none;">Manage Subscription</a>
   <a href="#" id="dashboardLogoutBtn">Log Out</a>
 </div>
     </div>
@@ -497,7 +499,9 @@ if (reviewLastVerbalBtn) {
   };
 }
   } else {
-    const upgradeHandler = async () => {
+    const upgradeHandler = window.IS_APP
+      ? () => alert("Full access in the app is coming soon.")
+      : async () => {
       const { data: result, error: functionError } =
         await window.supabaseClient.functions.invoke("quick-processor", {
           body: {}
@@ -517,13 +521,13 @@ if (reviewLastVerbalBtn) {
 
     if (startMathPracticeBtn) {
       startMathPracticeBtn.style.display = "";
-      startMathPracticeBtn.textContent = "Upgrade to Unlock";
+      startMathPracticeBtn.textContent = window.IS_APP ? "Full access coming soon" : "Upgrade to Unlock";
       startMathPracticeBtn.onclick = upgradeHandler;
     }
 
     if (startVerbalPracticeBtn) {
       startVerbalPracticeBtn.style.display = "";
-      startVerbalPracticeBtn.textContent = "Upgrade to Unlock";
+      startVerbalPracticeBtn.textContent = window.IS_APP ? "Full access coming soon" : "Upgrade to Unlock";
       startVerbalPracticeBtn.onclick = upgradeHandler;
     }
 

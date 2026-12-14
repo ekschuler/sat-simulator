@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+<script src="app-mode.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SAT Simulator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1611,7 +1612,13 @@ body.practice-sidebar-ready .practice-sidebar {
   <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
-<script defer src="/_vercel/insights/script.js"></script>
+<script>
+  if (!window.IS_APP) {
+    var vaScript = document.createElement("script");
+    vaScript.defer = true; vaScript.src = "/_vercel/insights/script.js";
+    document.head.appendChild(vaScript);
+  }
+</script>
 <script
   src="https://js.sentry-cdn.com/c281c8f423740b517681ff8bb058fe4d.min.js"
   crossorigin="anonymous"
