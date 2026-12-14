@@ -114,6 +114,17 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 - **Stripe stays on the website only** (1 subscriber at the time of the decision). The app never shows Stripe buttons or links.
 - `profiles` remains the single source of truth for paid access. Both the Stripe and the Apple/RevenueCat webhooks write to it.
 
+## iPhone app (Capacitor)
+
+- App name **2xSAT**, bundle ID **`com.twoxsat.app`** (permanent; no personal name anywhere in the app).
+- Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
+- The website files stay where they are. `npm run copy-web` copies them into `www/`
+  (ignored by git), and Capacitor packs `www/` into the app.
+- `ios/` is the Xcode project. Open it with `npx cap open ios`.
+- After changing any website file: `npm run ios` (copy → sync → open Xcode), then press ▶ in Xcode.
+- `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so
+  the website is still served as plain static files with no build step.
+
 ## Working rules for this project
 
 - Owner is a beginner: explain before building, one step at a time, with exact test steps.

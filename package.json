@@ -1,0 +1,16 @@
+{
+  "name": "twoxsat-app",
+  "private": true,
+  "description": "2xSAT iPhone app (Capacitor wrapper around the website files)",
+  "scripts": {
+    "copy-web": "node scripts/copy-web.js",
+    "ios": "node scripts/copy-web.js && npx cap sync ios && npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}

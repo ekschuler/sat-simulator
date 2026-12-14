@@ -5,3 +5,11 @@ Project File
 supabase
 .DS_Store
 **/.DS_Store
+package.json
+package-lock.json
+capacitor.config.json
+scripts
+ios
+www
+node_modules
+.gitignore
