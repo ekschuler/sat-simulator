@@ -72,13 +72,17 @@ Question format (short version): `type` is `"mcq"` (with `choices` and `answerIn
 **only because Row Level Security (RLS) limits what each user can see**. Never put the
 **service_role / secret** key, a Stripe secret key, or any other secret in this repo.
 
-Tables the website uses (their SQL and RLS policies live in the Supabase dashboard, not in this repo):
+Tables (a full record of the SQL and RLS policies is in `supabase/snapshot-2026-12-14.sql`;
+later changes are the numbered files in `supabase/`, run by hand in Supabase → SQL Editor):
 
 | Table | Used for | Key columns seen in the code |
 |---|---|---|
-| `profiles` | One row per user; whether they've paid | `id` (= user id), `access_status` (`"paid"` or not) |
+| `profiles` | One row per user; whether they've paid. Created automatically at sign-up by the `handle_new_user` trigger. Users can only **read** their own row, never change it. | `id` (= user id), `access_status` (`"demo"` / `"paid"`), `stripe_customer_id` |
 | `practice_sessions` | Practice progress and snapshots | `user_id`, `set_id`, `subject`, `status` (`in_progress` / `completed` / `abandoned`), answers |
 | `test_sessions` | Each test module attempt | `user_id`, `attempt_id`, `test_id`, `module_file`, `status`, `answers` |
+| `test_results` | Not used by the website. RLS on with no policies, so nobody can read or write it from the browser. | — |
+
+RLS is ON for every table, and Supabase's `rls_auto_enable` helper switches it on for any new table automatically.
 
 ## How payment works today (Stripe)
 
@@ -97,7 +101,7 @@ The Edge Functions' code is **not in this repo** — it lives only in Supabase.
 - **Access is only checked in the browser.** The question JSON files are public on Vercel,
   so anyone who knows a file name can download it. `?paid=1` on the dashboard also flips the
   buttons to "paid" for that page view (the simulator re-checks the database, so it can't be used to start a test).
-- Supabase SQL, RLS policies and Edge Functions aren't version-controlled here.
+- Edge Functions aren't version-controlled here yet.
 - `index.html` loads `auth.js` and the Supabase library twice.
 - The Supabase library URL uses `@2` (not an exact version), so updates can change behavior without warning.
 
