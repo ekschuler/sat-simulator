@@ -101,6 +101,13 @@ The Edge Functions' code is **not in this repo** — it lives only in Supabase.
 - `index.html` loads `auth.js` and the Supabase library twice.
 - The Supabase library URL uses `@2` (not an exact version), so updates can change behavior without warning.
 
+## iPhone app decisions (agreed)
+
+- Wrap this site with **Capacitor**, like the owner's other app (WellRec).
+- In the app, payment is **Apple in-app purchase via RevenueCat**: an auto-renewing subscription at **$9.99/month, no free trial**.
+- **Stripe stays on the website only** (1 subscriber at the time of the decision). The app never shows Stripe buttons or links.
+- `profiles` remains the single source of truth for paid access. Both the Stripe and the Apple/RevenueCat webhooks write to it.
+
 ## Working rules for this project
 
 - Owner is a beginner: explain before building, one step at a time, with exact test steps.
