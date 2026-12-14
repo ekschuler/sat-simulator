@@ -97,7 +97,7 @@ RLS is ON for every table, and Supabase's `rls_auto_enable` helper switches it o
    Stripe Customer Portal link.
 
 Copies of the deployed Edge Functions are in `supabase/functions/` (copied by hand from the
-Supabase dashboard; `quick-processor` still to be added). Their keys come from Supabase
+Supabase dashboard: `quick-processor`, `stripe-webhook`, `customer-portal`). Their keys come from Supabase
 secrets via `Deno.env.get(...)` — never write a key into the code.
 
 ## Known gaps worth knowing about
