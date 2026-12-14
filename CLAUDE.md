@@ -21,8 +21,8 @@ Students can:
 - Hosted on **Vercel** (Vercel Analytics script in `simulator.html`). There is no `vercel.json`,
   so Vercel just serves the files as a static site.
 - **Supabase** for login (email + password) and the database.
-  Loaded from a CDN: `https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2`.
-- **MathJax 3** (CDN) draws math written in LaTeX (`\( ... \)` and `$$ ... $$`).
+  Loaded from a CDN, pinned to an exact version: `@supabase/supabase-js@2.120.0/dist/umd/supabase.js`.
+- **MathJax 3.2.2** (CDN, pinned) draws math written in LaTeX (`\( ... \)` and `$$ ... $$`).
 - **Desmos** calculator, embedded as an iframe.
 - **Sentry** (CDN script) for error reporting on several pages.
 - **Stripe** for payments, but *only through Supabase Edge Functions* (see below). No Stripe code is in this repo.
@@ -38,7 +38,7 @@ Students can:
 | `history.html`, `practice-history.html`, `test-history.html` | Lists of past practice sessions and tests. |
 | `reset-password.html` | Where the "forgot password" email link lands. |
 | `terms.html`, `privacy.html` | Legal pages (both mention Stripe). |
-| `index-old.html`, `questions.json`, `Project File` | Old/leftover files. `Project File` is an older design note. |
+| `Project File` | An older design note (not used by the site). |
 
 ### How `simulator.html` decides what to show
 
@@ -106,8 +106,6 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   so anyone who knows a file name can download it. `?paid=1` on the dashboard also flips the
   buttons to "paid" for that page view (the simulator re-checks the database, so it can't be used to start a test).
 - Edge Functions are copied into the repo by hand; the dashboard version is what actually runs.
-- `index.html` loads `auth.js` and the Supabase library twice.
-- The Supabase library URL uses `@2` (not an exact version), so updates can change behavior without warning.
 
 ## iPhone app decisions (agreed)
 
