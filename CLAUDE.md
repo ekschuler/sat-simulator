@@ -125,7 +125,8 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 - Subscription (App Store Connect): group **2xLearning Access** (display name "2xLearning"),
   subscription **Monthly**, product ID **`com.twoxsat.app.fullaccess.monthly`** (permanent),
   1 month, **$9.99**, no free trial, display name "Full Access". The paywall screenshot for
-  review is added once the paywall exists. Paid Apps agreement, tax and banking: active.
+  review is added once the paywall exists. Paid Apps agreement, tax and banking: active. Small Business Program
+  application submitted 2026-12-15 (15% commission once accepted).
   A 3-month option may be added later in the same group.
 - Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
   App Store Connect (password kept by the owner, never in this repo). Planned App Review login
