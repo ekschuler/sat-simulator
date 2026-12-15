@@ -116,7 +116,9 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 
 ## iPhone app (Capacitor)
 
-- App name **2xSAT**, bundle ID **`com.twoxsat.app`** (permanent; no personal name anywhere in the app).
+- App Store name **2xLearning: SAT Prep**; name under the icon **2xLearning** (one app; ACT/SSAT may be
+  added later inside the same app rather than as separate apps). Inside the app the SAT course is still called **2xSAT**.
+- Bundle ID **`com.twoxsat.app`** (permanent, invisible to users; no personal name anywhere in the app).
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
