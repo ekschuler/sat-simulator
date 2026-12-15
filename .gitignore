@@ -1,3 +1,5 @@
 node_modules/
 www/
 .DS_Store
+# Never commit Apple keys
+*.p8
