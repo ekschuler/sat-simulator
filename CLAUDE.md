@@ -127,6 +127,9 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   1 month, **$9.99**, no free trial, display name "Full Access". The paywall screenshot for
   review is added once the paywall exists. Paid Apps agreement, tax and banking: active.
   A 3-month option may be added later in the same group.
+- Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
+  App Store Connect (password kept by the owner, never in this repo). Planned App Review login
+  (a normal 2xSAT account set to paid): `review@2xmath.com`, to be created at step 7.
 - App icon: cream "2x" in **Roboto Slab 800** on deep blue **#1a389f**, with 24 evenly spaced gold
   (#f3c84b) rays in a long/short rhythm, centred on the "2x" ("illumination"; inspired by, not copied
   from, a flat editorial icon style). Master file `design/app-icon-1024.png`; installed in
