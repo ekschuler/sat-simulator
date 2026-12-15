@@ -119,6 +119,9 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 - App Store name **2xLearning: SAT Prep**; name under the icon **2xLearning** (one app; ACT/SSAT may be
   added later inside the same app rather than as separate apps). Inside the app the SAT course is still called **2xSAT**.
 - Bundle ID **`com.twoxsat.app`** (permanent, invisible to users; no personal name anywhere in the app).
+- App Store Connect: bundle ID registered (Identifier "2xLearning") and app record created as
+  **2xLearning: SAT Prep**, SKU `twoxsat-ios`. Individual developer account, so the App Store
+  shows the owner's legal name as seller unless the account is later moved to an LLC.
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
