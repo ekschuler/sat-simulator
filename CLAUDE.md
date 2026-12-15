@@ -150,7 +150,7 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   owner's Mac). `ITSAppUsesNonExemptEncryption = false` in Info.plist (only standard HTTPS), so
   TestFlight uploads skip the encryption question. Version 1.0; raise the build number for each upload
   (Xcode → App → General → Build). Build 1 uploaded to TestFlight on 2026-12-15 (early test build,
-  no payments yet).
+  no payments yet). TestFlight internal group **Me** (owner added; automatic distribution on).
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
