@@ -43,9 +43,10 @@ if (import.meta.main) {
   const supabase = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   const db: Db = {
     async activateUser(userId, customerId) {
-      const update: Record<string, unknown> = { stripe_active: true };
-      if (customerId) update.stripe_customer_id = customerId;
-      const { error } = await supabase.from("profiles").update(update).eq("id", userId);
+      // upsert = update the row, or create it if this (older) account has no profile row yet.
+      const row: Record<string, unknown> = { id: userId, stripe_active: true };
+      if (customerId) row.stripe_customer_id = customerId;
+      const { error } = await supabase.from("profiles").upsert(row, { onConflict: "id" });
       return error ? error.message : null;
     },
     async setByCustomer(customerId, active) {

@@ -69,9 +69,9 @@ if (import.meta.main) {
   const supabase = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   const db: Db = {
     async setApple(userIds, active, expiresAt) {
-      const { error } = await supabase.from("profiles")
-        .update({ apple_active: active, apple_expires_at: expiresAt })
-        .in("id", userIds);
+      // upsert = update the row, or create it if this (older) account has no profile row yet.
+      const rows = userIds.map((id) => ({ id, apple_active: active, apple_expires_at: expiresAt }));
+      const { error } = await supabase.from("profiles").upsert(rows, { onConflict: "id" });
       return error ? error.message : null;
     },
   };

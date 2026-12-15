@@ -113,6 +113,10 @@ A trigger sets `access_status = 'paid'` if any switch is on, else `'demo'` — s
 `access_status` directly; flip a switch instead. To give someone free access: Table Editor →
 profiles → set `manual_access` to true.
 
+**`supabase/003-missing-profiles.sql`:** some older login accounts had no `profiles` row (created
+before the `handle_new_user` trigger), so payments couldn't mark them paid. 003 adds a demo row
+for every login without one, and both webhooks now **upsert** (create the row if missing).
+
 `revenuecat-webhook` (Edge Function, "Verify JWT" OFF) checks the `Authorization` header against the
 secret `REVENUECAT_WEBHOOK_AUTH` (same value stored in RevenueCat's webhook settings; never in this
 repo). Grants on INITIAL_PURCHASE/RENEWAL/UNCANCELLATION/PRODUCT_CHANGE…, removes on EXPIRATION,
