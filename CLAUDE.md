@@ -128,6 +128,9 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   review is added once the paywall exists. Paid Apps agreement, tax and banking: active. Small Business Program
   application submitted 2026-12-15 (15% commission once accepted).
   A 3-month option may be added later in the same group.
+- RevenueCat: project **2xLearning**, App Store app with bundle ID `com.twoxsat.app`. Apple
+  In-App Purchase key ("RevenueCat", `.p8`) uploaded straight into RevenueCat by the owner; the
+  `.p8` file is kept privately by the owner and must NEVER be added to this repo.
 - Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
   App Store Connect (password kept by the owner, never in this repo). Planned App Review login
   (a normal 2xSAT account set to paid): `review@2xmath.com`, to be created at step 7.
