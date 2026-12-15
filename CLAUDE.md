@@ -122,6 +122,11 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 - App Store Connect: bundle ID registered (Identifier "2xLearning") and app record created as
   **2xLearning: SAT Prep**, SKU `twoxsat-ios`. Individual developer account, so the App Store
   shows the owner's legal name as seller unless the account is later moved to an LLC.
+- Subscription (App Store Connect): group **2xLearning Access** (display name "2xLearning"),
+  subscription **Monthly**, product ID **`com.twoxsat.app.fullaccess.monthly`** (permanent),
+  1 month, **$9.99**, no free trial, display name "Full Access". The paywall screenshot for
+  review is added once the paywall exists. Paid Apps agreement, tax and banking: active.
+  A 3-month option may be added later in the same group.
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
