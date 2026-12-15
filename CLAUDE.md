@@ -91,14 +91,29 @@ RLS is ON for every table, and Supabase's `rls_auto_enable` helper switches it o
 2. After paying, Stripe sends the user back (the dashboard understands `?paid=1`).
 3. Stripe calls the Edge Function **`stripe-webhook`**. It checks the message really came from
    Stripe, then sets `profiles.access_status = 'paid'` and saves `stripe_customer_id`.
-   **Gap:** it only handles `checkout.session.completed`. Cancellations and failed payments
-   are ignored, so a user who cancels stays `paid`.
+   **Fixed in step 4 (new code in repo):** it now also handles `customer.subscription.updated`
+   and `customer.subscription.deleted`, so cancellations remove access.
 4. "Manage subscription" calls the Edge Function **`customer-portal`**, which returns a
    Stripe Customer Portal link.
 
 Copies of the deployed Edge Functions are in `supabase/functions/` (copied by hand from the
 Supabase dashboard: `quick-processor`, `stripe-webhook`, `customer-portal`). Their keys come from Supabase
 secrets via `Deno.env.get(...)` — never write a key into the code.
+
+## Who has paid: three switches (step 4, `supabase/002-payment-sources.sql`)
+
+`profiles` has `stripe_active` (set by `stripe-webhook`), `apple_active` + `apple_expires_at`
+(set by `revenuecat-webhook`) and `manual_access` (set by hand, e.g. owner or App Review account).
+A trigger sets `access_status = 'paid'` if any switch is on, else `'demo'` — so never write
+`access_status` directly; flip a switch instead. To give someone free access: Table Editor →
+profiles → set `manual_access` to true.
+
+`revenuecat-webhook` (Edge Function, "Verify JWT" OFF) checks the `Authorization` header against the
+secret `REVENUECAT_WEBHOOK_AUTH` (same value stored in RevenueCat's webhook settings; never in this
+repo). Grants on INITIAL_PURCHASE/RENEWAL/UNCANCELLATION/PRODUCT_CHANGE…, removes on EXPIRATION,
+moves access on TRANSFER. The app must log users into RevenueCat with their Supabase user id.
+Both webhook functions keep their logic in an exported handler, tested with Deno against
+simulated events.
 
 ## Known gaps worth knowing about
 
