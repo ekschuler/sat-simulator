@@ -127,6 +127,10 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   1 month, **$9.99**, no free trial, display name "Full Access". The paywall screenshot for
   review is added once the paywall exists. Paid Apps agreement, tax and banking: active.
   A 3-month option may be added later in the same group.
+- App icon: bold white "2x" (DM Sans) on the website's blue gradient (#3b6cf0 → #1e3fb0), "x" in
+  pale blue — "2x speed", not math-only. Master file `design/app-icon-1024.png`; installed in
+  `ios/App/App/Assets.xcassets/AppIcon.appiconset/`. Launch screen (`Splash.imageset`) is the same
+  blue with a smaller centred "2x" (kept small because iOS crops the square image to the screen).
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
