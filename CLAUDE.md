@@ -131,6 +131,11 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
 - RevenueCat: project **2xLearning**, App Store app with bundle ID `com.twoxsat.app`. Apple
   In-App Purchase key ("RevenueCat", `.p8`) uploaded straight into RevenueCat by the owner; the
   `.p8` file is kept privately by the owner and must NEVER be added to this repo.
+  Product `com.twoxsat.app.fullaccess.monthly` (label "Full Access – Monthly"), entitlement
+  **`full_access`**, offering **`default`** with package **Monthly** (`$rc_monthly`).
+  Public app key (`appl_…`) is in `purchases-config.js` (safe to ship; `sk_` secret keys never go in
+  the repo). Product status shows "could not check" because no optional App Store Connect API key is
+  uploaded — purchases still work.
 - Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
   App Store Connect (password kept by the owner, never in this repo). Planned App Review login
   (a normal 2xSAT account set to paid): `review@2xmath.com`, to be created at step 7.
