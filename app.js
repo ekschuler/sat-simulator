@@ -3174,7 +3174,7 @@ function endPracticeSession() {
             </button>
 
             ${isDemoMode
-              ? `<button class="summaryAction primary" style="font-size:16px;padding:14px 18px;margin-top:8px;" onclick="window.location.href='checkout.html'">Unlock Full Access</button>`
+              ? `<button class="summaryAction primary" style="font-size:16px;padding:14px 18px;margin-top:8px;" onclick="window.location.href=(window.IS_APP ? 'paywall.html' : 'checkout.html')">Unlock Full Access</button>`
               : `<button class="summaryAction secondary" onclick="window.location.href='dashboard.html'">Home</button>`
             }
           </div>

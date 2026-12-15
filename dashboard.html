@@ -251,6 +251,8 @@ Full SAT practice and tests are locked. Upgrade to unlock full access, or contin
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
 <script src="supabase-config.js"></script>
 <script src="dashboard-auth.js"></script>
+<script src="purchases-config.js"></script>
+<script src="purchases.js"></script>
 <script src="dashboard-refresh.js"></script>
 <script>
   async function applyDashboardAccessState() {
@@ -501,7 +503,7 @@ if (reviewLastVerbalBtn) {
 }
   } else {
     const upgradeHandler = window.IS_APP
-      ? () => alert("Full access in the app is coming soon.")
+      ? () => { window.location.href = "paywall.html"; }
       : async () => {
       const { data: result, error: functionError } =
         await window.supabaseClient.functions.invoke("quick-processor", {
@@ -522,14 +524,24 @@ if (reviewLastVerbalBtn) {
 
     if (startMathPracticeBtn) {
       startMathPracticeBtn.style.display = "";
-      startMathPracticeBtn.textContent = window.IS_APP ? "Full access coming soon" : "Upgrade to Unlock";
+      startMathPracticeBtn.textContent = window.IS_APP ? "Unlock Full Access" : "Upgrade to Unlock";
       startMathPracticeBtn.onclick = upgradeHandler;
     }
 
     if (startVerbalPracticeBtn) {
       startVerbalPracticeBtn.style.display = "";
-      startVerbalPracticeBtn.textContent = window.IS_APP ? "Full access coming soon" : "Upgrade to Unlock";
+      startVerbalPracticeBtn.textContent = window.IS_APP ? "Unlock Full Access" : "Upgrade to Unlock";
       startVerbalPracticeBtn.onclick = upgradeHandler;
+    }
+
+    // In the app, the practice test buttons also lead to the purchase screen.
+    if (window.IS_APP) {
+      ["startT1Btn", "startT2Btn"].forEach((id) => {
+        const btn = document.getElementById(id);
+        if (!btn) return;
+        btn.textContent = "Unlock";
+        btn.onclick = upgradeHandler;
+      });
     }
 
     if (dashboardTestLink) {

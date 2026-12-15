@@ -156,6 +156,17 @@ simulated events.
   Public app key (`appl_…`) is in `purchases-config.js` (safe to ship; `sk_` secret keys never go in
   the repo). Product status shows "could not check" because no optional App Store Connect API key is
   uploaded — purchases still work.
+- **Purchase screen (step 5):** `paywall.html` (app only; the website redirects to the dashboard).
+  `purchases.js` (`window.Purchases2x`) talks to the native RevenueCat plugin
+  (`@revenuecat/purchases-capacitor` **14.2.0**, via `Capacitor.nativePromise("Purchases", …)` — no
+  bundler). RevenueCat's app user id = the Supabase user id (`ready(userId)` configures or logs in).
+  After a purchase/restore the page polls `profiles.access_status` until the webhook marks the user
+  paid, then opens the dashboard. Shows Apple's required renewal wording, Restore purchases, and
+  links to Apple's standard Terms of Use (EULA) + `privacy.html`. In the app: dashboard unlock
+  buttons and the demo's "Unlock Full Access" open `paywall.html`; Apple subscribers get a
+  "Subscription" link (opens apps.apple.com/account/subscriptions); logging out also logs out of
+  RevenueCat. Flows tested in a browser against a simulated RevenueCat (success, cancel, error,
+  restore, offline, already paid, website).
 - Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
   App Store Connect (password kept by the owner, never in this repo). Planned App Review login
   (a normal 2xSAT account set to paid): `review@2xmath.com`, to be created at step 7.

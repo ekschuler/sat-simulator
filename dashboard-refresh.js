@@ -87,6 +87,25 @@
     set("statTests", String(finished.size));
   }
 
+  // Tell RevenueCat who this is, and offer Apple's subscription settings to Apple subscribers.
+  async function setUpPurchases() {
+    if (!window.Purchases2x || !window.Purchases2x.available()) return;
+    const { data: auth } = await window.supabaseClient.auth.getUser();
+    const user = auth && auth.user;
+    if (!user) return;
+    await window.Purchases2x.ready(user.id);
+    const { data: profile } = await window.supabaseClient
+      .from("profiles").select("apple_active").eq("id", user.id).maybeSingle();
+    const links = document.querySelector(".navLinks");
+    if (profile && profile.apple_active && links && !document.getElementById("manageAppleSubBtn")) {
+      const a = document.createElement("a");
+      a.href = "#"; a.id = "manageAppleSubBtn"; a.textContent = "Subscription";
+      a.onclick = (e) => { e.preventDefault(); window.Purchases2x.manageSubscriptions(); };
+      links.insertBefore(a, links.firstChild);
+    }
+  }
+
   decorate();
   loadStats().catch((err) => console.warn("Dashboard stats unavailable:", err));
+  setUpPurchases().catch((err) => console.warn("Purchases setup unavailable:", err));
 })();
