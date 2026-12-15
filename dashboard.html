@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
 <script src="app-mode.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Dashboard | 2xSAT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +251,7 @@ Full SAT practice and tests are locked. Upgrade to unlock full access, or contin
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
 <script src="supabase-config.js"></script>
 <script src="dashboard-auth.js"></script>
+<script src="dashboard-refresh.js"></script>
 <script>
   async function applyDashboardAccessState() {
   const { data: authData, error: authError } = await window.supabaseClient.auth.getUser();

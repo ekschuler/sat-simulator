@@ -136,8 +136,16 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   from, a flat editorial icon style). Master file `design/app-icon-1024.png`; installed in
   `ios/App/App/Assets.xcassets/AppIcon.appiconset/`. Launch screen (`Splash.imageset`) is the same
   design, smaller and centred (iOS crops the square image to the screen).
-- App heading font chosen: **Fraunces** (headings) + **Inter** (body) — not yet applied; part of the
-  upcoming visual refresh.
+- **App visual refresh (app only):** `app-refresh.css` (added by `app-mode.js` only inside the app;
+  every rule starts with `html.is-app`, so the website never changes). Fraunces headings + Inter
+  text, bundled in `fonts/` (SIL OFL licences included). Deep blue top bars, gold accents, softer
+  cards, buttons that "press", gentle fade-in. `dashboard-refresh.js` adds card icons, a blue
+  welcome area and three progress tiles from the user's own data (questions this week = completed
+  practice snapshots + test modules in the last 7 days; accuracy = all-time correct/total;
+  practice tests done = attempts whose Math Module 2 is completed).
+- Safe areas: content draws behind the status bar (`viewport-fit=cover`, no `contentInset`);
+  `app-refresh.css` pads headers with `env(safe-area-inset-top)` and a fixed blue strip sits behind
+  the clock. Status bar text is white (`UIStatusBarStyleLightContent` in Info.plist).
 - Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
 - The website files stay where they are. `npm run copy-web` copies them into `www/`
   (ignored by git), and Capacitor packs `www/` into the app.
@@ -150,8 +158,7 @@ secrets via `Deno.env.get(...)` — never write a key into the code.
   (hidden on the website). In the app: logged-out users start at `checkout.html` (log in /
   sign up) instead of the marketing page; Stripe buttons say "Full access coming soon";
   password-reset emails link to `https://www.2xmath.com/reset-password.html`;
-  Vercel Analytics is skipped. `capacitor.config.json` uses `"contentInset": "always"` to keep
-  content clear of the notch and home bar.
+  Vercel Analytics is skipped.
 - `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so
   the website is still served as plain static files with no build step.
 

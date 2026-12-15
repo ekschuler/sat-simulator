@@ -2,8 +2,5 @@
   "appId": "com.twoxsat.app",
   "appName": "2xLearning",
   "webDir": "www",
-  "backgroundColor": "#ffffff",
-  "ios": {
-    "contentInset": "always"
-  }
+  "backgroundColor": "#1a389f"
 }

@@ -15,4 +15,10 @@
   if (!window.IS_APP) return;
 
   document.documentElement.classList.add("is-app");
+
+  // App-only look (fonts, colours, safe areas). The website never loads this file.
+  var refresh = document.createElement("link");
+  refresh.rel = "stylesheet";
+  refresh.href = "app-refresh.css";
+  document.head.appendChild(refresh);
 })();
