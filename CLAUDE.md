@@ -91,7 +91,7 @@ RLS is ON for every table, and Supabase's `rls_auto_enable` helper switches it o
 2. After paying, Stripe sends the user back (the dashboard understands `?paid=1`).
 3. Stripe calls the Edge Function **`stripe-webhook`**. It checks the message really came from
    Stripe, then sets `profiles.access_status = 'paid'` and saves `stripe_customer_id`.
-   **Fixed in step 4 (new code in repo):** it now also handles `customer.subscription.updated`
+   **Fixed in step 4 (deployed 2026-12-15):** it now also handles `customer.subscription.updated`
    and `customer.subscription.deleted`, so cancellations remove access.
 4. "Manage subscription" calls the Edge Function **`customer-portal`**, which returns a
    Stripe Customer Portal link.
@@ -101,6 +101,11 @@ Supabase dashboard: `quick-processor`, `stripe-webhook`, `customer-portal`). The
 secrets via `Deno.env.get(...)` — never write a key into the code.
 
 ## Who has paid: three switches (step 4, `supabase/002-payment-sources.sql`)
+
+**Live since 2026-12-15:** 002 run in Supabase (2 paid via Stripe — one is the owner's own account —
+2 demo), new `stripe-webhook` deployed, Stripe endpoint listens to `checkout.session.completed`,
+`customer.subscription.updated`, `customer.subscription.deleted`. `revenuecat-webhook` deployed with
+Verify JWT off; RevenueCat webhook "Supabase" (production + sandbox) → test event returned 200.
 
 `profiles` has `stripe_active` (set by `stripe-webhook`), `apple_active` + `apple_expires_at`
 (set by `revenuecat-webhook`) and `manual_access` (set by hand, e.g. owner or App Review account).
