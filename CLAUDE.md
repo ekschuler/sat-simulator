@@ -171,6 +171,10 @@ simulated events.
   "Subscription" link (opens apps.apple.com/account/subscriptions); logging out also logs out of
   RevenueCat. Flows tested in a browser against a simulated RevenueCat (success, cancel, error,
   restore, offline, already paid, website).
+  **Temporary diagnostics (REMOVE before App Store submission):** tap the paywall title 5 times to
+  turn on RevenueCat debug logging (kept on the phone only), again to show a panel with profile,
+  RevenueCat customer info, offering and the last 150 log lines, with a Copy button
+  (`Purchases2x.diagnostics`, `setDiagnostics`, `rcDiag` / `rcDiagLog` in localStorage).
 - Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
   App Store Connect (password kept by the owner, never in this repo). Planned App Review login
   (a normal 2xSAT account set to paid): `review@2xmath.com`, to be created at step 7.

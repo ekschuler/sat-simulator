@@ -10,8 +10,37 @@
     return !!(window.IS_APP && C && C.nativePromise && (!C.isPluginAvailable || C.isPluginAvailable("Purchases")));
   }
 
+  // ---- Diagnostics (temporary, for troubleshooting purchases; remove before App Store submission) ----
+  // Turned on from the purchase screen (tap the title 5 times). While on, RevenueCat's own log
+  // lines and any errors are kept (last 150) on this phone only, so they can be shown and copied.
+  const LOG_KEY = "rcDiagLog";
+  function diagOn() { try { return localStorage.getItem("rcDiag") === "1"; } catch (e) { return false; } }
+  function diagLog(line) {
+    if (!diagOn()) return;
+    try {
+      const lines = JSON.parse(localStorage.getItem(LOG_KEY) || "[]");
+      lines.push(new Date().toISOString().slice(11, 19) + " " + line);
+      while (lines.length > 150) lines.shift();
+      localStorage.setItem(LOG_KEY, JSON.stringify(lines));
+    } catch (e) { /* storage unavailable — skip */ }
+  }
+
   function call(method, options) {
-    return window.Capacitor.nativePromise("Purchases", method, options || {});
+    return window.Capacitor.nativePromise("Purchases", method, options || {}).catch((err) => {
+      diagLog("ERROR in " + method + ": code=" + (err && err.code) + " " + (err && err.message) +
+        (err && err.data ? " " + JSON.stringify(err.data).slice(0, 600) : ""));
+      throw err;
+    });
+  }
+
+  if (diagOn() && available()) {
+    call("setLogLevel", { level: "DEBUG" }).catch(() => {});
+    try {
+      window.Capacitor.nativeCallback("Purchases", "setLogHandler", {}, (log, err) => {
+        if (log) diagLog("[" + (log.logLevel || "LOG") + "] " + (log.message || JSON.stringify(log)).slice(0, 800));
+        if (err) diagLog("log handler error: " + JSON.stringify(err).slice(0, 300));
+      });
+    } catch (e) { diagLog("could not attach log handler: " + e.message); }
   }
 
   // Make sure RevenueCat knows which Supabase user is using the app.
@@ -73,5 +102,42 @@
     window.location.href = "https://apps.apple.com/account/subscriptions";
   }
 
-  window.Purchases2x = { available, ready, getMonthlyPackage, hasFullAccess, isCancel, buy, restore, logOut, manageSubscriptions };
+  // Everything we know, as text, for the diagnostics panel.
+  async function diagnostics(userId, profile) {
+    const out = { time: new Date().toISOString(), supabaseUserId: userId, profile: profile || null,
+                  pluginAvailable: available() };
+    const step = async (name, fn) => { try { out[name] = await fn(); } catch (e) { out[name] = "ERROR " + (e && e.code) + ": " + (e && e.message); } };
+    await step("isConfigured", () => call("isConfigured"));
+    await step("appUserID", () => call("getAppUserID"));
+    await step("customerInfo", async () => {
+      const { customerInfo: ci } = await call("getCustomerInfo");
+      const ent = (ci.entitlements && ci.entitlements.all) || {};
+      return {
+        originalAppUserId: ci.originalAppUserId, requestDate: ci.requestDate, firstSeen: ci.firstSeen,
+        activeEntitlements: Object.keys((ci.entitlements && ci.entitlements.active) || {}),
+        entitlementVerification: ci.entitlements && ci.entitlements.verification,
+        fullAccess: ent[cfg.entitlement] ? (({ isActive, willRenew, store, isSandbox, productIdentifier, latestPurchaseDate,
+          expirationDate, verification, ownershipType }) => ({ isActive, willRenew, store, isSandbox, productIdentifier,
+          latestPurchaseDate, expirationDate, verification, ownershipType }))(ent[cfg.entitlement]) : null,
+        activeSubscriptions: ci.activeSubscriptions, allPurchasedProductIdentifiers: ci.allPurchasedProductIdentifiers,
+        allExpirationDates: ci.allExpirationDates, managementURL: ci.managementURL,
+      };
+    });
+    await step("offering", async () => {
+      const pkg = await getMonthlyPackage();
+      return pkg ? { package: pkg.identifier, product: pkg.product && pkg.product.identifier, price: pkg.product && pkg.product.priceString } : null;
+    });
+    let log = [];
+    try { log = JSON.parse(localStorage.getItem(LOG_KEY) || "[]"); } catch (e) {}
+    return JSON.stringify(out, null, 2) + "\n\n--- RevenueCat log (newest last) ---\n" + log.join("\n");
+  }
+  function setDiagnostics(on) {
+    try {
+      if (on) localStorage.setItem("rcDiag", "1");
+      else { localStorage.removeItem("rcDiag"); localStorage.removeItem(LOG_KEY); }
+    } catch (e) {}
+  }
+
+  window.Purchases2x = { available, ready, getMonthlyPackage, hasFullAccess, isCancel, buy, restore, logOut,
+                         manageSubscriptions, diagnostics, diagOn, setDiagnostics };
 })();
