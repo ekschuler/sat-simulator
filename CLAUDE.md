@@ -236,6 +236,9 @@ simulated events.
   logged out (`index.html` checks the `welcomeSeen` localStorage flag; logging in also sets it), ending
   in Create an account / I already have an account / Try 8 free questions (no account needed).
   The account itself is never called "free" (a free account only gets the demo).
+  **Home tour** (`dashboard-refresh.js` + `app-refresh.css`, app only): the first time Home shows on a
+  phone, 3 tips light up Practice, Practice tests and the progress tiles (Next / Skip / Got it);
+  then the `homeTourSeen` localStorage flag stops it showing again.
   password-reset emails link to `https://www.2xmath.com/reset-password.html`;
   Vercel Analytics is skipped.
 - `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so

@@ -109,8 +109,98 @@
     links.appendChild(a);
   }
 
+  // First-visit tour: 3 tips, each lighting up one part of Home. Shown once per phone.
+  const TOUR = [
+    { sel: ".c-math", title: "Practice",
+      text: "Pick Math or Reading & Writing, then choose a topic and difficulty. Every question has an explanation." },
+    { sel: ".c-test", title: "Practice tests",
+      text: "Full timed tests that work like the real digital SAT. You can leave and resume anytime." },
+    { sel: ".dash-stats", title: "Your progress",
+      text: "Questions this week, accuracy and tests completed show up here. Tap ⚙ at the top for your account." },
+  ];
+
+  function tourSeen() { try { return localStorage.getItem("homeTourSeen") === "1"; } catch (e) { return true; } }
+
+  function startTour() {
+    if (tourSeen() || document.getElementById("tourLayer")) return;
+    const steps = TOUR.filter((s) => document.querySelector(s.sel));
+    if (!steps.length) return;
+
+    const layer = document.createElement("div");
+    layer.id = "tourLayer";
+    layer.innerHTML =
+      '<div class="tour-spot"></div>' +
+      '<div class="tour-card" role="dialog" aria-live="polite">' +
+      '<div class="tour-step"></div><h3 class="tour-title"></h3><p class="tour-text"></p>' +
+      '<div class="tour-btns"><button type="button" class="tour-skip">Skip</button>' +
+      '<button type="button" class="tour-next">Next</button></div></div>';
+    document.body.appendChild(layer);
+    document.documentElement.classList.add("tour-on");
+
+    const spot = layer.querySelector(".tour-spot");
+    const card = layer.querySelector(".tour-card");
+    let i = 0;
+
+    function place() {
+      const el = document.querySelector(steps[i].sel);
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const pad = 8;
+      Object.assign(spot.style, {
+        top: r.top - pad + "px", left: r.left - pad + "px",
+        width: r.width + pad * 2 + "px", height: r.height + pad * 2 + "px",
+      });
+      // Card below the highlighted area if it fits, otherwise above.
+      const ch = card.offsetHeight, vh = window.innerHeight;
+      const below = r.bottom + pad + 14;
+      card.style.top = (below + ch < vh - 16 ? below : Math.max(16, r.top - pad - 14 - ch)) + "px";
+    }
+
+    function show() {
+      const s = steps[i];
+      layer.querySelector(".tour-step").textContent = (i + 1) + " of " + steps.length;
+      layer.querySelector(".tour-title").textContent = s.title;
+      layer.querySelector(".tour-text").textContent = s.text;
+      layer.querySelector(".tour-next").textContent = i === steps.length - 1 ? "Got it" : "Next";
+      layer.querySelector(".tour-skip").style.visibility = i === steps.length - 1 ? "hidden" : "visible";
+      const el = document.querySelector(s.sel);
+      const r = el.getBoundingClientRect();
+      const fits = r.top >= 70 && r.bottom <= window.innerHeight - 200;
+      if (!fits) {
+        // Scroll so the area sits near the top, leaving room for the card underneath.
+        window.scrollTo(0, window.scrollY + r.top - 90);
+        setTimeout(place, 60);
+      }
+      place();
+    }
+
+    function end() {
+      try { localStorage.setItem("homeTourSeen", "1"); } catch (e) {}
+      layer.remove();
+      document.documentElement.classList.remove("tour-on");
+      window.removeEventListener("resize", place);
+      window.scrollTo(0, 0);
+    }
+
+    layer.querySelector(".tour-next").addEventListener("click", () => {
+      if (i < steps.length - 1) { i++; show(); } else end();
+    });
+    layer.querySelector(".tour-skip").addEventListener("click", end);
+    window.addEventListener("resize", place);
+    show();
+  }
+
+  // Home stays hidden until the login check finishes; start the tour once it's showing.
+  function tourWhenReady(tries) {
+    if (tourSeen()) return;
+    const page = document.getElementById("dashboardContent");
+    if (page && page.offsetParent !== null) { setTimeout(startTour, 500); return; }
+    if (tries < 60) setTimeout(() => tourWhenReady(tries + 1), 250);
+  }
+
   decorate();
   addGear();
+  tourWhenReady(0);
   loadStats().catch((err) => console.warn("Dashboard stats unavailable:", err));
   setUpPurchases().catch((err) => console.warn("Purchases setup unavailable:", err));
 })();

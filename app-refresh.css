@@ -101,3 +101,17 @@ html.is-app .topbar { padding-top: calc(6px + env(safe-area-inset-top)) !importa
 html.is-app .practice-sidebar { top: var(--topbar-h, 58px) !important; }
 html.is-app .calculatorDrawer { padding-top: env(safe-area-inset-top); box-sizing: border-box; }
 html.is-app body > .appPage:first-child { margin-top: calc(16px + env(safe-area-inset-top)) !important; }
+
+/* First-visit Home tour (dashboard-refresh.js) */
+html.is-app.tour-on, html.is-app.tour-on body { overflow: hidden; }
+html.is-app #tourLayer { position: fixed; inset: 0; z-index: 20000; }
+html.is-app .tour-spot { position: fixed; border-radius: 20px; box-shadow: 0 0 0 3px #f3c84b, 0 0 0 9999px rgba(10, 20, 60, 0.62);
+  transition: top .3s ease, left .3s ease, width .3s ease, height .3s ease; pointer-events: none; }
+html.is-app .tour-card { position: fixed; left: 16px; right: 16px; background: #fff; color: #14213d; border-radius: 18px;
+  padding: 16px 18px 14px; box-shadow: 0 12px 34px rgba(0,0,0,.3); transition: top .3s ease; }
+html.is-app .tour-step { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1a389f; }
+html.is-app .tour-title { font-family: "Fraunces", Georgia, serif; font-size: 21px; margin: 4px 0 6px; color: #14213d; }
+html.is-app .tour-text { font-size: 15px; line-height: 1.45; margin: 0 0 14px; color: #3a4560; }
+html.is-app .tour-btns { display: flex; justify-content: space-between; align-items: center; }
+html.is-app .tour-skip { background: none; border: 0; color: #5a6480; font-size: 15px; padding: 10px 4px; }
+html.is-app .tour-next { background: #1a389f; color: #fff; border: 0; border-radius: 12px; padding: 11px 26px; font-size: 15px; font-weight: 700; }
