@@ -184,9 +184,12 @@ simulated events.
   turn on RevenueCat debug logging (kept on the phone only), again to show a panel with profile,
   RevenueCat customer info, offering and the last 150 log lines, with a Copy button
   (`Purchases2x.diagnostics`, `setDiagnostics`, `rcDiag` / `rcDiagLog` in localStorage).
-- Sandbox tester (fake Apple account for test purchases): `sandbox1@2xmath.com`, created in
-  App Store Connect (password kept by the owner, never in this repo). Planned App Review login
-  (a normal 2xSAT account set to paid): `review@2xmath.com`, to be created at step 7.
+- **Test purchases: use TestFlight** (free, uses the tester's real Apple ID, "monthly" lasts about a
+  day). Xcode-run builds need a Sandbox Apple Account, which proved fiddly (email/phone verification);
+  a sandbox tester exists (a Gmail "+sandbox" alias of the owner's address) but isn't needed.
+  **Build 5 (2026-12-16): first end-to-end working purchase** — TestFlight purchase → RevenueCat →
+  `sync-apple-access` → profile paid → app unlocked. Planned App Review login (a normal 2xSAT
+  account with `manual_access` on): `review@2xmath.com`, to be created at step 7.
 - App icon: cream "2x" in **Roboto Slab 800** on deep blue **#1a389f**, with 24 evenly spaced gold
   (#f3c84b) rays in a long/short rhythm, centred on the "2x" ("illumination"; inspired by, not copied
   from, a flat editorial icon style). Master file `design/app-icon-1024.png`; installed in
