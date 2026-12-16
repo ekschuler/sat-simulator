@@ -95,6 +95,20 @@
     return result.customerInfo;
   }
 
+  async function customerInfo() {
+    const result = await call("getCustomerInfo");
+    return result.customerInfo;
+  }
+
+  // Ask Supabase to check this user's subscription directly with RevenueCat's servers
+  // (backs up the webhook). Returns { apple_active, apple_expires_at } or throws.
+  async function syncAccess() {
+    const { data, error } = await window.supabaseClient.functions.invoke("sync-apple-access", { body: {} });
+    if (error) { diagLog("sync-apple-access failed: " + (error.message || error)); throw error; }
+    diagLog("sync-apple-access: " + JSON.stringify(data));
+    return data;
+  }
+
   async function restore() {
     const result = await call("restorePurchases");
     return result.customerInfo;
@@ -150,5 +164,6 @@
   }
 
   window.Purchases2x = { available, ready, getMonthlyPackage, hasFullAccess, isCancel, buy, restore, logOut,
+                         customerInfo, syncAccess,
                          manageSubscriptions, diagnostics, diagOn, setDiagnostics };
 })();

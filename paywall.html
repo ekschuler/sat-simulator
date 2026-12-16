@@ -108,6 +108,8 @@
     busy(true);
     status("Unlocking your account…");
     for (let i = 0; i < 20; i++) {
+      // Every few seconds, ask Supabase to check directly with RevenueCat (in case a webhook message was missed).
+      if (i % 4 === 0) { try { await window.Purchases2x.syncAccess(); } catch (e) { /* keep waiting for the webhook */ } }
       if (await isPaid()) { location.replace("dashboard.html"); return; }
       await new Promise((r) => setTimeout(r, 1500));
     }
@@ -126,6 +128,10 @@
       document.querySelectorAll(".pwPriceInline").forEach((el) => { el.textContent = pkg.product.priceString + " per month"; });
       buyBtn.textContent = "Subscribe for " + pkg.product.priceString + " / month";
       status("");
+      // Already subscribed with Apple (e.g. bought earlier) but the account isn't unlocked yet? Fix it now.
+      try {
+        if (window.Purchases2x.hasFullAccess(await window.Purchases2x.customerInfo())) { await unlock(); return; }
+      } catch (e) { /* not critical */ }
     } catch (e) {
       console.warn("Could not load subscription:", e);
       pkg = null;

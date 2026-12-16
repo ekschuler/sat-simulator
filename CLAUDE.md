@@ -117,6 +117,15 @@ profiles → set `manual_access` to true.
 before the `handle_new_user` trigger), so payments couldn't mark them paid. 003 adds a demo row
 for every login without one, and both webhooks now **upsert** (create the row if missing).
 
+**`sync-apple-access` (Edge Function, Verify JWT ON):** the app's "please re-check me" call. It asks
+RevenueCat's REST API (`GET /v1/subscribers/{supabase user id}`, secret `REVENUECAT_SECRET_KEY` — a v1
+`sk_` key, stored only in Supabase secrets) whether `full_access` is active and upserts `apple_active` /
+`apple_expires_at` for the caller only. Added 2026-12-16 after a TestFlight purchase was first recorded
+under an anonymous RevenueCat id: the webhook ignored it and the later alias/restore sent no new event.
+The paywall calls it while "Unlocking…" and auto-unlocks on open if RevenueCat already shows
+`full_access`. `ready()` now also refuses to buy/restore unless RevenueCat's app user id equals the
+Supabase user id.
+
 `revenuecat-webhook` (Edge Function, "Verify JWT" OFF) checks the `Authorization` header against the
 secret `REVENUECAT_WEBHOOK_AUTH` (same value stored in RevenueCat's webhook settings; never in this
 repo). Grants on INITIAL_PURCHASE/RENEWAL/UNCANCELLATION/PRODUCT_CHANGE…, removes on EXPIRATION,
