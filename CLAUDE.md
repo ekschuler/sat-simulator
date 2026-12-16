@@ -131,8 +131,10 @@ in-app deletion. The user types DELETE; the function (for the caller only) cance
 subscription first (if that fails, nothing is deleted), deletes the RevenueCat subscriber (best effort),
 deletes their rows in `practice_sessions`, `test_sessions`, `test_results`, then `profiles`, then the
 login (`auth.admin.deleteUser`). Apple subscriptions can't be cancelled by the app, so the page warns
-Apple subscribers and links to Apple's subscription settings. Link at the bottom of the dashboard
-(app only); afterwards `checkout.html?deleted=1` shows "Your account has been deleted."
+Apple subscribers and links to Apple's subscription settings. Reached from **`account.html`**
+(the gear ⚙ in the app's dashboard top bar, which replaces "Log Out" there): email, subscription
+status (Apple renewal date + Manage subscription, or Unlock / Restore), Terms, Privacy, Log out,
+Delete account; afterwards `checkout.html?deleted=1` shows "Your account has been deleted."
 If a new table with user data is ever added, add it to `USER_TABLES` in the function.
 
 `revenuecat-webhook` (Edge Function, "Verify JWT" OFF) checks the `Authorization` header against the
