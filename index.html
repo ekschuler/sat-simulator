@@ -512,10 +512,14 @@ body {
 <script>
   (async () => {
     const { data } = await window.supabaseClient.auth.getSession();
+    // In the app, the welcome slides show once (first launch, logged out).
+    let welcomeSeen = false;
+    try { welcomeSeen = localStorage.getItem("welcomeSeen") === "1"; } catch (e) {}
     if (data?.session?.user) {
+      if (window.IS_APP) { try { localStorage.setItem("welcomeSeen", "1"); } catch (e) {} }
       window.location.replace("dashboard.html");
     } else if (window.IS_APP) {
-      window.location.replace("checkout.html");
+      window.location.replace(welcomeSeen ? "checkout.html" : "welcome.html");
     } else {
     if (document.body) {
       document.body.style.visibility = "visible";

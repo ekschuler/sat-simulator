@@ -76,6 +76,7 @@
 
 <script>
 (function () {
+  if (!window.IS_APP) { window.location.replace("index.html"); return; } // app only
   const slides = document.getElementById("wlSlides");
   const dots = [...document.querySelectorAll("#wlDots span")];
   const total = dots.length;

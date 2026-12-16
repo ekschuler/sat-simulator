@@ -232,6 +232,10 @@ simulated events.
   Mark elements `class="web-only"` (hidden in the app, e.g. Stripe) or `class="app-only"`
   (hidden on the website). In the app: logged-out users start at `checkout.html` (log in /
   sign up) instead of the marketing page; Stripe buttons say "Full access coming soon";
+  **Welcome screen** (`welcome.html`, app only): 3 swipeable slides shown once, on first launch while
+  logged out (`index.html` checks the `welcomeSeen` localStorage flag; logging in also sets it), ending
+  in Create an account / I already have an account / Try 8 free questions (no account needed).
+  The account itself is never called "free" (a free account only gets the demo).
   password-reset emails link to `https://www.2xmath.com/reset-password.html`;
   Vercel Analytics is skipped.
 - `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so
