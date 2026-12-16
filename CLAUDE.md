@@ -126,6 +126,15 @@ The paywall calls it while "Unlocking…" and auto-unlocks on open if RevenueCat
 `full_access`. `ready()` now also refuses to buy/restore unless RevenueCat's app user id equals the
 Supabase user id.
 
+**Step 6 — `delete-account` (Edge Function, Verify JWT ON) + `delete-account.html`:** Apple-required
+in-app deletion. The user types DELETE; the function (for the caller only) cancels any Stripe
+subscription first (if that fails, nothing is deleted), deletes the RevenueCat subscriber (best effort),
+deletes their rows in `practice_sessions`, `test_sessions`, `test_results`, then `profiles`, then the
+login (`auth.admin.deleteUser`). Apple subscriptions can't be cancelled by the app, so the page warns
+Apple subscribers and links to Apple's subscription settings. Link at the bottom of the dashboard
+(app only); afterwards `checkout.html?deleted=1` shows "Your account has been deleted."
+If a new table with user data is ever added, add it to `USER_TABLES` in the function.
+
 `revenuecat-webhook` (Edge Function, "Verify JWT" OFF) checks the `Authorization` header against the
 secret `REVENUECAT_WEBHOOK_AUTH` (same value stored in RevenueCat's webhook settings; never in this
 repo). Grants on INITIAL_PURCHASE/RENEWAL/UNCANCELLATION/PRODUCT_CHANGE…, removes on EXPIRATION,

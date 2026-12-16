@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script src="app-mode.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Delete account | 2xSAT</title>
+<style>
+  body { margin: 0; background: #f4f5fa; color: #14213d; font-family: "Inter", system-ui, sans-serif; }
+  .da-top { background: #1a389f; color: #fff; padding: calc(18px + env(safe-area-inset-top)) 20px 18px; }
+  .da-top a { color: rgba(243,234,216,.9); text-decoration: none; font-size: 15px; }
+  .da-top h1 { font-family: "Fraunces", Georgia, serif; font-size: 28px; margin: 10px 0 0; }
+  .da-card { background: #fff; margin: 16px; border-radius: 20px; padding: 20px; box-shadow: 0 6px 20px rgba(20,33,61,.07); }
+  .da-card p { line-height: 1.5; margin: 0 0 12px; }
+  .da-card ul { margin: 0 0 12px; padding-left: 20px; line-height: 1.6; }
+  .da-warn { display: none; background: #fff8e1; border: 1px solid #f3dd9b; color: #7a5600; border-radius: 14px; padding: 14px; margin: 0 16px; line-height: 1.5; }
+  .da-warn button { margin-top: 10px; border: 0; border-radius: 12px; padding: 11px 14px; font-weight: 700; background: #1a389f; color: #fff; font-family: inherit; }
+  .da-note { display: none; background: #eef2ff; color: #1a389f; border-radius: 14px; padding: 14px; margin: 12px 16px 0; line-height: 1.5; }
+  label { display: block; font-weight: 600; margin: 4px 0 8px; }
+  input { width: 100%; box-sizing: border-box; font-size: 17px; padding: 13px 14px; border: 1.5px solid #e4e7f0; border-radius: 12px; font-family: inherit; }
+  .da-btn { display: block; width: 100%; margin-top: 14px; border: 0; border-radius: 14px; padding: 16px; font-size: 16px; font-weight: 700;
+            background: #b42318; color: #fff; font-family: inherit; }
+  .da-btn:disabled { opacity: .45; }
+  .da-status { min-height: 20px; margin-top: 12px; font-size: 14px; color: #5b6478; line-height: 1.4; }
+  .da-status.error { color: #b42318; }
+  .da-cancel { display: block; text-align: center; color: #5b6478; padding: 14px 0 calc(24px + env(safe-area-inset-bottom)); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="da-top">
+    <a href="dashboard.html">← Back</a>
+    <h1>Delete account</h1>
+  </div>
+
+  <div class="da-warn" id="daApple" style="margin-top:16px;">
+    <strong>You have an Apple subscription.</strong> Deleting your account does <strong>not</strong> cancel it.
+    To stop being charged, cancel it in <strong>Settings → your name → Subscriptions</strong>.
+    <br><button type="button" id="daManage">Open subscription settings</button>
+  </div>
+  <div class="da-note" id="daStripe">Your website subscription will be cancelled automatically, so you won't be charged again.</div>
+
+  <div class="da-card">
+    <p>This <strong>permanently deletes</strong> your 2xSAT account, including:</p>
+    <ul>
+      <li>your login (email and password)</li>
+      <li>all practice sessions and progress</li>
+      <li>all practice test attempts and scores</li>
+    </ul>
+    <p>This can't be undone.</p>
+    <label for="daConfirm">Type <strong>DELETE</strong> to confirm</label>
+    <input id="daConfirm" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="DELETE">
+    <button class="da-btn" id="daGo" type="button" disabled>Delete my account</button>
+    <p class="da-status" id="daStatus"></p>
+  </div>
+  <a class="da-cancel" href="dashboard.html">Cancel</a>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+<script src="purchases-config.js"></script>
+<script src="purchases.js"></script>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const status = (t, err) => { $("daStatus").textContent = t || ""; $("daStatus").className = "da-status" + (err ? " error" : ""); };
+
+  $("daConfirm").addEventListener("input", () => { $("daGo").disabled = $("daConfirm").value.trim().toUpperCase() !== "DELETE"; });
+  $("daManage").addEventListener("click", () => {
+    if (window.Purchases2x) window.Purchases2x.manageSubscriptions();
+    else window.location.href = "https://apps.apple.com/account/subscriptions";
+  });
+
+  $("daGo").addEventListener("click", async () => {
+    $("daGo").disabled = true;
+    status("Deleting your account…");
+    const { data, error } = await window.supabaseClient.functions.invoke("delete-account", { body: { confirm: "DELETE" } });
+    if (error || !data || !data.deleted) {
+      let msg = "Something went wrong, so your account was not deleted. Please try again.";
+      try { const body = error && error.context && await error.context.json(); if (body && body.error) msg = body.error; } catch (e) {}
+      status(msg, true);
+      $("daGo").disabled = false;
+      return;
+    }
+    if (window.Purchases2x) await window.Purchases2x.logOut();
+    try { await window.supabaseClient.auth.signOut(); } catch (e) { /* the login no longer exists */ }
+    try { localStorage.clear(); } catch (e) {}
+    window.location.replace("checkout.html?deleted=1");
+  });
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const { data } = await window.supabaseClient.auth.getUser();
+    const user = data && data.user;
+    if (!user) { window.location.replace("checkout.html"); return; }
+    const { data: profile } = await window.supabaseClient.from("profiles")
+      .select("apple_active,stripe_active").eq("id", user.id).maybeSingle();
+    if (profile && profile.apple_active) $("daApple").style.display = "block";
+    if (profile && profile.stripe_active) $("daStripe").style.display = "block";
+  });
+})();
+</script>
+</body>
+</html>

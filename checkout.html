@@ -335,6 +335,13 @@
       } else {
         setMode('signup');
       }
+      if (params.get('deleted') === '1') {
+        const note = document.createElement('p');
+        note.textContent = 'Your account has been deleted.';
+        note.style.cssText = 'background:#eef2ff;color:#1a389f;border-radius:12px;padding:12px;text-align:center;margin:0 0 16px;font-weight:600;';
+        const card = document.querySelector('.card');
+        if (card) card.insertBefore(note, card.firstChild);
+      }
     });
 
     // Forgot password handler
