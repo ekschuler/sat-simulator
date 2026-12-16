@@ -48,11 +48,22 @@
     if (!available()) throw new Error("In-app purchases are only available in the iPhone app.");
     const { isConfigured } = await call("isConfigured");
     if (!isConfigured) {
+      diagLog("configure as " + userId);
       await call("configure", { apiKey: cfg.revenueCatAppleKey, appUserID: userId });
-      return;
+    } else {
+      const { appUserID } = await call("getAppUserID");
+      if (appUserID !== userId) {
+        diagLog("logIn: RevenueCat was " + appUserID + ", switching to " + userId);
+        await call("logIn", { appUserID: userId });
+      }
     }
-    const { appUserID } = await call("getAppUserID");
-    if (appUserID !== userId) await call("logIn", { appUserID: userId });
+    // Safety check: never let a purchase happen under an anonymous or different RevenueCat id,
+    // because the webhook could not tell which Supabase account to unlock.
+    const { appUserID: now } = await call("getAppUserID");
+    diagLog("RevenueCat app user id is now " + now);
+    if (now !== userId) {
+      throw new Error("Couldn't link purchases to your account (RevenueCat id " + now + "). Please close and reopen the app, then try again.");
+    }
   }
 
   // The $9.99/month package from the "default" offering (price text comes from Apple, in the

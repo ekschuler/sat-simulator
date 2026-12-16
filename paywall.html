@@ -129,7 +129,8 @@
     } catch (e) {
       console.warn("Could not load subscription:", e);
       pkg = null;
-      status("Couldn't load the subscription. Check your internet connection, then tap Restore purchases or come back in a moment.", true);
+      status(/^Couldn't link/.test(e && e.message) ? e.message
+        : "Couldn't load the subscription. Check your internet connection, then tap Restore purchases or come back in a moment.", true);
     }
     busy(false);
   }
@@ -139,6 +140,7 @@
     busy(true);
     status("Opening Apple…");
     try {
+      await window.Purchases2x.ready(user.id);   // make sure the purchase is linked to THIS account
       const info = await window.Purchases2x.buy(pkg);
       if (window.Purchases2x.hasFullAccess(info)) { await unlock(); return; }
       status("The purchase didn't complete. You haven't been charged.", true);
@@ -153,7 +155,7 @@
     busy(true);
     status("Checking your Apple Account for a subscription…");
     try {
-      if (!pkg) await window.Purchases2x.ready(user.id);
+      await window.Purchases2x.ready(user.id);   // make sure the restore is linked to THIS account
       const info = await window.Purchases2x.restore();
       if (window.Purchases2x.hasFullAccess(info)) { await unlock(); return; }
       status("No active subscription was found for this Apple Account.", true);
