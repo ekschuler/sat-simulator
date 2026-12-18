@@ -134,3 +134,21 @@ Unlocks all full-length practice tests, the full Math and Reading & Writing ques
 | User Content → **Other User Content** (your answers and scores) | Yes | Yes | App Functionality |
 | Diagnostics → **Crash Data** | Yes | No | App Functionality (Sentry error reports) |
 | Everything else | No | — | — |
+
+---
+
+## 6. Screenshots (iPhone 6.9", 1320 × 2868, portrait — 6 of them)
+
+Take them in Xcode's **iPhone 17 Pro Max** simulator, logged in with a Full Access account, after
+finishing one practice session (so Home shows real numbers). Press **Cmd + S** in the Simulator; files
+land on the Desktop at the right size. iPad screenshots are not needed while the app is iPhone-only.
+
+1. Reading & Writing question in a practice test (Home → Practice Test 1 → Start)
+2. Math question with the Desmos calculator open
+3. Home with progress tiles
+4. Practice navigator (topics and levels)
+5. An answered question with its explanation
+6. Session summary
+
+Rules: show the app in use (not mostly log-in screens); no personal details (never the Account page);
+no Stripe, website price or "TestFlight". Captions are optional.
