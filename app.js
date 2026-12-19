@@ -2192,12 +2192,23 @@ function openCalculator() {
   const drawer = document.getElementById("calculatorDrawer");
   if (!drawer) return;
   drawer.classList.add("open");
+  document.body.classList.add("calc-open");
+}
+
+// Phones: switch the calculator between half screen (question visible) and full screen.
+function toggleCalculatorSize() {
+  const drawer = document.getElementById("calculatorDrawer");
+  const btn = document.getElementById("calculatorSizeBtn");
+  if (!drawer) return;
+  const full = drawer.classList.toggle("full");
+  if (btn) btn.textContent = full ? "Half screen" : "Full screen";
 }
 
 function closeCalculator() {
   const drawer = document.getElementById("calculatorDrawer");
   if (!drawer) return;
   drawer.classList.remove("open");
+  document.body.classList.remove("calc-open");
 }
 function buildPracticeSidebarTree(questions, answerMap = {}) {
   const tree = {};

@@ -1654,6 +1654,22 @@ body.practice-sidebar-ready .practice-sidebar {
   #progress.pills-open { gap: 8px; margin-bottom: 14px; }
   #progress .pill { width: 36px; height: 36px; font-size: 13px; }
 
+  /* Calculator: a sheet over the bottom half, so the question stays readable above it.
+     "Full screen" makes it fill the screen for graphing. */
+  .calculatorDrawer {
+    top: auto; bottom: 0; width: 100%; height: 50vh; height: 50dvh;
+    transform: translateY(100%); border-left: 0; border-top: 1px solid #ddd;
+    border-radius: 16px 16px 0 0; overflow: hidden;
+    box-shadow: 0 -8px 24px rgba(0,0,0,0.18);
+    padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box;
+  }
+  .calculatorDrawer.open { transform: translateY(0); }
+  .calculatorDrawer.full { height: 100vh; height: 100dvh; border-radius: 0; }
+  .calculatorDrawerHeader { gap: 8px; padding: 10px 14px; }
+  .calculatorTitle { flex: 1; }
+  .calculatorSizeBtn, .calculatorCloseBtn { padding: 8px 12px; font-size: 14px; }
+  body.calc-open .question-area { padding-bottom: calc(50vh + 24px); padding-bottom: calc(50dvh + 24px); }
+
   /* Results screen: proper margins and a smaller title */
   .appPage { margin: 16px auto; padding: 0 16px; box-sizing: border-box; }
   .appPage .appTitle { font-size: 26px; line-height: 1.2; }
@@ -1809,6 +1825,7 @@ body.practice-sidebar-ready .practice-sidebar {
 <div id="calculatorDrawer" class="calculatorDrawer">
   <div class="calculatorDrawerHeader">
     <div class="calculatorTitle">Calculator</div>
+    <button id="calculatorSizeBtn" class="calculatorSizeBtn phone-only" type="button" onclick="toggleCalculatorSize()">Full screen</button>
     <button class="calculatorCloseBtn" onclick="closeCalculator()">Close</button>
   </div>
   <div class="calculatorDrawerBody">

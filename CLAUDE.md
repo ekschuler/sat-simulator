@@ -213,6 +213,9 @@ simulated events.
   welcome area and three progress tiles from the user's own data (questions this week = completed
   practice snapshots + test modules in the last 7 days; accuracy = all-time correct/total;
   practice tests done = attempts whose Math Module 2 is completed).
+- **Phone calculator** (`simulator.html` phone rules + `openCalculator` / `toggleCalculatorSize` in `app.js`):
+  on screens up to 600px wide the Desmos calculator is a sheet over the bottom half, so the question stays
+  visible and scrollable above it; "Full screen" / "Half screen" switches its size. Computers keep the side panel.
 - Safe areas: content draws behind the status bar (`viewport-fit=cover`, no `contentInset`);
   `app-refresh.css` pads headers with `env(safe-area-inset-top)` and a fixed blue strip sits behind
   the clock. Status bar text is white (`UIStatusBarStyleLightContent` in Info.plist).

@@ -115,3 +115,8 @@ html.is-app .tour-text { font-size: 15px; line-height: 1.45; margin: 0 0 14px; c
 html.is-app .tour-btns { display: flex; justify-content: space-between; align-items: center; }
 html.is-app .tour-skip { background: none; border: 0; color: #5a6480; font-size: 15px; padding: 10px 4px; }
 html.is-app .tour-next { background: #1a389f; color: #fff; border: 0; border-radius: 12px; padding: 11px 26px; font-size: 15px; font-weight: 700; }
+
+/* Phone calculator sheet (simulator.html): the clock gap is only needed when it fills the screen */
+@media (max-width: 600px) {
+  html.is-app .calculatorDrawer:not(.full) { padding-top: 0; }
+}
