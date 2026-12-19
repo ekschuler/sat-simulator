@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script src="app-mode.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>2xSAT — Digital SAT Practice That Means Business</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -506,13 +507,15 @@ body {
 }
 </style>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
 <script src="supabase-config.js"></script>
 <script>
   (async () => {
     const { data } = await window.supabaseClient.auth.getSession();
     if (data?.session?.user) {
       window.location.replace("dashboard.html");
+    } else if (window.IS_APP) {
+      window.location.replace("checkout.html");
     } else {
     if (document.body) {
       document.body.style.visibility = "visible";
@@ -701,7 +704,6 @@ body {
   <p id="authStatus"></p>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="auth.js"></script>
 <script>
   function startDemo() {

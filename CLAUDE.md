@@ -1,0 +1,142 @@
+# CLAUDE.md — 2xSAT
+
+Plain-language guide to how this project works today, for the owner and for Claude.
+
+## What it is
+
+2xSAT is an SAT practice website. Every question was written by the owner.
+Students can:
+
+- try a short **free demo** (no account needed),
+- sign up, then pay **$9.99/month** (Stripe) to unlock:
+  - **Full practice tests** that work like the real digital SAT (Bluebook-style):
+    Reading & Writing Module 1 → Module 2 (Easy or Hard) → Math Module 1 → Module 2 (Easy or Hard), timed.
+  - **Practice banks** (Math ~337 questions, Reading & Writing ~167) filtered by domain, topic and difficulty.
+  - **History and review**: past sessions, past tests, missed questions, cumulative summary.
+
+## Tech stack (no build step)
+
+- Plain **HTML / CSS / JavaScript**. No framework, no `package.json`, no bundler.
+  What's in the repo is exactly what gets served.
+- Hosted on **Vercel** (Vercel Analytics script in `simulator.html`). There is no `vercel.json`,
+  so Vercel just serves the files as a static site.
+- **Supabase** for login (email + password) and the database.
+  Loaded from a CDN, pinned to an exact version: `@supabase/supabase-js@2.120.0/dist/umd/supabase.js`.
+- **MathJax 3.2.2** (CDN, pinned) draws math written in LaTeX (`\( ... \)` and `$$ ... $$`).
+- **Desmos** calculator, embedded as an iframe.
+- **Sentry** (CDN script) for error reporting on several pages.
+- **Stripe** for payments, but *only through Supabase Edge Functions* (see below). No Stripe code is in this repo.
+
+## The pages
+
+| File | What it does |
+|---|---|
+| `index.html` | Marketing / landing page. "Try demo" and "Unlock" buttons, pricing ($9.99/mo). |
+| `checkout.html` | Sign up / log in page (despite its name, it does not take payment itself). |
+| `dashboard.html` (+ `dashboard-auth.js`) | Home after login. If paid: start/resume/retake Test 1 and Test 2, start/resume practice, review, history links, "Manage subscription". If not paid: "Upgrade to Unlock" buttons. |
+| `simulator.html` (+ `app.js`) | The test/practice engine itself. Everything happens here, controlled by the URL (see below). |
+| `history.html`, `practice-history.html`, `test-history.html` | Lists of past practice sessions and tests. |
+| `reset-password.html` | Where the "forgot password" email link lands. |
+| `terms.html`, `privacy.html` | Legal pages (both mention Stripe). |
+| `Project File` | An older design note (not used by the site). |
+
+### How `simulator.html` decides what to show
+
+It reads the URL. Examples:
+
+- `simulator.html?mode=practice&demo=1` → free demo (`demo.json`, 8 questions)
+- `simulator.html?mode=practice&subject=math` → math practice bank (`practice.json`)
+- `simulator.html?mode=practice&subject=verbal` → R&W practice bank (`verbal-practice.json`)
+- `simulator.html?mode=test&subject=full&testVersion=T1` → full practice test 1
+- extra flags: `resume=1`, `fresh=1`, `review=...`, `sessionId=...`, `attemptId=...`
+
+`app.js` (~3,800 lines) holds all of the engine: timer, flagging, answer pills, grid-in
+validation, Module 2 Easy/Hard routing, scoring, review screens, saving progress to Supabase.
+
+## Question files
+
+All questions are JSON files in the repo root; images are in `assets/`.
+
+- Full tests: `MathT1-Mod1.json`, `MathT1-Mod2E.json`, `MathT1-Mod2H.json`, and the same for
+  `T2`, `T3`, and for `Verbal…`. (Test 3 files exist, but the dashboard only shows Test 1 and Test 2 buttons.)
+- Practice banks: `practice.json` (math), `verbal-practice.json` (reading & writing).
+- Demo: `demo.json`.
+
+Question format (short version): `type` is `"mcq"` (with `choices` and `answerIndex`) or
+`"gridin"` (with `answer`, `answersAccepted`, `validation`). Math in LaTeX, images by filename in `assets/`.
+
+## Supabase
+
+`supabase-config.js` creates `window.supabaseClient` with the project URL and the
+**publishable (anon) key**. That key is *meant* to be public — it's safe in the browser
+**only because Row Level Security (RLS) limits what each user can see**. Never put the
+**service_role / secret** key, a Stripe secret key, or any other secret in this repo.
+
+Tables (a full record of the SQL and RLS policies is in `supabase/snapshot-2026-12-14.sql`;
+later changes are the numbered files in `supabase/`, run by hand in Supabase → SQL Editor):
+
+| Table | Used for | Key columns seen in the code |
+|---|---|---|
+| `profiles` | One row per user; whether they've paid. Created automatically at sign-up by the `handle_new_user` trigger. Users can only **read** their own row, never change it. | `id` (= user id), `access_status` (`"demo"` / `"paid"`), `stripe_customer_id` |
+| `practice_sessions` | Practice progress and snapshots | `user_id`, `set_id`, `subject`, `status` (`in_progress` / `completed` / `abandoned`), answers |
+| `test_sessions` | Each test module attempt | `user_id`, `attempt_id`, `test_id`, `module_file`, `status`, `answers` |
+| `test_results` | Not used by the website. RLS on with no policies, so nobody can read or write it from the browser. | — |
+
+RLS is ON for every table, and Supabase's `rls_auto_enable` helper switches it on for any new table automatically.
+
+## How payment works today (Stripe)
+
+1. A logged-in user clicks "Unlock" / "Upgrade". The page calls the Supabase Edge Function
+   **`quick-processor`**, which returns a Stripe Checkout URL, and the browser goes there.
+2. After paying, Stripe sends the user back (the dashboard understands `?paid=1`).
+3. Stripe calls the Edge Function **`stripe-webhook`**. It checks the message really came from
+   Stripe, then sets `profiles.access_status = 'paid'` and saves `stripe_customer_id`.
+   **Gap:** it only handles `checkout.session.completed`. Cancellations and failed payments
+   are ignored, so a user who cancels stays `paid`.
+4. "Manage subscription" calls the Edge Function **`customer-portal`**, which returns a
+   Stripe Customer Portal link.
+
+Copies of the deployed Edge Functions are in `supabase/functions/` (copied by hand from the
+Supabase dashboard: `quick-processor`, `stripe-webhook`, `customer-portal`). Their keys come from Supabase
+secrets via `Deno.env.get(...)` — never write a key into the code.
+
+## Known gaps worth knowing about
+
+- **Access is only checked in the browser.** The question JSON files are public on Vercel,
+  so anyone who knows a file name can download it. `?paid=1` on the dashboard also flips the
+  buttons to "paid" for that page view (the simulator re-checks the database, so it can't be used to start a test).
+- Edge Functions are copied into the repo by hand; the dashboard version is what actually runs.
+
+## iPhone app decisions (agreed)
+
+- Wrap this site with **Capacitor**, like the owner's other app (WellRec).
+- In the app, payment is **Apple in-app purchase via RevenueCat**: an auto-renewing subscription at **$9.99/month, no free trial**.
+- **Stripe stays on the website only** (1 subscriber at the time of the decision). The app never shows Stripe buttons or links.
+- `profiles` remains the single source of truth for paid access. Both the Stripe and the Apple/RevenueCat webhooks write to it.
+
+## iPhone app (Capacitor)
+
+- App name **2xSAT**, bundle ID **`com.twoxsat.app`** (permanent; no personal name anywhere in the app).
+- Capacitor **8.6.3** (exact versions in `package.json`), Swift Package Manager (no CocoaPods), iOS 15+.
+- The website files stay where they are. `npm run copy-web` copies them into `www/`
+  (ignored by git), and Capacitor packs `www/` into the app.
+- On the Mac, keep the project in `~/Developer/2xsat-app`, **not** on the Desktop: macOS privacy
+  protection stops Xcode reading Desktop files ("I/O error" / "cannot be accessed").
+- `ios/` is the Xcode project. Open it with `npx cap open ios`.
+- After changing any website file: `npm run ios` (copy → sync → open Xcode), then press ▶ in Xcode.
+- `app-mode.js` loads first on every page and sets `window.IS_APP` (true inside the iPhone app).
+  Mark elements `class="web-only"` (hidden in the app, e.g. Stripe) or `class="app-only"`
+  (hidden on the website). In the app: logged-out users start at `checkout.html` (log in /
+  sign up) instead of the marketing page; Stripe buttons say "Full access coming soon";
+  password-reset emails link to `https://www.2xmath.com/reset-password.html`;
+  Vercel Analytics is skipped. `capacitor.config.json` uses `"contentInset": "always"` to keep
+  content clear of the notch and home bar.
+- `.vercelignore` keeps all app files (`package.json`, `ios/`, `scripts/`…) off Vercel, so
+  the website is still served as plain static files with no build step.
+
+## Working rules for this project
+
+- Owner is a beginner: explain before building, one step at a time, with exact test steps.
+- Commit after each working step.
+- Never commit secret keys (service_role key, Stripe secret key, RevenueCat secret key, Apple keys / `.p8` files).
+- Keep Row Level Security ON for every table; each user may only read/write their own rows.
