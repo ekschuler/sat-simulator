@@ -139,9 +139,11 @@ Unlocks all full-length practice tests, the full Math and Reading & Writing ques
 
 ## 6. Screenshots (iPhone 6.9", 1320 × 2868, portrait — 6 of them)
 
-Take them in Xcode's **iPhone 17 Pro Max** simulator, logged in with a Full Access account, after
-finishing one practice session (so Home shows real numbers). Press **Cmd + S** in the Simulator; files
-land on the Desktop at the right size. iPad screenshots are not needed while the app is iPhone-only.
+Take them **on your iPhone** with the TestFlight build, logged in with a Full Access account, after
+finishing one practice session (so Home shows real numbers). Wi-Fi on, battery well charged, no
+notification banners. Press **side button + volume up**. Send them to Claude to check and, if needed,
+resize to 1320 × 2868 (recent iPhones have the same shape, so nothing is cropped).
+iPad screenshots are not needed while the app is iPhone-only.
 
 1. Reading & Writing question in a practice test (Home → Practice Test 1 → Start)
 2. Math question with the Desmos calculator open
