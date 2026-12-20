@@ -2195,7 +2195,7 @@ function openCalculator() {
   document.body.classList.add("calc-open");
 }
 
-// Phones: keep the calculator above the on-screen keyboard while typing in it.
+// Phones: keep the calculator above the iPhone keyboard when it's open (Desmos normally uses its own keypad).
 // In the app the Keyboard plugin shrinks the screen ("resize: native"); in a phone browser the
 // keyboard covers the page instead, so the sheet is lifted by the keyboard's height.
 function fitCalculatorToKeyboard() {
@@ -2209,8 +2209,9 @@ function fitCalculatorToKeyboard() {
   const covered = vv ? Math.max(0, window.innerHeight - vv.height - vv.offsetTop) : 0;
   const keyboardOpen = covered > 120 || visible < window.screen.height * 0.7;
   drawer.style.bottom = covered > 120 ? covered + "px" : "";
-  // While typing, give the calculator a little more than half of what's left; the question stays above it.
-  drawer.style.height = keyboardOpen && !drawer.classList.contains("full") ? Math.round(visible * 0.55) + "px" : "";
+  // With the iPhone keyboard up (Desmos's "ABC" key), there's only room for the calculator,
+  // so it fills the space above the keyboard; otherwise Desmos's typing line gets squeezed out.
+  drawer.style.height = keyboardOpen ? Math.round(visible) + "px" : "";
 }
 if (window.visualViewport) {
   window.visualViewport.addEventListener("resize", fitCalculatorToKeyboard);

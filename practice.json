@@ -3840,7 +3840,7 @@
         "\\(\\begin{array}{c|ccc} x & 1 & 2 & 3 \\\\ \\hline f(x) & -3 & -2 & -1 \\end{array}\\)"
       ],
       "answerIndex": 1,
-      "explanation": "<div class='explanation-step'>Substitute values of \\(x\\) from the tables to determine which table is the table for the given function.</div><div class='stem-image'><img src='assets/Adv2-8A.png' style='max-width:20%'></div><div class='explanation-step'>Substitute values of \\(x\\) from the tables to determine which table is the table for the given function.</div><div class='stem-image'><img src='assets/Adv2-8A.png' style='max-width:20%'></div><div class='explanation-step'>Substitute \\(x=1\\): \\(f(1)=1^2-5=-4\\)</div><div class='explanation-step'>Don't test \\(x=2\\) because answers A and B have the same \\(y\\)-values.</div><div class='explanation-step'>Substitute \\(x=3\\): \\(f(3)=3^2-5=9-5=4\\). Answer B has the correct corresponding \\(y\\)-value for \\(x=3\\).</div>"
+      "explanation": "<div class='explanation-step'>Substitute values of \\(x\\) from the tables to determine which table is the table for the given function.</div><div class='stem-image'><img src='assets/Adv2-8A.png' style='max-width:20%'></div><div class='explanation-step'>Substitute \\(x=1\\): \\(f(1)=1^2-5=-4\\)</div><div class='explanation-step'>Don't test \\(x=2\\) because answers A and B have the same \\(y\\)-values.</div><div class='explanation-step'>Substitute \\(x=3\\): \\(f(3)=3^2-5=9-5=4\\). Answer B has the correct corresponding \\(y\\)-value for \\(x=3\\).</div>"
     },
 {
       "id": "AM-L2-009",

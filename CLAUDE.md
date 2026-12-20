@@ -217,11 +217,19 @@ simulated events.
   finished (Math Module 2 completed), retakes count once, "/ 2". (Score estimates and "focus area" were
   considered and deliberately left out.)
 - **Phone calculator** (`simulator.html` phone rules + `openCalculator` / `toggleCalculatorSize` in `app.js`):
-  on screens up to 600px wide the Desmos calculator is a sheet over the bottom half, so the question stays
-  visible and scrollable above it; "Full screen" / "Half screen" switches its size. Computers keep the side panel.
-  While typing in Desmos, `fitCalculatorToKeyboard` keeps the sheet above the keyboard: in the app the
-  **`@capacitor/keyboard` 8.0.6** plugin (`capacitor.config.json` → `Keyboard.resize: "native"`) shrinks the
-  screen; in a phone browser the sheet is lifted by the keyboard's height (`visualViewport`).
+  on screens up to 600px wide the Desmos calculator is a sheet over the lower part of the screen
+  (44px header + 520px for Desmos, or the whole screen on small phones), so the question stays visible and
+  scrollable above it; "Full screen" / "Half screen" switches its size. Computers keep the side panel.
+  Why 520px: on phones Desmos uses its **own math keypad (~320px)**, and below ~490px its typing line is
+  squeezed to nothing (measured against the real desmos.com page). If the iPhone keyboard opens (Desmos "ABC"),
+  `fitCalculatorToKeyboard` makes the sheet fill the space above it: in the app via the
+  **`@capacitor/keyboard` 8.0.6** plugin (`capacitor.config.json` → `Keyboard.resize: "native"`); in a phone
+  browser by lifting the sheet by the keyboard's height (`visualViewport`).
+  The iframe is the full public desmos.com page (its ⋯ menu shows Log In / Sign Up); see the Desmos item in
+  the App Store to-do list.
+- **Phone fixes in `simulator.html` (≤600px):** the question column and topic pill never grow wider than the
+  screen; long display math scrolls sideways inside its own box; pictures sized small for computers
+  (`max-width:20%` etc.) show at up to 75%; the review bar is one row (Prev · Show/Hide Explanation · Next).
 - Safe areas: content draws behind the status bar (`viewport-fit=cover`, no `contentInset`);
   `app-refresh.css` pads headers with `env(safe-area-inset-top)` and a fixed blue strip sits behind
   the clock. Status bar text is white (`UIStatusBarStyleLightContent` in Info.plist).
