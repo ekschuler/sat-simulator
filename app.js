@@ -2195,6 +2195,29 @@ function openCalculator() {
   document.body.classList.add("calc-open");
 }
 
+// Phones: keep the calculator above the on-screen keyboard while typing in it.
+// In the app the Keyboard plugin shrinks the screen ("resize: native"); in a phone browser the
+// keyboard covers the page instead, so the sheet is lifted by the keyboard's height.
+function fitCalculatorToKeyboard() {
+  const drawer = document.getElementById("calculatorDrawer");
+  if (!drawer || !window.matchMedia("(max-width: 600px)").matches) {
+    if (drawer) { drawer.style.bottom = ""; drawer.style.height = ""; }
+    return;
+  }
+  const vv = window.visualViewport;
+  const visible = vv ? vv.height : window.innerHeight;
+  const covered = vv ? Math.max(0, window.innerHeight - vv.height - vv.offsetTop) : 0;
+  const keyboardOpen = covered > 120 || visible < window.screen.height * 0.7;
+  drawer.style.bottom = covered > 120 ? covered + "px" : "";
+  // While typing, give the calculator a little more than half of what's left; the question stays above it.
+  drawer.style.height = keyboardOpen && !drawer.classList.contains("full") ? Math.round(visible * 0.55) + "px" : "";
+}
+if (window.visualViewport) {
+  window.visualViewport.addEventListener("resize", fitCalculatorToKeyboard);
+  window.visualViewport.addEventListener("scroll", fitCalculatorToKeyboard);
+}
+window.addEventListener("resize", fitCalculatorToKeyboard);
+
 // Phones: switch the calculator between half screen (question visible) and full screen.
 function toggleCalculatorSize() {
   const drawer = document.getElementById("calculatorDrawer");
@@ -2202,6 +2225,7 @@ function toggleCalculatorSize() {
   if (!drawer) return;
   const full = drawer.classList.toggle("full");
   if (btn) btn.textContent = full ? "Half screen" : "Full screen";
+  fitCalculatorToKeyboard();
 }
 
 function closeCalculator() {

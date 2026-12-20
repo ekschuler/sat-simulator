@@ -2,5 +2,11 @@
   "appId": "com.twoxsat.app",
   "appName": "2xLearning",
   "webDir": "www",
-  "backgroundColor": "#1a389f"
+  "backgroundColor": "#1a389f",
+  "plugins": {
+    "Keyboard": {
+      "resize": "native",
+      "resizeOnFullScreen": true
+    }
+  }
 }
