@@ -1,5 +1,5 @@
 // Dashboard extras for the iPhone app only: card icons, a blue welcome area,
-// and three progress tiles calculated from the user's own saved results.
+// and three progress tiles (Math, Reading & Writing, Practice tests) from the user's own saved results.
 // Does nothing on the website.
 (function () {
   if (!window.IS_APP) return;
@@ -42,11 +42,33 @@
     hero.appendChild(sub);
     const stats = document.createElement("div");
     stats.className = "dash-stats";
+    const tile = (id, label, of) =>
+      '<div class="dash-stat" id="' + id + '"><div class="l top">' + label + '</div>' +
+      '<div class="n"><span class="v">0</span><span class="of">' + of + '</span></div>' +
+      '<div class="bar"><span></span></div><div class="l sub">&nbsp;</div></div>';
     stats.innerHTML =
-      '<div class="dash-stat"><div class="n" id="statWeek">–</div><div class="l">questions this week</div></div>' +
-      '<div class="dash-stat"><div class="n" id="statAcc">–</div><div class="l">accuracy</div></div>' +
-      '<div class="dash-stat"><div class="n" id="statTests">–</div><div class="l">practice tests done</div></div>';
+      tile("statMath", "Math", "") +
+      tile("statRW", "Reading &amp; Writing", "") +
+      tile("statTests", "Practice tests", " / 2");
     hero.appendChild(stats);
+  }
+
+  // Question totals come from the question files themselves, so they stay right when questions change.
+  async function bankIds(file) {
+    try {
+      const data = await (await fetch(file)).json();
+      const list = Array.isArray(data) ? data : (data.questions || []);
+      return new Set(list.map((q) => q && q.id).filter(Boolean));
+    } catch (e) { return null; }
+  }
+
+  function setTile(id, done, total, subText) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.querySelector(".v").textContent = String(done);
+    if (total) el.querySelector(".of").textContent = " / " + total;
+    el.querySelector(".bar span").style.width = (total ? Math.min(100, Math.round((done / total) * 100)) : 0) + "%";
+    el.querySelector(".sub").textContent = subText || "\u00a0";
   }
 
   async function loadStats() {
@@ -57,34 +79,40 @@
     if (!user) return;
 
     // Row Level Security means these only ever return this user's own rows.
-    const [practice, tests] = await Promise.all([
-      client.from("practice_sessions").select("correct_count,total_count,created_at")
-        .eq("user_id", user.id).eq("set_id", "session_snapshot").eq("status", "completed"),
-      client.from("test_sessions").select("correct_count,total_count,created_at,module_file,attempt_id")
-        .eq("user_id", user.id).eq("status", "completed"),
+    const [practice, tests, mathIds, rwIds] = await Promise.all([
+      client.from("practice_sessions").select("set_id,subject,answers,correct_count,total_count").eq("user_id", user.id),
+      client.from("test_sessions").select("module_file,attempt_id").eq("user_id", user.id).eq("status", "completed"),
+      bankIds("practice.json"),
+      bankIds("verbal-practice.json"),
     ]);
-    const rows = [...(practice.data || []), ...(tests.data || [])];
 
-    const weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
-    let week = 0, correct = 0, total = 0;
-    rows.forEach((r) => {
-      const n = r.total_count || 0;
-      total += n;
-      correct += r.correct_count || 0;
-      if (r.created_at && new Date(r.created_at).getTime() >= weekAgo) week += n;
+    // Different questions answered in each bank (a question redone later still counts once).
+    const seen = { math: new Set(), verbal: new Set() };
+    const score = { math: { c: 0, t: 0 }, verbal: { c: 0, t: 0 } };
+    (practice.data || []).forEach((r) => {
+      const subj = r.set_id === "verbal_practice_bank" ? "verbal"
+        : r.set_id === "digital_sat_practice" ? "math"
+        : r.subject === "verbal" ? "verbal" : r.subject === "math" ? "math" : null;
+      if (!subj) return;
+      Object.keys(r.answers || {}).forEach((qid) => seen[subj].add(qid));
+      // Finished practice sessions hold the scores for that subject's accuracy.
+      if (r.set_id === "session_snapshot") { score[subj].c += r.correct_count || 0; score[subj].t += r.total_count || 0; }
     });
+    const doneIn = (subj, ids) => ids ? [...seen[subj]].filter((q) => ids.has(q)).length : seen[subj].size;
+    // Accuracy only after 10 answers, so a handful of questions can't give a misleading number.
+    const acc = (subj) => score[subj].t >= 10 ? Math.round((score[subj].c / score[subj].t) * 100) + "% correct" : "";
 
-    // A full practice test is finished when its last module (Math Module 2) is completed.
-    const finished = new Set(
-      (tests.data || [])
-        .filter((r) => r.attempt_id && /Math/i.test(r.module_file || "") && /Mod2/i.test(r.module_file || ""))
-        .map((r) => r.attempt_id)
-    );
+    setTile("statMath", doneIn("math", mathIds), mathIds ? mathIds.size : 0, acc("math"));
+    setTile("statRW", doneIn("verbal", rwIds), rwIds ? rwIds.size : 0, acc("verbal"));
 
-    const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-    set("statWeek", String(week));
-    set("statAcc", total ? Math.round((correct / total) * 100) + "%" : "–");
-    set("statTests", String(finished.size));
+    // A practice test counts once it's finished (its last module, Math Module 2, is completed);
+    // retaking the same test doesn't count twice.
+    const finished = new Set();
+    (tests.data || []).forEach((r) => {
+      const m = /MathT(\d+)-Mod2/i.exec(r.module_file || "");
+      if (m && (m[1] === "1" || m[1] === "2")) finished.add(m[1]);
+    });
+    setTile("statTests", finished.size, 2, finished.size === 2 ? "Both finished" : "");
   }
 
   // Tell RevenueCat who this is, and offer Apple's subscription settings to Apple subscribers.
@@ -116,7 +144,7 @@
     { sel: ".c-test", title: "Practice tests",
       text: "Full timed tests that work like the real digital SAT. You can leave and resume anytime." },
     { sel: ".dash-stats", title: "Your progress",
-      text: "Questions this week, accuracy and tests completed show up here. Tap ⚙ at the top for your account." },
+      text: "See how much of each question bank you've done, and how many practice tests you've finished. Tap ⚙ at the top for your account." },
   ];
 
   function tourSeen() { try { return localStorage.getItem("homeTourSeen") === "1"; } catch (e) { return true; } }

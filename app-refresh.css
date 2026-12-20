@@ -50,6 +50,11 @@ html.is-app .dash-stats { display: grid; grid-template-columns: repeat(3, 1fr); 
 html.is-app .dash-stat { background: #fff; border-radius: 16px; padding: 14px 12px; box-shadow: 0 6px 18px rgba(20, 33, 61, 0.10); }
 html.is-app .dash-stat .n { font-family: "Fraunces", serif; font-size: 26px; font-weight: 700; color: var(--deep); line-height: 1; }
 html.is-app .dash-stat .l { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.25; }
+html.is-app .dash-stat .l.top { margin: 0 0 6px; font-weight: 600; color: var(--ink); min-height: 2.5em; }
+html.is-app .dash-stat .of { font-family: "Inter", sans-serif; font-size: 13px; font-weight: 600; color: var(--muted); }
+html.is-app .dash-stat .bar { height: 5px; border-radius: 3px; background: #e7eaf3; margin-top: 10px; overflow: hidden; }
+html.is-app .dash-stat .bar span { display: block; height: 100%; width: 0; background: #f3c84b; border-radius: 3px; transition: width .6s ease; }
+html.is-app .dash-stat .l.sub { margin-top: 6px; }
 html.is-app .dashboardGrid { gap: 14px !important; margin-top: 18px !important; }
 html.is-app .appCard { border: 0 !important; border-radius: 20px !important; padding: 20px !important; box-shadow: 0 6px 20px rgba(20, 33, 61, 0.07) !important; }
 html.is-app .cardHead { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }

@@ -210,9 +210,12 @@ simulated events.
   every rule starts with `html.is-app`, so the website never changes). Fraunces headings + Inter
   text, bundled in `fonts/` (SIL OFL licences included). Deep blue top bars, gold accents, softer
   cards, buttons that "press", gentle fade-in. `dashboard-refresh.js` adds card icons, a blue
-  welcome area and three progress tiles from the user's own data (questions this week = completed
-  practice snapshots + test modules in the last 7 days; accuracy = all-time correct/total;
-  practice tests done = attempts whose Math Module 2 is completed).
+  welcome area and three progress tiles from the user's own data, split by subject (never blended):
+  **Math** and **Reading & Writing** = different bank questions answered / total in `practice.json` /
+  `verbal-practice.json` (read from the files, so totals follow question edits), with a progress bar and
+  that subject's "% correct" from finished sessions once 10+ are answered; **Practice tests** = Test 1 / Test 2
+  finished (Math Module 2 completed), retakes count once, "/ 2". (Score estimates and "focus area" were
+  considered and deliberately left out.)
 - **Phone calculator** (`simulator.html` phone rules + `openCalculator` / `toggleCalculatorSize` in `app.js`):
   on screens up to 600px wide the Desmos calculator is a sheet over the bottom half, so the question stays
   visible and scrollable above it; "Full screen" / "Half screen" switches its size. Computers keep the side panel.
