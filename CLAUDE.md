@@ -221,7 +221,8 @@ simulated events.
   (44px header + 520px for Desmos, or the whole screen on small phones), so the question stays visible and
   scrollable above it; "Full screen" / "Half screen" switches its size. Computers keep the side panel.
   Why 520px: on phones Desmos uses its **own math keypad (~320px)**, and below ~490px its typing line is
-  squeezed to nothing (measured against the real desmos.com page). If the iPhone keyboard opens (Desmos "ABC"),
+  squeezed to nothing (measured against the real desmos.com page). Confirmed working on the owner's iPhone
+  (TestFlight, 2026-12-20). If the iPhone keyboard opens (Desmos "ABC"),
   `fitCalculatorToKeyboard` makes the sheet fill the space above it: in the app via the
   **`@capacitor/keyboard` 8.0.6** plugin (`capacitor.config.json` → `Keyboard.resize: "native"`); in a phone
   browser by lifting the sheet by the keyboard's height (`visualViewport`).
