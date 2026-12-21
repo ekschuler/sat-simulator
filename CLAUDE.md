@@ -242,6 +242,8 @@ simulated events.
 - **Phone fixes in `simulator.html` (≤600px):** the question column and topic pill never grow wider than the
   screen; long display math scrolls sideways inside its own box; pictures sized small for computers
   (`max-width:20%` etc.) show at up to 75%; the review bar is one row (Prev · Show/Hide Explanation · Next).
+- **App Store screenshots:** `design/app-store-screenshots/` (five 1320 × 2868 PNGs + README + sources).
+  Listing text: `design/app-store-listing.md`. American spelling throughout ("Practice", "canceled").
 - Safe areas: content draws behind the status bar (`viewport-fit=cover`, no `contentInset`);
   `app-refresh.css` pads headers with `env(safe-area-inset-top)` and a fixed blue strip sits behind
   the clock. Status bar text is white (`UIStatusBarStyleLightContent` in Info.plist).
