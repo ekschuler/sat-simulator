@@ -1709,6 +1709,15 @@ body.practice-sidebar-ready .practice-sidebar {
   .explanation-math { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
   mjx-container[display="true"] { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 
+  /* Tables: a bit smaller so most fit; one that's still too wide scrolls inside its own box. */
+  .stem-table-wrap { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+  .stem-table { font-size: 14px; }
+  .stem-table th, .stem-table td { padding: 6px 7px; }
+  /* Math inside a sentence can't wrap; if a piece is wider than the phone, it scrolls in place. */
+  mjx-container[jax="CHTML"]:not([display="true"]) { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; padding: 3px 0; }
+  /* Safety net: nothing may slide the whole page sideways. */
+  body { overflow-x: clip; }
+
   /* Pictures sized small for computers (e.g. max-width:20%) would be unreadable on a phone. */
   .stem-image img[style*="max-width"] { max-width: 75% !important; }
 
