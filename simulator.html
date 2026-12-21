@@ -1627,6 +1627,10 @@ body.practice-sidebar-ready .practice-sidebar {
   padding: 16px 0;
 }
 
+/* Auto-save note next to "← Home" */
+.autosave-status { font-size: 12px; font-weight: 600; color: #16a34a; opacity: 0; transition: opacity .3s; white-space: nowrap; }
+.autosave-status.show { opacity: 1; }
+
 /* ── PHONE LAYOUT (screens up to 600px wide; computers are unaffected) ── */
 .phone-only { display: none; }
 @media (max-width: 600px) {
@@ -1664,6 +1668,10 @@ body.practice-sidebar-ready .practice-sidebar {
   .nav-buttons.more-open #submitBtn,
   .nav-buttons.more-open #nextFlaggedBtn { grid-column: span 2; }
   .nav-buttons.more-open #moreNavBtn { background: #eef2ff; border-color: #4f46e5; }
+
+  /* Practice: Finish lives in the top bar, so it isn't repeated under ••• */
+  body.practice-mode .nav-buttons #submitBtn { display: none !important; }
+  .finish-top-btn { font-weight: 700; }
 
   /* Test question numbers: hidden behind a "Jump to question" button */
   body:not(.has-pills) #progressToggleBtn { display: none !important; }
@@ -1814,6 +1822,7 @@ body.practice-sidebar-ready .practice-sidebar {
     <div class="topbar">
       <div style="display:flex;align-items:center;gap:14px;">
         <a href="dashboard.html" style="font-size:13px;font-weight:600;color:#6b7280;text-decoration:none;letter-spacing:0.01em;" onmouseover="this.style.color='#4f46e5'" onmouseout="this.style.color='#6b7280'">← Home</a>
+        <span id="autosaveStatus" class="autosave-status" aria-live="polite"></span>
         <h2 id="moduleTitle">SAT Practice</h2>
       </div>
 
@@ -1826,6 +1835,7 @@ body.practice-sidebar-ready .practice-sidebar {
   Navigator
 </button>
         <button id="calculatorBtn" onclick="openCalculator()">Calculator</button>
+        <button id="finishTopBtn" class="phone-only finish-top-btn" type="button" onclick="submitTest()" style="display:none;">Finish</button>
         <button id="pauseBtn" onclick="togglePause()" style="display:none;">Pause</button>
         <div class="timer">Time: <span id="timer">--:--</span></div>
       </div>
@@ -1844,7 +1854,7 @@ body.practice-sidebar-ready .practice-sidebar {
         <button id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
         <button id="moreNavBtn" class="phone-only" type="button" onclick="togglePhoneMore()" aria-label="More options">•••</button>
         <button id="saveExitBtn" onclick="saveAndExitTest()" style="display:none;">Save & Exit</button>
-        <button id="submitBtn" onclick="submitTest()" disabled>End Session</button>
+        <button id="submitBtn" onclick="submitTest()" disabled>Finish</button>
         <button id="nextFlaggedBtn" onclick="goToNextFlagged()">
   Flagged (0)
 </button>

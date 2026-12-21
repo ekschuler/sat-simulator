@@ -53,6 +53,17 @@ It reads the URL. Examples:
 `app.js` (~3,800 lines) holds all of the engine: timer, flagging, answer pills, grid-in
 validation, Module 2 Easy/Hard routing, scoring, review screens, saving progress to Supabase.
 
+**Auto-save (added 2026-12-21, app + website):** every answer is saved ~1 s after it's chosen
+(`noteAnswerChanged` → `runAutosave`), tests also every 20 s (time left) and when the page is hidden, so
+leaving via Home / closing the app never loses work; Home then shows Resume. Practice saves into the
+cumulative in-progress bank row (`savePracticeSessionToDB`); tests into the module's in-progress
+`test_sessions` row (`saveTestProgress`, also used by Save & Exit). Saves run one at a time, and
+`stopAutosave()` runs before a module/session is finished so a late save can't flip it back to
+in_progress (`resumeAutosave()` when the next module starts). Questions answered in an unfinished practice
+session are remembered on the device (`practiceDraft_<subject>` in localStorage) so a session continued via
+Resume still counts them when it's finished. Practice "End Session" is now **Finish**; on phones it's a gold
+button in the top bar (not under •••), and a "✓ Saved" note appears next to "← Home".
+
 ## Question files
 
 All questions are JSON files in the repo root; images are in `assets/`.

@@ -125,3 +125,7 @@ html.is-app .tour-next { background: #1a389f; color: #fff; border: 0; border-rad
 @media (max-width: 600px) {
   html.is-app .calculatorDrawer:not(.full) { padding-top: 0; }
 }
+
+/* Auto-save note on the blue top bar */
+html.is-app .autosave-status { color: #f3c84b; }
+html.is-app .topbar button.finish-top-btn { background: #f3c84b !important; color: #14213d !important; border-color: #f3c84b !important; }
