@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script src="app-mode.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Welcome | 2xSAT</title>
+<style>
+  /* First-launch welcome (app only): three swipeable cards, then sign up / log in / try free. */
+  html, body { margin: 0; height: 100%; }
+  html body.wl-body { background: #1a389f !important; color: #fff; font-family: "Inter", system-ui, sans-serif; overflow: hidden; }
+  .wl { display: flex; flex-direction: column; height: 100%; padding-top: env(safe-area-inset-top); box-sizing: border-box; }
+  .wl-skip { align-self: flex-end; margin: 10px 18px 0; color: rgba(243,234,216,.85); background: none; border: 0; font-size: 15px; font-family: inherit; padding: 8px; }
+  .wl-slides { flex: 1; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .wl-slides::-webkit-scrollbar { display: none; }
+  .wl-slide { flex: 0 0 100%; scroll-snap-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;
+              text-align: center; padding: 0 32px; box-sizing: border-box; }
+  .wl-art { width: 150px; height: 150px; margin-bottom: 34px; display: flex; align-items: center; justify-content: center; }
+  .wl-art img { width: 150px; height: 150px; border-radius: 34px; box-shadow: 0 14px 34px rgba(0,0,0,.28); }
+  .wl-art .ring { width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center;
+                  box-shadow: inset 0 0 0 2px rgba(243,200,75,.55); }
+  .wl-art svg { width: 66px; height: 66px; color: #f3c84b; }
+  html.is-app .wl-slide h1, .wl-slide h1 { color: #fff !important; font-family: "Fraunces", Georgia, serif; font-size: 30px; line-height: 1.15; margin: 0 0 14px; font-weight: 700; }
+  html .wl-slide p { font-size: 16.5px; line-height: 1.5; color: rgba(243,234,216,.9); margin: 0; max-width: 340px; }
+  .wl-dots { display: flex; justify-content: center; gap: 8px; margin: 18px 0; }
+  .wl-dots span { width: 8px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.35); transition: width .2s, background .2s; }
+  .wl-dots span.on { width: 22px; background: #f3c84b; }
+  .wl-actions { padding: 0 22px calc(22px + env(safe-area-inset-bottom)); }
+  .wl-btn { display: block; width: 100%; box-sizing: border-box; border: 0; border-radius: 16px; padding: 16px; font-size: 17px; font-weight: 700;
+            font-family: inherit; text-align: center; text-decoration: none; margin-top: 10px; }
+  .wl-primary { background: #f3c84b; color: #14213d; }
+  .wl-secondary { background: rgba(255,255,255,.12); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.35); }
+  .wl-link { background: none; color: rgba(243,234,216,.9); font-weight: 600; font-size: 15px; padding: 12px; }
+  .wl-final { display: none; }
+  .wl.last .wl-final { display: block; }
+  .wl.last .wl-next { display: none; }
+</style>
+</head>
+<body class="wl-body">
+<div class="wl" id="wl">
+  <button class="wl-skip" id="wlSkip" type="button">Skip</button>
+
+  <div class="wl-slides" id="wlSlides">
+    <section class="wl-slide">
+      <div class="wl-art"><img src="assets/app-icon-256.png" alt=""></div>
+      <h1>Welcome to 2xSAT</h1>
+      <p>Prepare for the digital SAT with 500+ original Math and Reading &amp; Writing questions.</p>
+    </section>
+    <section class="wl-slide">
+      <div class="wl-art"><div class="ring">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg>
+      </div></div>
+      <h1>Practise like it's test day</h1>
+      <p>Full-length, timed practice tests that adapt like the real digital SAT, with the built-in Desmos graphing calculator.</p>
+    </section>
+    <section class="wl-slide">
+      <div class="wl-art"><div class="ring">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+      </div></div>
+      <h1>Target your weak spots</h1>
+      <p>Practise by topic and level, read an explanation for every question, and watch your progress grow.</p>
+    </section>
+  </div>
+
+  <div class="wl-dots" id="wlDots"><span class="on"></span><span></span><span></span></div>
+
+  <div class="wl-actions">
+    <button class="wl-btn wl-primary wl-next" id="wlNext" type="button">Next</button>
+    <div class="wl-final">
+      <a class="wl-btn wl-primary" href="checkout.html" data-done>Create an account</a>
+      <a class="wl-btn wl-secondary" href="checkout.html?login=1" data-done>I already have an account</a>
+      <a class="wl-btn wl-link" href="simulator.html?mode=practice&demo=1" data-done>Try 8 free questions · no account needed</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  if (!window.IS_APP) { window.location.replace("index.html"); return; } // app only
+  const slides = document.getElementById("wlSlides");
+  const dots = [...document.querySelectorAll("#wlDots span")];
+  const total = dots.length;
+  const current = () => Math.round(slides.scrollLeft / slides.clientWidth);
+  const goTo = (i) => slides.scrollTo({ left: i * slides.clientWidth, behavior: "smooth" });
+
+  function update() {
+    const i = current();
+    dots.forEach((d, k) => d.classList.toggle("on", k === i));
+    document.getElementById("wl").classList.toggle("last", i === total - 1);
+    document.getElementById("wlSkip").style.visibility = i === total - 1 ? "hidden" : "visible";
+  }
+  slides.addEventListener("scroll", () => requestAnimationFrame(update));
+  document.getElementById("wlNext").addEventListener("click", () => goTo(Math.min(current() + 1, total - 1)));
+  document.getElementById("wlSkip").addEventListener("click", () => goTo(total - 1));
+
+  // Remember it was seen, so it only shows the first time.
+  document.querySelectorAll("[data-done]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("welcomeSeen", "1"); } catch (e) {}
+  }));
+  update();
+})();
+</script>
+</body>
+</html>

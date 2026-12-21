@@ -11,6 +11,7 @@ async function requireUserOnDashboard() {
 }
 
 async function logOutFromDashboard() {
+  if (window.Purchases2x) await window.Purchases2x.logOut();
   const { error } = await window.supabaseClient.auth.signOut();
 
   if (error) {

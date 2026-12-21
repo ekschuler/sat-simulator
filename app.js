@@ -172,7 +172,7 @@ const subject = params.get("subject") || "math";
 currentSubject = subject;
 const setId = subject === "verbal" ? "verbal_practice_bank" : "digital_sat_practice";
 
-let mergedAnswers = { ...answers };
+let mergedAnswers = { ...sessionAnswers, ...answers };
 
 const payloadBase = {
   user_id: user.id,
@@ -202,7 +202,7 @@ const payloadBase = {
   if (existingRow) {
   mergedAnswers = {
     ...(existingRow.answers || {}),
-    ...answers
+    ...mergedAnswers
   };
 
 const payload = {
@@ -224,8 +224,8 @@ const payload = {
 } else {
   const payload = {
   ...payloadBase,
-  current_index: Object.keys(answers || {}).length,
-  answers: answers,
+  current_index: Object.keys(mergedAnswers || {}).length,
+  answers: mergedAnswers,
   question_ids: data.questions.map(q => q.id)
 };
 
@@ -247,6 +247,84 @@ const payload = {
   console.log("Practice session saved:", savedRow.id);
   return savedRow;
 }
+// ── AUTO-SAVE ──────────────────────────────────────────────────────────────
+// Every answer is saved a moment after it's chosen, so leaving (Home, closing the app,
+// a dead battery) never loses work. Saves run one at a time (no duplicate rows), and
+// stop the moment a module/session is finished so a late save can't reopen it.
+let autosaveTimer = null;
+let autosaveRunning = null;
+let autosaveAgain = false;
+let autosaveStopped = false;
+// Questions answered in the current, unfinished practice session (also kept on the
+// device, so a session continued later via Resume still counts them when it's finished).
+let practiceSessionIds = new Set();
+
+function practiceDraftKey() {
+  return "practiceDraft_" + ((typeof params !== "undefined" && params.get("subject")) || currentSubject || "math");
+}
+function savePracticeDraft() {
+  try { localStorage.setItem(practiceDraftKey(), JSON.stringify([...practiceSessionIds])); } catch (e) {}
+}
+function clearPracticeDraft() {
+  practiceSessionIds = new Set();
+  try { localStorage.removeItem(practiceDraftKey()); } catch (e) {}
+}
+
+function noteAnswerChanged(qid) {
+  if (isDemoMode || reviewMode) return;
+  if (isPracticeMode && qid != null) {
+    practiceSessionIds.add(String(qid));
+    savePracticeDraft();
+  }
+  scheduleAutosave(800);
+}
+
+function scheduleAutosave(delay) {
+  if (autosaveStopped || isDemoMode || reviewMode) return;
+  clearTimeout(autosaveTimer);
+  autosaveTimer = setTimeout(runAutosave, delay);
+}
+
+async function runAutosave() {
+  if (autosaveStopped || isDemoMode || reviewMode || !data) return;
+  if (autosaveRunning) { autosaveAgain = true; return; }
+  autosaveRunning = (async () => {
+    let ok = false;
+    if (isPracticeMode) ok = !!(await savePracticeSessionToDB());
+    else if (currentMode === "test" && isReady) ok = await saveTestProgress();
+    if (ok) showSavedNote();
+  })().catch((err) => console.warn("Auto-save failed:", err));
+  await autosaveRunning;
+  autosaveRunning = null;
+  if (autosaveAgain) { autosaveAgain = false; runAutosave(); }
+}
+
+// Called before finishing a module/session: wait for any save in progress, then stop.
+async function stopAutosave() {
+  autosaveStopped = true;
+  clearTimeout(autosaveTimer);
+  if (autosaveRunning) await autosaveRunning;
+}
+function resumeAutosave() { autosaveStopped = false; }
+
+function showSavedNote() {
+  const el = document.getElementById("autosaveStatus");
+  if (!el) return;
+  el.textContent = "\u2713 Saved";
+  el.classList.add("show");
+  clearTimeout(showSavedNote._t);
+  showSavedNote._t = setTimeout(() => el.classList.remove("show"), 2500);
+}
+
+// Save the clock in tests every 20 seconds, and save when the app goes to the background.
+setInterval(() => {
+  if (currentMode === "test" && isReady && !isPaused && !isPracticeMode) scheduleAutosave(0);
+}, 20000);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") runAutosave();
+});
+window.addEventListener("pagehide", () => { runAutosave(); });
+
 async function getExistingPracticeSession(setId) {
   const user = await getCurrentSupabaseUser();
   if (!user) return null;
@@ -1157,6 +1235,11 @@ if (reviewMode === "summary") {
     if (resume && existingSession) {
   answers = existingSession.answers || {};
   current = existingSession.current_index || 0;
+  // Pick up the unfinished session (questions answered before leaving), if any.
+  try {
+    const saved = JSON.parse(localStorage.getItem(practiceDraftKey()) || "[]");
+    practiceSessionIds = new Set(saved.map(String).filter(id => answers[id]));
+  } catch (e) { practiceSessionIds = new Set(); }
 
   const answeredIds = Object.keys(existingSession.answers || {});
   const remainingQuestions = fullPracticePool.filter(q => {
@@ -1167,6 +1250,7 @@ if (reviewMode === "summary") {
     ? remainingQuestions
     : fullPracticePool;
 } else {      
+  clearPracticeDraft();
   if (existingSession && existingSession.answers) {
         answeredIds = Object.keys(existingSession.answers);
       }
@@ -1201,6 +1285,7 @@ const practiceSidebarToggleBtn = document.getElementById("practiceSidebarToggleB
 
 if (mode === "test") {
   isPaused = false;
+  resumeAutosave();
   startTimer();
 
   const pauseBtn = document.getElementById("pauseBtn");
@@ -1264,9 +1349,12 @@ if (submitBtn) {
     submitBtn.disabled = false;
     submitBtn.style.display = "inline-block";
     const isLastModule = fullSATMode && currentSubject === "math" && (data?.moduleId || "").includes("Mod2");
-    submitBtn.innerText = isPracticeMode ? "End Session" : (fullSATMode && !isLastModule ? "Finish Section" : "Submit Test");
+    submitBtn.innerText = isPracticeMode ? "Finish" : (fullSATMode && !isLastModule ? "Finish Section" : "Submit Test");
   }
 }
+// Phones: practice gets a visible Finish button in the top bar (not hidden under •••).
+const finishTopBtn = document.getElementById("finishTopBtn");
+if (finishTopBtn) finishTopBtn.style.display = (isPracticeMode && !reviewMode) ? "" : "none";
 
 const loadingOverlay = document.getElementById("loadingOverlay");
 if (loadingOverlay) loadingOverlay.style.display = "none";
@@ -1487,6 +1575,7 @@ function renderMCQ(q, container) {
 
   answers[q.id] = { type: "mcq", value: index };
   delete flagged[q.id];
+  noteAnswerChanged(q.id);
   renderQuestion();
 };
 
@@ -1559,6 +1648,7 @@ function renderGridIn(q, container) {
   if (v.trim() !== "") {
     delete flagged[q.id];
   }
+  noteAnswerChanged(q.id);
 
   renderProgress();
 });
@@ -2192,12 +2282,48 @@ function openCalculator() {
   const drawer = document.getElementById("calculatorDrawer");
   if (!drawer) return;
   drawer.classList.add("open");
+  document.body.classList.add("calc-open");
+}
+
+// Phones: keep the calculator above the iPhone keyboard when it's open (Desmos normally uses its own keypad).
+// In the app the Keyboard plugin shrinks the screen ("resize: native"); in a phone browser the
+// keyboard covers the page instead, so the sheet is lifted by the keyboard's height.
+function fitCalculatorToKeyboard() {
+  const drawer = document.getElementById("calculatorDrawer");
+  if (!drawer || !window.matchMedia("(max-width: 600px)").matches) {
+    if (drawer) { drawer.style.bottom = ""; drawer.style.height = ""; }
+    return;
+  }
+  const vv = window.visualViewport;
+  const visible = vv ? vv.height : window.innerHeight;
+  const covered = vv ? Math.max(0, window.innerHeight - vv.height - vv.offsetTop) : 0;
+  const keyboardOpen = covered > 120 || visible < window.screen.height * 0.7;
+  drawer.style.bottom = covered > 120 ? covered + "px" : "";
+  // With the iPhone keyboard up (Desmos's "ABC" key), there's only room for the calculator,
+  // so it fills the space above the keyboard; otherwise Desmos's typing line gets squeezed out.
+  drawer.style.height = keyboardOpen ? Math.round(visible) + "px" : "";
+}
+if (window.visualViewport) {
+  window.visualViewport.addEventListener("resize", fitCalculatorToKeyboard);
+  window.visualViewport.addEventListener("scroll", fitCalculatorToKeyboard);
+}
+window.addEventListener("resize", fitCalculatorToKeyboard);
+
+// Phones: switch the calculator between half screen (question visible) and full screen.
+function toggleCalculatorSize() {
+  const drawer = document.getElementById("calculatorDrawer");
+  const btn = document.getElementById("calculatorSizeBtn");
+  if (!drawer) return;
+  const full = drawer.classList.toggle("full");
+  if (btn) btn.textContent = full ? "Half screen" : "Full screen";
+  fitCalculatorToKeyboard();
 }
 
 function closeCalculator() {
   const drawer = document.getElementById("calculatorDrawer");
   if (!drawer) return;
   drawer.classList.remove("open");
+  document.body.classList.remove("calc-open");
 }
 function buildPracticeSidebarTree(questions, answerMap = {}) {
   const tree = {};
@@ -2605,10 +2731,16 @@ function buildTestSummaryHTML() {
 
 async function submitTest() {
   if (isPracticeMode) {
+  await stopAutosave();
   Object.assign(sessionAnswers, answers);
   answers = { ...sessionAnswers };
-  data.questions = practiceQuestionPool.filter(q => answers[q.id]);
+  // This session = questions answered since it started, including ones answered before
+  // leaving and coming back with Resume (remembered on this device).
+  const sessionIds = new Set([...practiceSessionIds].map(String));
+  data.questions = (practiceFullPool && practiceFullPool.length ? practiceFullPool : practiceQuestionPool)
+    .filter(q => answers[q.id] && (sessionIds.has(String(q.id)) || practiceQuestionPool.includes(q)));
   await savePracticeSessionToDB();
+  clearPracticeDraft();
   endPracticeSession();
   return;
 }
@@ -2620,6 +2752,8 @@ if (window.__SAT_SIM_TIMER_INTERVAL__) {
 }
 isReady = false;
 isPaused = true;
+// Finish any save in progress, then stop auto-saving so this module can be marked completed.
+await stopAutosave();
 // --- ADAPTIVE ROUTING: if finishing Module 1, go to Module 2 ---
 console.log("submitTest moduleId:", data?.moduleId);
 
@@ -3174,7 +3308,7 @@ function endPracticeSession() {
             </button>
 
             ${isDemoMode
-              ? `<button class="summaryAction primary" style="font-size:16px;padding:14px 18px;margin-top:8px;" onclick="window.location.href='checkout.html'">Unlock Full Access</button>`
+              ? `<button class="summaryAction primary" style="font-size:16px;padding:14px 18px;margin-top:8px;" onclick="window.location.href=(window.IS_APP ? 'paywall.html' : 'checkout.html')">Unlock Full Access</button>`
               : `<button class="summaryAction secondary" onclick="window.location.href='dashboard.html'">Home</button>`
             }
           </div>
@@ -3322,21 +3456,12 @@ function jumpToMissed(delta) {
   const label = document.getElementById("missedNavLabel");
   if (label) label.textContent = `Missed ${missedPointer + 1} of ${missedIndexes.length}`;
 }
-async function saveAndExitTest() {
-  if (!isReady || !data) return;
-
-  if (window.__SAT_SIM_TIMER_INTERVAL__) {
-    clearInterval(window.__SAT_SIM_TIMER_INTERVAL__);
-    window.__SAT_SIM_TIMER_INTERVAL__ = null;
-  }
-
+// Saves the current test module's answers, flags, position and time left (no navigation).
+async function saveTestProgress() {
+  if (!data || reviewMode || isDemoMode) return false;
   const user = await getCurrentSupabaseUser();
+  if (!user) return false;
 
-  if (!user) {
-    alert("You must be logged in to save your test.");
-    window.location.href = "index.html";
-    return;
-  }
 console.log("saving module_file:", currentModuleFile, "subject:", currentSubject);
   const sessionPayload = {
     user_id: user.id,
@@ -3371,8 +3496,7 @@ console.log("saving module_file:", currentModuleFile, "subject:", currentSubject
 
   if (result.error) {
     console.error("Failed to save test session:", result.error);
-    alert(`Failed to save test session: ${result.error.message}`);
-    return;
+    return false;
   }
 
   activeTestSessionId = result.data.id;
@@ -3387,6 +3511,33 @@ console.log("saving module_file:", currentModuleFile, "subject:", currentSubject
       savedAt: new Date().toISOString()
     })
   );
+
+  return true;
+}
+
+async function saveAndExitTest() {
+  if (!isReady || !data) return;
+
+  if (window.__SAT_SIM_TIMER_INTERVAL__) {
+    clearInterval(window.__SAT_SIM_TIMER_INTERVAL__);
+    window.__SAT_SIM_TIMER_INTERVAL__ = null;
+  }
+
+  const user = await getCurrentSupabaseUser();
+
+  if (!user) {
+    alert("You must be logged in to save your test.");
+    window.location.href = "index.html";
+    return;
+  }
+
+  await stopAutosave();
+  if (!(await saveTestProgress())) {
+    alert("Your test couldn't be saved. Check your internet connection and try again.");
+    resumeAutosave();
+    startTimer();
+    return;
+  }
 
   window.location.href = "dashboard.html";
 }

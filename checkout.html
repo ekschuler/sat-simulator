@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
 <script src="app-mode.js"></script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Get Started — 2xSAT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -334,6 +334,13 @@
         setMode('login');
       } else {
         setMode('signup');
+      }
+      if (params.get('deleted') === '1') {
+        const note = document.createElement('p');
+        note.textContent = 'Your account has been deleted.';
+        note.style.cssText = 'background:#eef2ff;color:#1a389f;border-radius:12px;padding:12px;text-align:center;margin:0 0 16px;font-weight:600;';
+        const card = document.querySelector('.card');
+        if (card) card.insertBefore(note, card.firstChild);
       }
     });
 

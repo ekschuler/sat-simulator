@@ -1,0 +1,131 @@
+/* ============================================================================
+   App visual refresh — loaded ONLY inside the iPhone app (app-mode.js adds it).
+   Every rule starts with html.is-app, so the website is never affected.
+   Colours match the app icon: deep blue #1a389f, gold #f3c84b, cream #f3ead8.
+   Fonts: Fraunces (headings) + Inter (text), bundled in fonts/ (SIL OFL).
+   ============================================================================ */
+
+@font-face { font-family: "Fraunces"; font-weight: 600; font-display: swap; src: url(fonts/fraunces-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Fraunces"; font-weight: 700; font-display: swap; src: url(fonts/fraunces-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url(fonts/inter-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+
+html.is-app {
+  --ink: #14213d; --deep: #1a389f; --gold: #f3c84b; --cream: #f3ead8;
+  --bg: #f4f5fa; --muted: #5b6478; --line: #e4e7f0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- Type ---------- */
+html.is-app body { background: var(--bg) !important; color: var(--ink); font-family: "Inter", system-ui, sans-serif !important; }
+html.is-app .appPage, html.is-app button, html.is-app input { font-family: "Inter", system-ui, sans-serif !important; }
+html.is-app h1, html.is-app h2, html.is-app .appTitle, html.is-app .cardTitle,
+html.is-app .navBrand, html.is-app .nav-brand, html.is-app #moduleTitle, html.is-app .card-title {
+  font-family: "Fraunces", Georgia, serif !important; letter-spacing: -0.01em;
+}
+
+/* ---------- Top bars (dashboard, history, login, legal pages) ---------- */
+html.is-app .nav { background: var(--deep) !important; border: 0 !important; box-shadow: 0 2px 12px rgba(18, 40, 111, 0.25); backdrop-filter: none !important; }
+html.is-app .navBrand, html.is-app .nav-brand { color: var(--cream) !important; font-size: 22px !important; font-weight: 700 !important; text-decoration: none; }
+html.is-app .nav-brand span { color: var(--gold) !important; }
+html.is-app .navBrand::after { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); margin-left: 4px; vertical-align: middle; }
+html.is-app .navLinks a, html.is-app .nav a { color: var(--cream) !important; }
+
+/* ---------- Buttons: rounder, deep blue, and they "press" when tapped ---------- */
+html.is-app .primaryBtn, html.is-app .btn-primary {
+  background: var(--deep) !important; border-radius: 14px !important; font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(26, 56, 159, 0.28); transition: transform 0.12s ease;
+}
+html.is-app .secondaryBtn { border-radius: 12px !important; border: 1px solid var(--line) !important; color: var(--deep) !important; font-weight: 600 !important; background: #fff !important; transition: transform 0.12s ease; }
+html.is-app button:active, html.is-app .secondaryBtn:active, html.is-app .choiceRow:active { transform: scale(0.97); }
+
+/* ---------- Dashboard ---------- */
+html.is-app #dashboardContent { margin-top: 0 !important; }
+html.is-app .dash-hero { background: linear-gradient(180deg, var(--deep) 0%, var(--deep) 58%, var(--bg) 58%); margin: 0 -20px; padding: 22px 20px 0; }
+html.is-app .dash-hero .appTitle { color: #fff; font-size: 30px !important; font-weight: 700 !important; margin: 0 0 4px; }
+html.is-app .dash-hero .appSubtitle { color: rgba(243, 234, 216, 0.85); margin: 0 0 18px; font-size: 15px; }
+html.is-app .dash-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+html.is-app .dash-stat { background: #fff; border-radius: 16px; padding: 14px 12px; box-shadow: 0 6px 18px rgba(20, 33, 61, 0.10); }
+html.is-app .dash-stat .n { font-family: "Fraunces", serif; font-size: 26px; font-weight: 700; color: var(--deep); line-height: 1; }
+html.is-app .dash-stat .l { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.25; }
+html.is-app .dash-stat .l.top { margin: 0 0 6px; font-weight: 600; color: var(--ink); min-height: 2.5em; }
+html.is-app .dash-stat .of { font-family: "Inter", sans-serif; font-size: 13px; font-weight: 600; color: var(--muted); }
+html.is-app .dash-stat .bar { height: 5px; border-radius: 3px; background: #e7eaf3; margin-top: 10px; overflow: hidden; }
+html.is-app .dash-stat .bar span { display: block; height: 100%; width: 0; background: #f3c84b; border-radius: 3px; transition: width .6s ease; }
+html.is-app .dash-stat .l.sub { margin-top: 6px; }
+html.is-app .dashboardGrid { gap: 14px !important; margin-top: 18px !important; }
+html.is-app .appCard { border: 0 !important; border-radius: 20px !important; padding: 20px !important; box-shadow: 0 6px 20px rgba(20, 33, 61, 0.07) !important; }
+html.is-app .cardHead { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+html.is-app .cardIcon { width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+html.is-app .cardIcon svg { width: 22px; height: 22px; }
+html.is-app .cardTitle { font-size: 20px !important; font-weight: 700 !important; margin: 0 !important; }
+html.is-app .cardText { color: var(--muted) !important; font-size: 14.5px; margin-bottom: 14px !important; }
+html.is-app .dashboardGrid .primaryBtn { padding: 14px 16px !important; font-size: 15.5px !important; }
+html.is-app #fullSATTestList .primaryBtn, html.is-app #fullSATTestList .secondaryBtn { padding: 8px 18px !important; border-radius: 999px !important; }
+html.is-app .c-math .cardIcon { background: #e6ecff; color: var(--deep); }
+html.is-app .c-rw .cardIcon { background: #e3f5ee; color: #13795b; }
+html.is-app .c-test .cardIcon { background: #fff4d6; color: #a06b00; }
+html.is-app .c-hist .cardIcon { background: #f1e9ff; color: #6b3fc9; }
+html.is-app #gatedMessage { background: #fff8e1 !important; border-color: #f3dd9b !important; color: #7a5600 !important; }
+
+/* ---------- Practice / test screen ---------- */
+html.is-app .topbar { background: var(--deep) !important; border-bottom: 0 !important; box-shadow: 0 2px 12px rgba(18, 40, 111, 0.25) !important; }
+html.is-app .topbar a { color: rgba(243, 234, 216, 0.85) !important; }
+html.is-app .topbar h2, html.is-app #moduleTitle { color: #fff !important; font-size: 17px !important; font-weight: 700 !important; }
+html.is-app .topbar button { background: rgba(255, 255, 255, 0.12) !important; border: 1px solid rgba(255, 255, 255, 0.25) !important; color: #fff !important; border-radius: 999px !important; }
+html.is-app .timer { color: #fff; }
+html.is-app .practice-filter-btn { border-radius: 999px !important; border-color: var(--line) !important; background: #fff !important; }
+html.is-app .practice-filter-btn.active { background: var(--deep) !important; border-color: var(--deep) !important; color: #fff !important; }
+html.is-app #question { border: 0 !important; border-radius: 20px !important; box-shadow: 0 6px 20px rgba(20, 33, 61, 0.07); background: #fff; }
+html.is-app .choiceRow { border: 1.5px solid var(--line) !important; border-radius: 16px !important; background: #fff !important; transition: transform 0.12s ease, border-color 0.12s ease; }
+html.is-app .choiceRow.selected { border-color: var(--deep) !important; background: #eef2ff !important; box-shadow: 0 0 0 3px rgba(26, 56, 159, 0.12); }
+html.is-app .choiceLetter { border-color: #c5cbe0 !important; font-weight: 700 !important; }
+html.is-app .choiceRow.selected .choiceLetter { background: var(--deep) !important; border-color: var(--deep) !important; color: #fff !important; }
+html.is-app .nav-buttons { border-top: 0 !important; box-shadow: 0 -6px 20px rgba(20, 33, 61, 0.08) !important; }
+html.is-app .nav-buttons button { border-radius: 14px !important; border-color: var(--line) !important; }
+html.is-app #nextBtn { background: var(--deep) !important; border-color: var(--deep) !important; color: #fff !important; }
+html.is-app .pill.answered { background: var(--deep) !important; border-color: var(--deep) !important; }
+
+/* ---------- Gentle page fade-in, so screens don't just "snap" in ---------- */
+@keyframes appFadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+html.is-app .appPage, html.is-app .question-area, html.is-app .main { animation: appFadeIn 0.25s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  html.is-app .appPage, html.is-app .question-area, html.is-app .main { animation: none; }
+  html.is-app button:active, html.is-app .choiceRow:active { transform: none; }
+}
+
+/* ---------- Safe areas: blue runs behind the clock/battery; nothing hides under them ---------- */
+html.is-app body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--deep); z-index: 10000; pointer-events: none; }
+html.is-app body { padding-bottom: env(safe-area-inset-bottom); }
+html.is-app .nav { padding-top: env(safe-area-inset-top); }
+html.is-app .nav:has(.nav-brand) { height: calc(64px + env(safe-area-inset-top)) !important; box-sizing: border-box; }
+html.is-app .main { padding-top: calc(88px + env(safe-area-inset-top)) !important; }
+html.is-app .topbar { padding-top: calc(6px + env(safe-area-inset-top)) !important; }
+html.is-app .practice-sidebar { top: var(--topbar-h, 58px) !important; }
+html.is-app .calculatorDrawer { padding-top: env(safe-area-inset-top); box-sizing: border-box; }
+html.is-app body > .appPage:first-child { margin-top: calc(16px + env(safe-area-inset-top)) !important; }
+
+/* First-visit Home tour (dashboard-refresh.js) */
+html.is-app.tour-on, html.is-app.tour-on body { overflow: hidden; }
+html.is-app #tourLayer { position: fixed; inset: 0; z-index: 20000; }
+html.is-app .tour-spot { position: fixed; border-radius: 20px; box-shadow: 0 0 0 3px #f3c84b, 0 0 0 9999px rgba(10, 20, 60, 0.62);
+  transition: top .3s ease, left .3s ease, width .3s ease, height .3s ease; pointer-events: none; }
+html.is-app .tour-card { position: fixed; left: 16px; right: 16px; background: #fff; color: #14213d; border-radius: 18px;
+  padding: 16px 18px 14px; box-shadow: 0 12px 34px rgba(0,0,0,.3); transition: top .3s ease; }
+html.is-app .tour-step { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1a389f; }
+html.is-app .tour-title { font-family: "Fraunces", Georgia, serif; font-size: 21px; margin: 4px 0 6px; color: #14213d; }
+html.is-app .tour-text { font-size: 15px; line-height: 1.45; margin: 0 0 14px; color: #3a4560; }
+html.is-app .tour-btns { display: flex; justify-content: space-between; align-items: center; }
+html.is-app .tour-skip { background: none; border: 0; color: #5a6480; font-size: 15px; padding: 10px 4px; }
+html.is-app .tour-next { background: #1a389f; color: #fff; border: 0; border-radius: 12px; padding: 11px 26px; font-size: 15px; font-weight: 700; }
+
+/* Phone calculator sheet (simulator.html): the clock gap is only needed when it fills the screen */
+@media (max-width: 600px) {
+  html.is-app .calculatorDrawer:not(.full) { padding-top: 0; }
+}
+
+/* Auto-save note on the blue top bar */
+html.is-app .autosave-status { color: #f3c84b; }
+html.is-app .topbar button.finish-top-btn { background: #f3c84b !important; color: #14213d !important; border-color: #f3c84b !important; }

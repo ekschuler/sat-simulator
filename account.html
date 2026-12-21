@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script src="app-mode.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Account | 2xSAT</title>
+<style>
+  /* Account & settings — opened from the gear on the app dashboard. */
+  body { margin: 0; background: #f4f5fa; color: #14213d; font-family: "Inter", system-ui, sans-serif; }
+  .ac-top { background: #1a389f; color: #fff; padding: calc(18px + env(safe-area-inset-top)) 20px 18px; }
+  .ac-top a { color: rgba(243,234,216,.9); text-decoration: none; font-size: 15px; }
+  .ac-top h1 { font-family: "Fraunces", Georgia, serif; font-size: 28px; margin: 10px 0 0; }
+  .ac-label { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #5b6478; margin: 22px 22px 8px; }
+  .ac-group { background: #fff; margin: 0 16px; border-radius: 18px; box-shadow: 0 6px 20px rgba(20,33,61,.06); overflow: hidden; }
+  .ac-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 16px;
+            border-top: 1px solid #eef0f6; font-size: 16px; color: #14213d; text-decoration: none; background: #fff;
+            width: 100%; box-sizing: border-box; border-left: 0; border-right: 0; border-bottom: 0; font-family: inherit; text-align: left; }
+  .ac-row:first-child { border-top: 0; }
+  .ac-row .sub { color: #5b6478; font-size: 14px; text-align: right; }
+  .ac-row .chev { color: #b8bfd0; font-size: 20px; line-height: 1; }
+  .ac-row.action { color: #1a389f; font-weight: 600; }
+  .ac-row.danger { color: #b42318; font-weight: 600; }
+  .ac-badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .ac-badge.paid { background: #e3f5ee; color: #13795b; }
+  .ac-badge.free { background: #fff4d6; color: #8a5a00; }
+  .ac-foot { text-align: center; color: #9aa1b4; font-size: 12px; padding: 22px 0 calc(24px + env(safe-area-inset-bottom)); }
+</style>
+</head>
+<body>
+  <div class="ac-top">
+    <a href="dashboard.html">← Home</a>
+    <h1>Account</h1>
+  </div>
+
+  <div class="ac-label">Signed in as</div>
+  <div class="ac-group">
+    <div class="ac-row"><span id="acEmail">…</span></div>
+  </div>
+
+  <div class="ac-label">Subscription</div>
+  <div class="ac-group" id="acSubGroup">
+    <div class="ac-row"><span>Status</span><span id="acStatus" class="ac-badge">…</span></div>
+  </div>
+
+  <div class="ac-label">About</div>
+  <div class="ac-group">
+    <a class="ac-row" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span>Terms of Use</span><span class="chev">›</span></a>
+    <a class="ac-row" href="privacy.html"><span>Privacy Policy</span><span class="chev">›</span></a>
+  </div>
+
+  <div class="ac-label">&nbsp;</div>
+  <div class="ac-group">
+    <button class="ac-row action" type="button" id="acLogout">Log out</button>
+    <a class="ac-row danger" href="delete-account.html"><span>Delete account</span><span class="chev">›</span></a>
+  </div>
+
+  <div class="ac-foot">2xLearning · 2xSAT</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+<script src="purchases-config.js"></script>
+<script src="purchases.js"></script>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+
+  function addRow(html, onClick) {
+    const btn = document.createElement(onClick ? "button" : "div");
+    if (onClick) { btn.type = "button"; btn.addEventListener("click", onClick); }
+    btn.className = "ac-row" + (onClick ? " action" : "");
+    btn.innerHTML = html;
+    $("acSubGroup").appendChild(btn);
+  }
+
+  $("acLogout").addEventListener("click", async () => {
+    if (window.Purchases2x) await window.Purchases2x.logOut();
+    await window.supabaseClient.auth.signOut();
+    window.location.replace("index.html");
+  });
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const { data } = await window.supabaseClient.auth.getUser();
+    const user = data && data.user;
+    if (!user) { window.location.replace("checkout.html"); return; }
+    $("acEmail").textContent = user.email || "Your account";
+
+    const { data: p } = await window.supabaseClient.from("profiles")
+      .select("access_status,apple_active,apple_expires_at,stripe_active,manual_access").eq("id", user.id).maybeSingle();
+    const paid = p && p.access_status === "paid";
+    $("acStatus").textContent = paid ? "Full Access" : "Free demo";
+    $("acStatus").className = "ac-badge " + (paid ? "paid" : "free");
+
+    if (p && p.apple_active) {
+      if (p.apple_expires_at) {
+        const d = new Date(p.apple_expires_at).toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" });
+        addRow('<span>Renews or ends</span><span class="sub">' + d + "</span>");
+      }
+      addRow("Manage subscription", () => window.Purchases2x.manageSubscriptions());
+    } else if (!paid) {
+      addRow("Unlock Full Access", () => { window.location.href = "paywall.html"; });
+      addRow("Restore purchases", () => { window.location.href = "paywall.html"; });
+    }
+  });
+})();
+</script>
+</body>
+</html>

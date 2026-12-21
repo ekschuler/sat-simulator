@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <script src="app-mode.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>2xSAT — Digital SAT Practice That Means Business</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -512,10 +512,14 @@ body {
 <script>
   (async () => {
     const { data } = await window.supabaseClient.auth.getSession();
+    // In the app, the welcome slides show once (first launch, logged out).
+    let welcomeSeen = false;
+    try { welcomeSeen = localStorage.getItem("welcomeSeen") === "1"; } catch (e) {}
     if (data?.session?.user) {
+      if (window.IS_APP) { try { localStorage.setItem("welcomeSeen", "1"); } catch (e) {} }
       window.location.replace("dashboard.html");
     } else if (window.IS_APP) {
-      window.location.replace("checkout.html");
+      window.location.replace(welcomeSeen ? "checkout.html" : "welcome.html");
     } else {
     if (document.body) {
       document.body.style.visibility = "visible";

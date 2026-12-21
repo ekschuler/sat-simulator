@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script src="app-mode.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Unlock Full Access | 2xSAT</title>
+<style>
+  /* Purchase screen — iPhone app only (on the website this page sends you to the dashboard). */
+  body { margin: 0; background: #f4f5fa; color: #14213d; font-family: "Inter", system-ui, sans-serif; }
+  .pw-hero { background: #1a389f; color: #fff; text-align: center; padding: calc(28px + env(safe-area-inset-top)) 24px 72px; }
+  .pw-hero img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .pw-hero h1 { font-family: "Fraunces", Georgia, serif; font-size: 30px; margin: 16px 0 6px; font-weight: 700; }
+  .pw-hero p { margin: 0; color: rgba(243,234,216,.9); font-size: 15px; }
+  .pw-card { background: #fff; margin: -48px 16px 0; border-radius: 22px; padding: 22px 20px; box-shadow: 0 10px 30px rgba(20,33,61,.12); }
+  .pw-list { list-style: none; margin: 0 0 18px; padding: 0; }
+  .pw-list li { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; font-size: 15px; line-height: 1.4; }
+  .pw-list svg { flex-shrink: 0; width: 22px; height: 22px; color: #1a389f; margin-top: 1px; }
+  .pw-price { text-align: center; margin: 6px 0 14px; }
+  .pw-price .amount { font-family: "Fraunces", Georgia, serif; font-size: 34px; font-weight: 700; color: #1a389f; }
+  .pw-price .per { color: #5b6478; font-size: 15px; }
+  .pw-price .note { color: #5b6478; font-size: 13px; margin-top: 2px; }
+  .pw-btn { display: block; width: 100%; border: 0; border-radius: 16px; padding: 17px; font-size: 17px; font-weight: 700;
+            background: #1a389f; color: #fff; box-shadow: 0 6px 16px rgba(26,56,159,.3); font-family: inherit; }
+  .pw-btn:disabled { opacity: .55; }
+  .pw-link { display: block; width: 100%; background: none; border: 0; color: #1a389f; font-weight: 600; font-size: 15px;
+             padding: 14px; font-family: inherit; }
+  .pw-status { min-height: 22px; text-align: center; font-size: 14px; color: #5b6478; margin: 10px 0 0; line-height: 1.4; }
+  .pw-status.error { color: #b42318; }
+  .pw-legal { font-size: 12px; color: #6b7280; line-height: 1.5; margin: 18px 22px 8px; text-align: center; }
+  .pw-legal a { color: #1a389f; }
+  .pw-diag { margin: 16px; background: #0f172a; color: #d6e2ff; border-radius: 14px; padding: 14px; font-size: 11px; display: none; }
+  .pw-diag textarea { width: 100%; height: 340px; background: #0b1120; color: #e5edff; border: 0; border-radius: 8px;
+                      font: 11px/1.4 ui-monospace, Menlo, monospace; padding: 8px; box-sizing: border-box; }
+  .pw-diag button { margin: 8px 6px 0 0; padding: 9px 12px; border-radius: 10px; border: 0; font-weight: 600; }
+  .pw-later { display: block; text-align: center; color: #5b6478; font-size: 14px; padding: 10px 0 calc(24px + env(safe-area-inset-bottom)); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="pw-hero">
+    <img src="assets/app-icon-256.png" alt="">
+    <h1>Unlock Full Access</h1>
+    <p>Everything in 2xSAT, ready on your iPhone.</p>
+  </div>
+
+  <div class="pw-card">
+    <ul class="pw-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Full-length, adaptive practice tests that work like the real digital SAT</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>500+ original Math and Reading &amp; Writing questions by topic and level</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>An explanation for every question, and review of your mistakes</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Progress tracking and full test history</li>
+    </ul>
+
+    <div class="pw-price">
+      <span class="amount" id="pwPrice">…</span><span class="per"> / month</span>
+      <div class="note">Cancel anytime</div>
+    </div>
+
+    <button class="pw-btn" id="pwBuy" type="button" disabled>Subscribe</button>
+    <button class="pw-link" id="pwRestore" type="button" disabled>Restore purchases</button>
+    <p class="pw-status" id="pwStatus">Loading…</p>
+  </div>
+
+  <p class="pw-legal" id="pwLegal">
+    Payment is charged to your Apple Account when you confirm. The subscription renews automatically every month
+    at <span class="pwPriceInline">the price shown</span> unless cancelled at least 24 hours before the end of the current period.
+    Manage or cancel anytime in Settings → your name → Subscriptions.<br>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> ·
+    <a href="privacy.html">Privacy Policy</a>
+  </p>
+  <a class="pw-later" href="dashboard.html">Not now</a>
+
+  <!-- Temporary diagnostics: tap the "Unlock Full Access" title 5 times. Remove before App Store submission. -->
+  <div class="pw-diag" id="pwDiag">
+    <div style="font-weight:700;margin-bottom:8px;">Diagnostics</div>
+    <textarea id="pwDiagText" readonly></textarea>
+    <button type="button" id="pwDiagCopy">Copy</button>
+    <button type="button" id="pwDiagRefresh">Refresh</button>
+    <button type="button" id="pwDiagOff">Turn off</button>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+<script src="purchases-config.js"></script>
+<script src="purchases.js"></script>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const buyBtn = $("pwBuy"), restoreBtn = $("pwRestore");
+  let user = null, pkg = null;
+
+  function status(text, isError) {
+    $("pwStatus").textContent = text || "";
+    $("pwStatus").className = "pw-status" + (isError ? " error" : "");
+  }
+  function busy(on) {
+    buyBtn.disabled = on || !pkg;
+    restoreBtn.disabled = on;
+  }
+
+  async function isPaid() {
+    const { data } = await window.supabaseClient.from("profiles").select("access_status").eq("id", user.id).maybeSingle();
+    return data && data.access_status === "paid";
+  }
+
+  // After Apple confirms, RevenueCat tells Supabase (usually within seconds). Wait for that.
+  async function unlock() {
+    busy(true);
+    status("Unlocking your account…");
+    for (let i = 0; i < 20; i++) {
+      // Every few seconds, ask Supabase to check directly with RevenueCat (in case a webhook message was missed).
+      if (i % 4 === 0) { try { await window.Purchases2x.syncAccess(); } catch (e) { /* keep waiting for the webhook */ } }
+      if (await isPaid()) { location.replace("dashboard.html"); return; }
+      await new Promise((r) => setTimeout(r, 1500));
+    }
+    status("Your purchase went through. Unlocking is taking a little longer than usual — tap Restore purchases in a minute.", true);
+    busy(false);
+  }
+
+  async function load() {
+    busy(true);
+    status("Loading…");
+    try {
+      await window.Purchases2x.ready(user.id);
+      pkg = await window.Purchases2x.getMonthlyPackage();
+      if (!pkg || !pkg.product) throw new Error("no package");
+      $("pwPrice").textContent = pkg.product.priceString;
+      document.querySelectorAll(".pwPriceInline").forEach((el) => { el.textContent = pkg.product.priceString + " per month"; });
+      buyBtn.textContent = "Subscribe for " + pkg.product.priceString + " / month";
+      status("");
+      // Already subscribed with Apple (e.g. bought earlier) but the account isn't unlocked yet? Fix it now.
+      try {
+        if (window.Purchases2x.hasFullAccess(await window.Purchases2x.customerInfo())) { await unlock(); return; }
+      } catch (e) { /* not critical */ }
+    } catch (e) {
+      console.warn("Could not load subscription:", e);
+      pkg = null;
+      status(/^Couldn't link/.test(e && e.message) ? e.message
+        : "Couldn't load the subscription. Check your internet connection, then tap Restore purchases or come back in a moment.", true);
+    }
+    busy(false);
+  }
+
+  buyBtn.addEventListener("click", async () => {
+    if (!pkg) return;
+    busy(true);
+    status("Opening Apple…");
+    try {
+      await window.Purchases2x.ready(user.id);   // make sure the purchase is linked to THIS account
+      const info = await window.Purchases2x.buy(pkg);
+      if (window.Purchases2x.hasFullAccess(info)) { await unlock(); return; }
+      status("The purchase didn't complete. You haven't been charged.", true);
+    } catch (e) {
+      if (window.Purchases2x.isCancel(e)) status("");
+      else { console.warn("Purchase failed:", e); status("The purchase didn't go through: " + (e.message || "please try again."), true); }
+    }
+    busy(false);
+  });
+
+  restoreBtn.addEventListener("click", async () => {
+    busy(true);
+    status("Checking your Apple Account for a subscription…");
+    try {
+      await window.Purchases2x.ready(user.id);   // make sure the restore is linked to THIS account
+      const info = await window.Purchases2x.restore();
+      if (window.Purchases2x.hasFullAccess(info)) { await unlock(); return; }
+      status("No active subscription was found for this Apple Account.", true);
+    } catch (e) {
+      console.warn("Restore failed:", e);
+      status("Couldn't restore right now: " + (e.message || "please try again."), true);
+    }
+    busy(false);
+  });
+
+  // ---- Diagnostics (temporary) ----
+  let taps = 0, tapTimer = null;
+  async function showDiag() {
+    $("pwDiag").style.display = "block";
+    $("pwDiagText").value = "Collecting…";
+    let profile = null;
+    try {
+      const { data } = await window.supabaseClient.from("profiles")
+        .select("access_status,apple_active,apple_expires_at,stripe_active,manual_access").eq("id", user.id).maybeSingle();
+      profile = data || "NO PROFILE ROW";
+    } catch (e) { profile = "error: " + e.message; }
+    $("pwDiagText").value = await window.Purchases2x.diagnostics(user && user.id, profile);
+    $("pwDiag").scrollIntoView({ behavior: "smooth" });
+  }
+  document.querySelector(".pw-hero h1").addEventListener("click", () => {
+    taps++; clearTimeout(tapTimer); tapTimer = setTimeout(() => { taps = 0; }, 2000);
+    if (taps < 5) return;
+    taps = 0;
+    if (!window.Purchases2x.diagOn()) {
+      window.Purchases2x.setDiagnostics(true);
+      alert("Diagnostics are on. Tap Restore purchases now, wait for the message, then tap the title 5 times again.");
+      location.reload();
+    } else {
+      showDiag();
+    }
+  });
+  $("pwDiagCopy").addEventListener("click", async () => {
+    const t = $("pwDiagText");
+    try { await navigator.clipboard.writeText(t.value); $("pwDiagCopy").textContent = "Copied ✓"; }
+    catch (e) { t.focus(); t.select(); $("pwDiagCopy").textContent = "Selected — press Copy"; }
+  });
+  $("pwDiagRefresh").addEventListener("click", showDiag);
+  $("pwDiagOff").addEventListener("click", () => { window.Purchases2x.setDiagnostics(false); $("pwDiag").style.display = "none"; });
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    if (!window.IS_APP) { location.replace("dashboard.html"); return; }   // website uses Stripe instead
+    const { data } = await window.supabaseClient.auth.getUser();
+    user = data && data.user;
+    if (!user) { location.replace("checkout.html"); return; }
+    if (await isPaid()) { location.replace("dashboard.html"); return; }
+    load();
+  });
+})();
+</script>
+</body>
+</html>

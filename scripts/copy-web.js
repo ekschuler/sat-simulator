@@ -13,7 +13,7 @@ fs.mkdirSync(out);
 let count = 0;
 for (const name of fs.readdirSync(root)) {
   const ext = path.extname(name);
-  const isWebFile = [".html", ".js", ".json"].includes(ext) && !skipJson.includes(name);
+  const isWebFile = [".html", ".js", ".json", ".css"].includes(ext) && !skipJson.includes(name);
   if (isWebFile && fs.statSync(path.join(root, name)).isFile()) {
     fs.copyFileSync(path.join(root, name), path.join(out, name));
     count++;
@@ -25,4 +25,6 @@ fs.cpSync(path.join(root, "assets"), path.join(out, "assets"), {
   filter: (src) => path.basename(src) !== ".DS_Store",
 });
 
-console.log(`Copied ${count} website files + assets/ into www/`);
+fs.cpSync(path.join(root, "fonts"), path.join(out, "fonts"), { recursive: true });
+
+console.log(`Copied ${count} website files + assets/ + fonts/ into www/`);
