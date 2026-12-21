@@ -43,7 +43,7 @@ TARGETED PRACTICE
 • 500+ original questions, written from scratch for 2xSAT
 • Math: Algebra, Advanced Math, Problem-Solving & Data Analysis, Geometry & Trigonometry
 • Reading & Writing: Craft & Structure, Information & Ideas, Standard English Conventions, Expression of Ideas
-• Choose a topic and a difficulty level, and practise exactly what you need
+• Choose a topic and a difficulty level, and practice exactly what you need
 
 SEE YOUR PROGRESS
 • An explanation for every question
@@ -55,7 +55,7 @@ TRY IT FREE
 Try 8 sample questions without creating an account.
 
 FULL ACCESS
-Full Access unlocks every practice test, the complete question banks, and your history and review. It is an auto-renewing monthly subscription. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless it is cancelled at least 24 hours before the end of the current period. You can manage or cancel it anytime in your Apple Account settings.
+Full Access unlocks every practice test, the complete question banks, and your history and review. It is an auto-renewing monthly subscription. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless it is canceled at least 24 hours before the end of the current period. You can manage or cancel it anytime in your Apple Account settings.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://www.2xmath.com/privacy.html
