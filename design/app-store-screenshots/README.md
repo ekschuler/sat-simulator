@@ -16,3 +16,4 @@ fonts from `/fonts` and screenshotted. Screens with very low scores (an older Ho
 
 `iphone-6.5/` has the same six at 1284 × 2778, for App Store Connect's **iPhone 6.5" Display** slot,
 in case the page asks for that size instead of 6.9" (each slot only accepts its own size).
+`iphone-6.3/` has the same six at 1206 × 2622, for the **iPhone 6.1" / 6.3" Display** slot.
