@@ -23,7 +23,7 @@ the counts were checked when this was written.
 ### Promotional text (170) — can be changed anytime without a new review
 
 ```
-Practice for the digital SAT anywhere: 750+ original Math and Reading & Writing questions, a step-by-step explanation for every one, and a built-in graphing calculator.
+Practice for the digital SAT anywhere: 750+ original Math and Reading & Writing questions with step-by-step explanations, plus two full-length practice tests.
 ```
 
 ### Description (4000)
