@@ -51,6 +51,7 @@ FULL-LENGTH PRACTICE TESTS
 • Two full-length, timed practice tests in the same order as the real digital SAT: Reading & Writing, then Math
 • Adaptive second modules: how you do in Module 1 decides whether Module 2 is easier or harder
 • Flag questions, jump around with the question navigator, pause, and resume later
+• Prefer a bigger screen? Log in at 2xmath.com on a laptop or tablet with the same account. Your Full Access and progress come with you.
 
 TRY IT FREE
 Try 8 sample questions without creating an account.
