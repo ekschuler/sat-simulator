@@ -10,7 +10,7 @@ the counts were checked when this was written.
 | Field | What to enter |
 |---|---|
 | Name (30) | `2xLearning: SAT Prep` *(already set)* |
-| Subtitle (30) | `Practice Tests, Math & Reading` |
+| Subtitle (30) | `750+ questions, all explained` |
 | Primary category | **Education** |
 | Secondary category | **Reference** (optional) |
 | Content rights | **Yes**, it accesses third-party content (the embedded Desmos calculator), and **yes**, you have the rights to use it. All questions are your own. |
@@ -23,39 +23,40 @@ the counts were checked when this was written.
 ### Promotional text (170) — can be changed anytime without a new review
 
 ```
-Practice the digital SAT the way you'll take it: timed, adaptive modules, 500+ original questions with explanations, and the built-in Desmos graphing calculator.
+Practice for the digital SAT anywhere: 750+ original Math and Reading & Writing questions, a step-by-step explanation for every one, and a built-in graphing calculator.
 ```
 
 ### Description (4000)
 
 ```
-Get ready for the digital SAT with practice that feels like the real thing.
+Get ready for the digital SAT with practice you can do anywhere.
 
-2xSAT gives you full-length, adaptive practice tests and more than 500 original Math and Reading & Writing questions, each with a clear explanation, so you always know why an answer is right.
-
-PRACTICE TESTS THAT WORK LIKE TEST DAY
-• Full-length, timed tests in the same order as the real digital SAT: Reading & Writing, then Math
-• Adaptive second modules: how you do in Module 1 decides whether Module 2 is easier or harder
-• Built-in Desmos graphing calculator for the Math sections
-• Flag questions, jump around with the question navigator, pause, and resume later
+2xSAT gives you more than 750 original Math and Reading & Writing questions, each with a clear, step-by-step explanation, so you always know why an answer is right. Practice a few questions on the bus or a full session at your desk, and pick up right where you left off.
 
 TARGETED PRACTICE
-• 500+ original questions, written from scratch for 2xSAT
+• 500+ practice questions, written from scratch for 2xSAT
 • Math: Algebra, Advanced Math, Problem-Solving & Data Analysis, Geometry & Trigonometry
 • Reading & Writing: Craft & Structure, Information & Ideas, Standard English Conventions, Expression of Ideas
 • Choose a topic and a difficulty level, and practice exactly what you need
+• Built-in Desmos graphing calculator for the Math questions
+• Every answer saves automatically, so you can stop anytime and resume later
 
-SEE YOUR PROGRESS
-• An explanation for every question
+LEARN FROM EVERY ANSWER
+• A step-by-step explanation for every question
 • Review your mistakes after each session
-• Session and test history, with a cumulative summary of your strengths and weak spots
-• Questions this week, accuracy, and tests completed right on your Home screen
+• Session history and a skill-by-skill breakdown of your strengths and weak spots
+• See how much of each subject you've covered, right on your Home screen
+
+FULL-LENGTH PRACTICE TESTS
+• Two full-length, timed practice tests in the same order as the real digital SAT: Reading & Writing, then Math
+• Adaptive second modules: how you do in Module 1 decides whether Module 2 is easier or harder
+• Flag questions, jump around with the question navigator, pause, and resume later
 
 TRY IT FREE
 Try 8 sample questions without creating an account.
 
 FULL ACCESS
-Full Access unlocks every practice test, the complete question banks, and your history and review. It is an auto-renewing monthly subscription. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless it is canceled at least 24 hours before the end of the current period. You can manage or cancel it anytime in your Apple Account settings.
+Full Access unlocks the complete question banks, both practice tests, and your history and review. It is an auto-renewing monthly subscription. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless it is canceled at least 24 hours before the end of the current period. You can manage or cancel it anytime in your Apple Account settings.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://www.2xmath.com/privacy.html

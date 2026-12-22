@@ -2,12 +2,12 @@
 
 Upload these six, in order, in App Store Connect → 1.0 Prepare for Submission → iPhone 6.9" Display:
 
-1. `1-test.png`: Practice like it's test day
+1. `1-explain.png`: Every answer explained (all 750+ questions)
 2. `2-calc.png`: Graphing calculator built in
-3. `3-explain.png`: Every answer explained
-4. `4-nav.png`: Practice by topic and level
+3. `3-nav.png`: Practice by topic and level
+4. `4-progress.png`: See exactly where you stand
 5. `5-summary.png`: Learn from every session
-6. `6-progress.png`: See exactly where you stand
+6. `6-test.png`: Practice like it's test day (last: only 2 tests, and they suit bigger screens)
 
 Made from the owner's phone screenshots (in `source/`): blue background, Fraunces headline,
 phone frame with a clean 9:41 status bar (which also removes "◀ TestFlight"), and one enlarged detail.
