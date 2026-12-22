@@ -13,3 +13,6 @@ Made from the owner's phone screenshots (in `source/`): blue background, Fraunce
 phone frame with a clean 9:41 status bar (which also removes "◀ TestFlight"), and one enlarged detail.
 `source/make.py` writes one HTML page per image; each page was rendered at 1320 × 2868 with the
 fonts from `/fonts` and screenshotted. Screens with very low scores (an older Home at 21%, an early Skill Breakdown) were deliberately left out; the Practice Progress shot uses a realistic 72%, because store screenshots work like an ad.
+
+`iphone-6.5/` has the same six at 1284 × 2778, for App Store Connect's **iPhone 6.5" Display** slot,
+in case the page asks for that size instead of 6.9" (each slot only accepts its own size).
