@@ -73,7 +73,7 @@ digital,practice,test,math,reading,writing,grammar,algebra,geometry,exam,college
 
 | Field | What to enter |
 |---|---|
-| Support URL | **To decide** — needs a page with a way to contact you (see below) |
+| Support URL | `https://www.2xmath.com/support.html` |
 | Marketing URL (optional) | `https://www.2xmath.com` |
 | Privacy Policy URL (App Information page) | `https://www.2xmath.com/privacy.html` |
 
