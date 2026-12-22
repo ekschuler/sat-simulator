@@ -37,7 +37,8 @@ Students can:
 | `simulator.html` (+ `app.js`) | The test/practice engine itself. Everything happens here, controlled by the URL (see below). |
 | `history.html`, `practice-history.html`, `test-history.html` | Lists of past practice sessions and tests. |
 | `reset-password.html` | Where the "forgot password" email link lands. |
-| `terms.html`, `privacy.html` | Legal pages (both mention Stripe). |
+| `terms.html`, `privacy.html` | Legal pages (updated 2026-12-22: Stripe, Apple/RevenueCat, Sentry, Desmos, in-app deletion, under-13s). |
+| `support.html` | Help & Support page (App Store Support URL): FAQs + **support@2xmath.com** (free ImprovMX forwarding to the owner's Gmail; DNS MX/TXT records in Vercel, where 2xmath.com is registered). |
 | `Project File` | An older design note (not used by the site). |
 
 ### How `simulator.html` decides what to show
@@ -202,10 +203,8 @@ simulated events.
   "Subscription" link (opens apps.apple.com/account/subscriptions); logging out also logs out of
   RevenueCat. Flows tested in a browser against a simulated RevenueCat (success, cancel, error,
   restore, offline, already paid, website).
-  **Temporary diagnostics (REMOVE before App Store submission):** tap the paywall title 5 times to
-  turn on RevenueCat debug logging (kept on the phone only), again to show a panel with profile,
-  RevenueCat customer info, offering and the last 150 log lines, with a Copy button
-  (`Purchases2x.diagnostics`, `setDiagnostics`, `rcDiag` / `rcDiagLog` in localStorage).
+  The temporary purchase diagnostics panel was **removed** on 2026-12-22 before App Store submission
+  (`purchases.js` keeps a no-op `diagLog()` and clears the old `rcDiag` / `rcDiagLog` keys).
 - **Test purchases: use TestFlight** (free, uses the tester's real Apple ID, "monthly" lasts about a
   day). Xcode-run builds need a Sandbox Apple Account, which proved fiddly (email/phone verification);
   a sandbox tester exists (a Gmail "+sandbox" alias of the owner's address) but isn't needed.
