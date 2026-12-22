@@ -243,6 +243,12 @@ simulated events.
   (`max-width:20%` etc.) show at up to 75%; the review bar is one row (Prev · Show/Hide Explanation · Next);
   tables use smaller text and scroll inside their box if still too wide; math inside a sentence that's wider
   than the screen scrolls in place; `body { overflow-x: clip }` stops anything sliding the page sideways.
+- **Submitted to App Review on 2026-12-23** (version 1.0 + the Monthly subscription). Free download,
+  all countries except China mainland (it needs an ICP filing number, and Supabase/Vercel/Desmos are unreliable there).
+  Not "Made for Kids" (Apple's Kids category is 11 and under); age rating 4+. App Review login: review@2xmath.com
+  (manual_access on; password only in App Store Connect). Open follow-ups: Desmos licensing for a paid app,
+  iPad support, Test 3 content, Home wording ("Resume … (N answered)" / "Review Last Finished Session"),
+  Home tiles not resetting after Start Over.
 - **App Store screenshots:** `design/app-store-screenshots/` (six 1320 × 2868 PNGs + README + sources).
   Listing text: `design/app-store-listing.md`. American spelling throughout ("Practice", "canceled").
 - Safe areas: content draws behind the status bar (`viewport-fit=cover`, no `contentInset`);
