@@ -3,10 +3,10 @@ import json, sys
 slides = [
  dict(id="6-test", img="test.webp", h="Practice like it's test day",
       s="Timed, adaptive modules, just like the digital SAT",
-      crop=(0,140,923,252), scale=1.18, top=1880),
+      crop=(0,140,923,252), scale=1.12, top="inplace", anchor="top"),
  dict(id="2-calc", img="calc.webp", h="Graphing calculator built in",
       s="Graph it right next to the question",
-      crop=(0,808,923,470), scale=1.1, top=1930),
+      crop=(0,318,923,282), scale=1.16, top="inplace"),
  dict(id="1-explain", img="explain.webp", h="Every answer explained",
       s="Step-by-step solutions for all 750+ questions",
       crop=(85,912,753,845), scale=1.12, top=1560),
@@ -15,10 +15,10 @@ slides = [
       crop=(5,720,918,370), scale=1.14, top=1560),
  dict(id="4-progress", img="progress.webp", h="See exactly where you stand",
       s="Track your accuracy in every skill",
-      crop=(50,1300,825,668), scale=1.08, top=1880),
+      crop=(50,1300,825,668), scale=1.07, top="inplace"),
  dict(id="5-summary", img="summary.webp", h="Learn from every session",
       s="See your score and review your mistakes",
-      crop=(38,325,848,866), scale=1.06, top=1450),
+      crop=(38,325,848,150), scale=1.18, top="inplace"),
 ]
 W, H = 1320, 2868
 SW = 980                     # screen width inside the phone frame
@@ -32,6 +32,10 @@ tpl = open(sys.argv[1]).read() if len(sys.argv) > 1 else None
 for sl in slides:
     x, y, w, h = sl["crop"]; s = sl["scale"] * k
     pw, ph = round(w * s), round(h * s)
+    if sl["top"] == "inplace":
+        ox, oy = PX + BEZ + x * k, PY + BEZ + y * k
+        grow = 0 if sl.get("anchor") == "top" else (ph - h * k) / 2   # "top": grow downward only
+        sl = dict(sl, top=round(oy - grow), left=round(ox - (pw - w * k) / 2))
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Fraunces;font-weight:700;src:url(fonts/fraunces-latin-700-normal.woff2)}}
 @font-face{{font-family:Inter;font-weight:500;src:url(fonts/inter-latin-500-normal.woff2)}}
@@ -51,7 +55,7 @@ p{{position:absolute;top:470px;left:110px;right:110px;margin:0;text-align:center
 .status .t{{position:absolute;left:118px;top:52px;font:600 46px Inter;letter-spacing:.5px}}
 .status svg{{position:absolute;top:58px}}
 .island{{position:absolute;left:50%;top:30px;width:300px;height:88px;margin-left:-150px;background:#000;border-radius:44px}}
-.pop{{position:absolute;left:{(W-pw)//2}px;top:{sl['top']}px;width:{pw}px;height:{ph}px;border-radius:40px;
+.pop{{position:absolute;left:{sl.get('left', (W-pw)//2)}px;top:{sl['top']}px;width:{pw}px;height:{ph}px;border-radius:40px;
   background:url(src/{sl['img']}) {-round(x*s)}px {-round(y*s)}px/{round(923*s)}px auto no-repeat;
   box-shadow:0 30px 80px rgba(8,18,60,.55), 0 0 0 6px #f3c84b}}
 </style></head><body><div class="rays"></div>
